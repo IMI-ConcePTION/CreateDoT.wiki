@@ -42,9 +42,15 @@ The function assumes that every record represents one prescription or dispensing
 
 - **Recipe parameters** 
 
-   -	**...** ...
-   -	**...** ...
-   -	**...** ...
+   -	**dd**: a string specifying the name of variable containing the daily dose 
+   -	**disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units dispensed of a certain medicinal product
+   -	**unit_of_presentation_num**: a string specifying the name of variable containing the number of prescribed or dispensed number of unit of presentation
+   -	**presc_quantity_per_day**: a string specifying the name of variable containing prescribed quantity of medicinal product to be taken daily
+   -	**subst_amount_per_form**: a string specifying the name of variable containing the number of the total amount of active principle in a dose form
+   -	**total_amount_per_medicinal_product**: a string specifying the name of variable containing the quantity of the active principle per unit of presentation  
+   -	**subst_amount_per_form_subst1**: a string specifying the name of variable containing the quantity of the active ingredient 1 per dose form or unit of presentation
+   -	**subst_amount_per_form_subst2**: a string specifying the name of variable containing the quantity of the active ingredient 2 per dose form or unit of presentation
+   -	**subst_amount_per_form_subst3**: a string specifying the name of variable containing the quantity of the active ingredient 3 per dose form or unit of presentation
 
 - **Parameters for unit of measurement** 
 
