@@ -35,7 +35,10 @@ The function assumes that every record represents one prescription or dispensing
         - "Substance amount"
         - "Total substance amount"
         - "Prescribed quantity-DD calculation"  
-   - **...* (...): 
+   - **output_var**: a string specifying the name of the variable that will be created containing days of treatment. Default = “days_of_treatment”
+   - **output_dd1**: a string specifying the name of an additional variable that will be created containing the calculated dd of an active substance 1
+   - **output_dd2**: a string specifying the name of an additional variable that will be created containing the calculated dd of an active substance 2
+   - **output_dd3**: a string specifying the name of an additional variable that will be created containing the calculated dd of an active substance 3
 
 - **Recipe parameters** 
 
