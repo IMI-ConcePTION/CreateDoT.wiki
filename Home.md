@@ -16,5 +16,33 @@ Example 2: If a record contains information that a patient was prescribed 90 tab
 For more examples, see the EXAMPLES section at the end of the document.
 The output of this function can be used as an analysis available or input for constructing treatment episodes using AdhereR.
 
+The user must specify at least one additional parameter (from the statistical analysis plan), indicating which <i>recipe</i> will be used to estimate the days of treatment. 
+The function may be applied iteratively to first apply one recipe, and where input values for the first recipe are missing, then apply a second/third/n-th recipe, to calculate days of treatments differently fro different types of medicines.
 
-## Input
+
+## Structure of input data
+
+Input data consists of a data.table (R format) data set containing entries of prescriptions or dispensings at the individual record level for a selection of the variables (parameters) listed in the table below. For example, the data.table table may be derived from of the combination of information from multiple tables (for example, formatted according to the ConcepTION Common Data Model, or according to a different common data model). 
+The function assumes that every record represents one prescription or dispensing. If not already the case, prior to applying the function, the input data must be pre-processed so that there is one row per prescription/dispensing. 
+
+## Parameters of the function
+
+- **General**
+
+   - **dataframe**: the input data.table, must be an object in the environment 
+   - **recipe**: a string specifying the recipe, currently available
+        - "Prescribed quantity":
+        - "Substance amount"
+        - "Total substance amount"
+        - "Prescribed quantity-DD calculation"  
+   - **...* (...): 
+
+- **Recipe parameters** 
+
+   -	**...** ...
+   -	**...** ...
+   -	**...** ...
+
+- **Parameters for unit of measurement** 
+
+   -	**...** ...
