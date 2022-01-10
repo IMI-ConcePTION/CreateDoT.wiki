@@ -31,7 +31,7 @@ The function assumes that every record represents one prescription or dispensing
 
    - **dataframe**: the input data.table, must be an object in the environment 
    - **recipe**: a string specifying the recipe, currently available
-        - "Prescribed quantity":
+        - "Prescribed quantity"
         - "Substance amount"
         - "Total substance amount"
         - "Prescribed quantity-DD calculation"  
@@ -54,4 +54,9 @@ The function assumes that every record represents one prescription or dispensing
 
 - **Parameters for unit of measurement** 
 
-   -	**...** ...
+   -	** dd_unit**: a string specifying the name of variable containing unit of measurement of dose attributed to the DD
+   -    **subst_amount_per_form_unit** : a string specifying the name of variable containing units of the total amount of active ingredient in a dose form
+-	** total_amount_per_medicinal_product_unit**: a string specifying the name of variable containing the unit of measurement of the quantity of the active principle per unit of presentation
+-	** subst_amount_per_form_subst1_unit**: a string specifying the name of variable containing the unit of measure of active ingredient 1
+-	** subst_amount_per_form_subst2_unit**: a string specifying the name of variable containing the unit of measure of active ingredient 2
+-	** subst_amount_per_form_subst3_unit**: a string specifying the name of variable containing the unit of measure of active ingredient 3
