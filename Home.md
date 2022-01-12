@@ -44,7 +44,7 @@ The function assumes that every record represents one prescription or dispensing
    - for recipe "Prescribed quantity"
         - **disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units of medicinal product dispensed (typically: the number of packages)
         - **unit_of_presentation_num**: a string specifying the name of variable containing the number of prescribed or dispensed number of units of presentation of the product (typically: the number of tables; or: the number of bottles)
-        - **presc_quantity_per_day**: a string specifying the name of variable containing prescribed quantity of medicinal product to be taken daily
+        - **presc_quantity_per_day**: a string specifying the name of variable containing prescribed quantity of units of presentation  to be taken daily
     - for recipe "Substance amount"
         - **disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units of medicinal product dispensed (typically: the number of packages)
         - **subst_amount_per_form**: a string specifying the name of variable containing the amount of active principle in a dose form
