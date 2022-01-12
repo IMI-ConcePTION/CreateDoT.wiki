@@ -56,7 +56,7 @@ The function assumes that every record represents one prescription or dispensing
     - for recipe "Total substance amount"
         - **disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units of medicinal product dispensed (typically: the number of packages)
         - **total_amount_per_medicinal_product**: a string specifying the name of variable containing the quantity of the active principle per unit of medicinal product  
-        - **subst_amount_per_form_unit** : a string specifying the name of variable containing units of the total amount of active ingredient in a dose form
+        - **total_amount_per_medicinal_product_unit** : a string specifying the name of variable containing units of the total amount of active ingredient in a dose form
         - **dd**: a string specifying the name of variable containing the daily dose 
         - **dd_unit**: a string specifying the name of variable containing unit of measurement of dose attributed to the DD
 
