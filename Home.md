@@ -73,3 +73,8 @@ The function assumes that every record represents one prescription or dispensing
         - **subst_amount_per_form_subst2_unit** (optional): a string specifying the name of variable containing the unit of measure of active ingredient 2
         - **subst_amount_per_form_subst3_unit** (optional): a string specifying the name of variable containing the unit of measure of active ingredient 3
 
+## Test examples
+
+<img src="https://render.githubusercontent.com/render/math?math=\large\frac{1*30}{2} = 15\:days "> 
+
+
