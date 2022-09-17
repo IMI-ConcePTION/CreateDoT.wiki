@@ -1,4 +1,4 @@
-# CreateDOT
+# CreateDoT
 
 ## Context
 
