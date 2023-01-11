@@ -2,24 +2,30 @@
 
 ## Context
 
-When a study is conducted based on electronic healthcare records of dispensings or prescriptions of medicinal products, date of dispensing or prescription is normally known, and it is a well-established assumption that the date of the first record is the start of drug use. However, other information is incomplete, and assumptions on dosing and duration of drug use need to me made upfront by the investigators. The assumption chosen by the investigators needs to take into account the characteristics of the specific pharmacoepidemiologic study, as well as the specific information available in the data sources in the study. This function allows categorising and implementing such choices. The output of this function then can be further processed to assess adherence or persistence to treatment, trajectories of use, etc.  
+When a study is conducted based on electronic healthcare records of dispensings, prescriptions or administration of medicinal products, date of dispensing, prescription or administration is normally known, and it is a well-established assumption that the date of the first record is the start of drug use. However, other information is often incomplete, and assumptions on daily dose and/or duration of the observed drug utilization record need to be made upfront by the investigators. The assumption chosen by the investigators needs to take into account the characteristics of the specific pharmacoepidemiologic study, as well as the specific information available in the data sources included in the study. Since different calculation approaches can be adopted even when data from a unique healthcare data source is considered, in multi-database studies standardization of calculation approaches becomes fundamental to facilitate both the documentation of study methods and the comparison of results from the different contributing data sources. 
 
 ## Purpose
-The CreateDOT function is meant to be used to harmonize information on days of exposure to a box (package) or set of boxes of a certain treatment prescription or dispensation across different databases, which have heterogenous information available, by a series of categorized calculation choices.
-CreateDOT takes as input a dataset containing longitudinal records of prescriptions or dispensings, alongside with other information (e.g. product information, Defined Daily Dose (DDD)), and a ‘recipe’ of choice of the investigator. We use the term recipe to refer to the algorithm used to identify or calculate the number of days of treatment contained in a prescribed/dispensed box (or boxes). 
-The output of CreateDOT is a new variable containing the number of days of treatment prescribed/dispensed, per individual prescription/dispensing record. CreateDOT may also be specified to provide, as output, a calculation of the daily dose, based on input parameters specified by the user.
+The CreateDoT function is meant to be used for harmonizing the calculation of days of exposure associated to a single record of utilization of a medicinal product (i.e. prescription, dispensing or administration), or set of medicinal products, across different observational healthcare data sources. CreateDoT aims to define a set of categorized standard calculation choices that take as input a dataset of longitudinal records of drug utilization along with other information (e.g. medicinal product information, daily dose), and the specific ‘recipe’ chosen by the investigator. We use the term ‘recipe’ to refer to the algorithm used to calculate the number of days of treatment corresponding to a record of utilization of a specific medicinal product. The output of CreateDOT is a new variable containing the number of days of treatment per individual prescription/dispensing record. CreateDOT may also be specified to provide, as output, a calculation of the daily dose of active substance, based on input parameters specified by the user.
 
-Note that after CreateDOT has created the number of days of treatment, it is the responsibility of the user to make further assumptions on whether such days of treatment happen immediately and regularly, or not: the function in itself does not compute a variable indicating the end of treatment.
+## General consideration and caveat
+After CreateDOT has created the number of days of treatment for each record of interest, it is the responsibility of the user to make further assumptions on whether such days of treatment happen immediately and regularly, or not. The function in itself does not compute a variable indicating the end of continuous treatment episodes that consist in more than one consecutive record of drug prescription/dispensing. For the latter, further assumption are needed to define how to manage overlaps and gaps between the estimated duration of two or more consecutive records of utilization of the medicinal product(s) of interest. Therefore, the output of this function needs to be further processed to assess either the duration of continuous treatment episodes, the average daily dose consumed during a continuous treatment episode, adherence or persistence to treatment, trajectories of use, etc. which functions are not considered in this document. Therefore, the output of this function can be used, for instance, as an analysis variable or as an input for constructing episodes of continuous treatment using AdhereR.
 
-<i>Example 1: If a record contains information that 3 boxes of medication were dispensed, containing a total of 100mg of active ingredient per box, and a defined daily dose of 5mg per day is assumed, using the recipe "Total substance amount" the function will calculate the DOT as 100*3/5 = 60 days.
+<i>Example A: If a drug dispensing record contains information that 3 boxes of medicinal product were dispensed, containing a total of 100mg of active ingredient per box, and the investigator assumed that a daily dose of 5mg was taken, using the recipe "Active substance amount per day" the function will calculate the DOT as 100*3/5 = 60 days.</i>
 
-Example 2: If a record contains information that a patient received a box of 90 tablets and a prescription of 2 tablets per day, using the recipe "Prescribed quantity" the function will calculate the DOT as 90/2 = 45 days. </i>
+<i>Example B: If a drug prescription record contains information that a patient was prescribed a medicinal product containing 90 tablets, where ‘tablet’ is the unit of presentations of the medicinal product, and the prescribed daily dose was 2 tablets per day, using the recipe "Unit of presentations per day" the function will calculate the DOT as 90/2 = 45 days.</i>
 
-For more examples, see the EXAMPLES section at the end of the document.
-The output of this function can be used as an analysis available or input for constructing treatment episodes using AdhereR.
+<i>Example C: If a drug dispensing record contains information that a patient received a specific medicinal product for which the expected treatment duration is one month irrespective of dose strength and number of dosage units, using the recipe "Fixed record duration" the function will associate to each record of interest a DOT of 30 days.</i>
 
-The user must specify at least one additional parameter (from the statistical analysis plan), indicating which <i>recipe</i> will be used to estimate the days of treatment. 
-The function may be applied iteratively to first apply one recipe, and where input values for the first recipe are missing, then apply a second/third/n-th recipe, to calculate days of treatments differently fro different types of medicines.
+For more examples, see the EXAMPLES section.
+
+The user must specify at least one additional parameter (from the statistical analysis plan), corresponding to the specific recipe with the relevant daily dose or fixed number of days of duration that will be used to estimate the days of treatment. The function may be applied iteratively to first apply one recipe, and where input values for the first recipe are missing, then apply a second/third/n-th recipe, to calculate days of treatments differently from different types of medicines.
+
+(up to here)
+
+## Description of recipes
+
+### DD-based recipes
+
 
 
 ## Structure of input data
