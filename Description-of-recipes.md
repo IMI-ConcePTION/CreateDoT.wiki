@@ -13,10 +13,11 @@
 
 ## DD-based recipes
 
-The calculation of DOT relies on a specific daily dose (DD) that the investigator chooses to adopt. The DD can correspond to a defined number of units of presentation  (e.g. 1 tablet of low-dose aspirin), a defined amount of active substance (e.g. 10 milligrams of aspirin) or a defined amount of pharmaceutical product corresponding to a portion of the content of a multi-dose container (e.g. 10 millilitres of cough syrup). 
-Depending on the type of DD chosen, only one of the three available DD-based recipes will be applicable to calculate DoT for a specific medicinal product.
+When using the recipes of this family, the investigator must choose a specific daily dose (DD). There are three possible recipes, according to the mesure the investigator chooses for the DD: a defined number of units of presentation (e.g., 1 tablet/day of low-dose aspirin), a defined amount of active substance (e.g., 10 milligrams/day of aspirin) or a defined amount of pharmaceutical product in a multi-dose container (e.g., 10 millilitres/day of cough syrup). 
 
-Notably, the investigator may choose as the DD the actual <b>prescribed daily dose</b>, whenever available in the MEDICINES table. Another common option is to use the <b>Defined Daily Dose assigned by the WHO</b>. Other assumptions on the DD are possible, based on many elemnets: the target population of users, the expected indication of use, and/or the information from the Summary of Product Characteristics (SmPCs).
+Notably, the investigator may choose as the DD the actual <b>prescribed daily dose</b>, whenever available in the MEDICINES table. Another common option is to use the <b>Defined Daily Dose assigned by the WHO</b>. Other assumptions on the DD are possible, based on many elements: the target population of users, the expected indication of use, and/or the information from the Summary of Product Characteristics (SmPCs).
+
+The three recipes are described below in detail, includsing examples.
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
