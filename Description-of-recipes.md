@@ -108,11 +108,7 @@ The fixed duration-based recipes recipes also generate the CALCULATED_DD, i.e. t
 ###  Fixed record duration
 
 This recipe can be applied when the investigator choses to assign a fixed duration to each drug utilization record.
-The DOT of each drug utilization record of interest will be equal to the duration a priori assumed.
-
-The recipe FIXED RECORD DURATION allows calculating the days of treatment a drug utilization record based on the assumption that each record corresponds to a fixed treatment duration (e.g. 30 days), irrespective from the amount of active substance, number of dosage units and pharmaceutical product taken per day, and even the number of units of medicinal product prescribed/dispensed. This recipe may be chosen whenever the daily dose varies significantly across patients and indications of use, while a fixed duration of each drug utilization record can be assumed based on the expected prescribing behaviours and/or recommendations.
-
-DoT will be equal to the a priori chosen duration of the drug utilization records of interest.
+The DoT of each drug utilization record of interest will be equal to the duration assumed <i>a priori</i> (e.g. 30 days), irrespective from everything else (the amount of active substance, number of dosage units and pharmaceutical product taken per day, and even the number of units of medicinal product prescribed/dispensed). This recipe may be chosen whenever the daily dose varies significantly across patients and indications of use, while a fixed duration of each drug utilization record can be assumed based on the expected prescribing behaviours and/or recommendations.
 
 The CALCULATED_DD is obtained as follows:
 
@@ -122,7 +118,7 @@ The calculation of “total substance amount per medicinal product” is describ
 
 _Examples of recipe Fixed record duration_
 
-In the examples 7 and 8, reported below, two different formulation strengths of the same product containing an antipsoriatic drug, acitretin (trade name Neotigason) are reported. The medicinal products have different strengths and number of tablets per package, and a different number of unit of the medicinal product are respectively dispensed. In a study were DOT has to be estimated in women of childbearing age it would be reasonable to assume a fixed_prescr_duration_days irrespective of the formulation strength since, in such a population, prescription of acitretin-based therapy should not exceed 30 days of treatment. The CALCULATED DD for example 7 will be 10 mg, i.e. 300mg X 1 unit of medicinal product / 30 days, while the CALCULATED DD for example 8 will be 75 mg, i.e. 500mg X 3 units of medicinal product / 30 days.
+Consider two medicinal products, labelled respectively 'NEOTIGASON 30CPS 10MG' and 'NEOTIGASON 20CPS 25MG'. The former contains 30 tables of 10mg, the latter 20 tablets of 25mg of the same antipsoriatic drug, acitretin. The total substance amount is 30 x 10mg = 300mg in the first example, and 20 x 25mg = 500mg in the second example. In a study were DoT has to be estimated in women of childbearing age it would be reasonable to assume a fixed duration, since this product has a teratogenic potential and its use in this population must be strictly controlled: the recommendation is that prescription of acitretin-based therapy should not exceed 30 days of treatment. Therefore, DoT = 30 days, in both examples. The CALCULATED DD of one unit of the first medicinal product will be 10 mg, i.e. (1 unit of medicinal product) x 300mg / (30 days). The CALCULATED DD of 3 units of the second medicinal product will be 25 mg, i.e. (3 units of medicinal product) x 500mg/ 30 days.
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
