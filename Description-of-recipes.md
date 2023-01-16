@@ -35,8 +35,7 @@ The CALCULATED_DD is obtained as follow:
 
 `$$`\textrm{CALCULATED DD} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
 
-
-*see recipe ACTIVE SUBSTANCE AMOUNT PER DAY for the description of the calculation formulas of “total substance amount per medicinal product”
+The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Units of presentations per day_
 
@@ -58,8 +57,7 @@ The DoT is calculated as:
 ```
 DoT = (Number of unit of medicinal product) X (total substance amount per unit of medicinal product) / (daily dose)
 ```
-
-
+The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 _Examples of recipe Active substance amount per day_
 
 In both examples, the relevant DDDs assigned by the WHO, which correspond to a specific amount of active substance, are used as the assumed DD.  
@@ -83,7 +81,7 @@ The CALCULATED_DD is obtained as follow:
 ```
 CALCULATED_DD = (total substance amount per medicinal product*) X (number of units of the medicinal product) / (DOT)
 ```
-*see recipe ACTIVE SUBSTANCE AMOUNT PER DAY for the description of the calculation formulas of “total substance amount per medicinal product”
+The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Amount of pharmaceutical product per day_
 
