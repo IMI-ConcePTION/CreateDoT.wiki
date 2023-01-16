@@ -5,6 +5,7 @@
 * [Context](https://github.com/IMI-ConcePTION/CreateDoT/wiki#context)
 * [Purpose](https://github.com/IMI-ConcePTION/CreateDoT/wiki#purpose)
 * [General consideration and caveat](https://github.com/IMI-ConcePTION/CreateDoT/wiki#general-consideration-and-caveat)
+* [Glossary](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
 * [Description of recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
     * [DD-based recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#dd-based-recipes)
          1. [Units of presentations per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#units-of-presentations-per-day)
@@ -15,7 +16,6 @@
          2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-medicinal-product-unit-duration) 
 * [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
 * [Arguments of the function](https://github.com/IMI-ConcePTION/CreateDoT/wiki#parameters-of-the-function)
-* [Glossary](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
 
 
 
@@ -37,17 +37,17 @@ After CreateDOT has created the number of days of treatment for each record of i
 
 <i>Example C: If a drug dispensing record contains information that a patient received a specific medicinal product for which the expected treatment duration is one month irrespective of dose strength and number of dosage units, using the recipe "Fixed record duration" the function will associate to each record of interest a DOT of 30 days.</i>
 
-For more examples, see the EXAMPLES section.
+For more examples, see the the section [Description of recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes).
 
 The user must specify at least one additional parameter (from the statistical analysis plan), corresponding to the specific recipe with the relevant daily dose or fixed number of days of duration that will be used to estimate the days of treatment. The function may be applied iteratively to first apply one recipe, and where input values for the first recipe are missing, then apply a second/third/n-th recipe, to calculate days of treatments differently from different types of medicines.
 
-(up to here)
+## Glossary
+
+The Glossary is available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary).
 
 ## Description of recipes
 
-### DD-based recipes
-
-
+The description of the recipes are available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes).
 
 ## Structure of input data
 
