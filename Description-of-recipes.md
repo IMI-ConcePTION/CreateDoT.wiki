@@ -68,7 +68,7 @@ In both examples, the relevant DDDs assigned by the WHO, which correspond to a s
 
 * The medicinal product labelled 'ATENOLOLO AHCL*50CPR 50MG' in Italy contains 50 tablets, each containing 50 mg of atenol, a cardiovascular drug used for treating hypertension and other cardiovascular conditions. According to the WHO, the [DDD of atenol](https://www.whocc.no/atc_ddd_index/?code=C07AB03) is 75mg/day. The total active substance amount contained in the medicinal product is calculated multiplying the active substance amount contained in one tablet by the total number of tablets contained in one unit of medicinal product, i.e. 50 X 50mg = 2500mg. Then, if the investigator chooses as DD the DDD of the WHO, the DoT for one unit of this medicinal product will be equal to: (1 unit of medicinal product) X (2500 mg) / 75 mg/day = 33.33 days.
 
-* The medicinal product labelles 'DEPAKIN*OS FL 40ML 200MG/ML' in Italy contains one multi-dose container of 40ml of oral solution (i.e., a liquid), where an antiepileptic drug, valproate, has a concentration of 200mg/ml. According to the WHO, the [DDD of valproate](https://www.whocc.no/atc_ddd_index/?code=N03AG01) is 1.5g/day = 1500mg/day. The total active substance amount contained in the medicinal product is calculated multiplying the concentration of the active substance amount in the oral solution by the total amount of oral solution contained in one unit of medicinal product, i.e. 200 mg/ml X 40 ml = 8000 mg. Then, if the investigator chooses as DD the DDD of the WHO, the DoT for 2 units of this medicinal product will be equal to: (2 units of medicinal product) X (8000 mg) / (1500 mg/day) = 10.66 days.
+* The medicinal product labelled 'DEPAKIN*OS FL 40ML 200MG/ML' in Italy contains one multi-dose container of 40ml of oral solution (i.e., a liquid), where an antiepileptic drug, valproate, has a concentration of 200mg/ml. According to the WHO, the [DDD of valproate](https://www.whocc.no/atc_ddd_index/?code=N03AG01) is 1.5g/day = 1500mg/day. The total active substance amount contained in the medicinal product is calculated multiplying the concentration of the active substance amount in the oral solution by the total amount of oral solution contained in one unit of medicinal product, i.e. 200 mg/ml X 40 ml = 8000 mg. Then, if the investigator chooses as DD the DDD of the WHO, the DoT for 2 units of this medicinal product will be equal to: (2 units of medicinal product) X (8000 mg) / (1500 mg/day) = 10.66 days.
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
@@ -83,6 +83,8 @@ The DoT is calculated as:
 ```
 DoT = (Number of units of medicinal products prescribed/dispensed) X (total amount of pharmaceutical formulation contained in the medicinal product / (daily dose)
 ```
+`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total amount of pharmaceutical formulation contained in the medicinal product)}}{\textrm{DD}}`$$`
+
 The CALCULATED_DD is obtained as follow:
 ```
 CALCULATED_DD = (total substance amount per medicinal product*) X (number of units of the medicinal product) / (DOT)
