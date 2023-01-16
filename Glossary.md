@@ -27,6 +27,7 @@ Units of presentation are used to describe strength or quantity in terms of a co
 ## Pharmaceutical product
 
 Qualitative and quantitative composition of a medicinal product in the dose form authorised for administration by a medicines regulatory agency and as represented with any corresponding regulated product information. This is different from the the substance amount per product (see below): dicloreum (medicinal product) is a tube containing 100 mg of cream (amount of pharmaceutical product) including 1 mg of diclofenac (amount of active substance). 
+
 <i>In the PRODUCTS table of the ConcePTION CDM, the amount oof pharmaceutical product is stored in the variable concentration_total_content, whose unit of measurement is stored in the variable concentration_total_content_unit. For example: a tube containing 60 mg of cream (concentration_total_content = 60, concentration_total_content_unit = mg), or a bottle containing 100ml of oral solution (concentration_total_content = 100, concentration_total_content_unit = ml). 
 </i>
 
