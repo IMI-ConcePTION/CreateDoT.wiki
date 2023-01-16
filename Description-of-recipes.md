@@ -14,9 +14,9 @@
 ## DD-based recipes
 
 The calculation of DOT relies on a specific daily dose (DD) that the investigator chooses to adopt. The DD can correspond to a defined number of units of presentation  (e.g. 1 tablet of low-dose aspirin), a defined amount of active substance (e.g. 10 milligrams of aspirin) or a defined amount of pharmaceutical product corresponding to a portion of the content of a multi-dose container (e.g. 10 millilitres of cough syrup). 
-Depending on the type of DD chosen, only one of the three available DD-based recipes will be applicable to calculate DOT for a specific medicinal product.
+Depending on the type of DD chosen, only one of the three available DD-based recipes will be applicable to calculate DoT for a specific medicinal product.
 
-Notably, the investigator can choose as the DD the actual prescribed daily dose, whenever available in the MEDICINE table, or to make an assumption and use either the Defined Daily Dose assigned by the WHO or any other assumed DD that, for instance, can be established by the investigator based on the target population of users, the expected indication of use and the information from the Summary of Product Characteristics (SmPCs).
+Notably, the investigator may choose as the DD the actual <b>prescribed daily dose</b>, whenever available in the MEDICINES table. Another common option is to use the <b>Defined Daily Dose assigned by the WHO</b>. Other assumptions on the DD are possible, based on many elemnets: the target population of users, the expected indication of use, and/or the information from the Summary of Product Characteristics (SmPCs).
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
