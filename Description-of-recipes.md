@@ -20,12 +20,12 @@ Notably, the investigator can choose as the DD the actual prescribed daily dose,
 
 ### Units of presentations per day
 
-This recipe can be used when the chosen DD correspond to one or more unit of presentation(s) of the medicinal product of interest (e.g. tablet).
-It allows calculating the days of treatment of a prescribed/dispensed medicinal product based on the total number of units of presentation contained in the medicinal product(s) divided by the number of units of presentation to be taken daily according to the chosen DD (e.g. 2 tablets per day).  
+This recipe can be used when the chosen DD correspond to one or more units of presentation of the medicinal product of interest (e.g., one or more tablets).
+It allows calculating the days of treatment of a prescribed/dispensed medicinal product based on the total number of units of presentation contained in the medicinal product, divided by the number of units of presentation to be taken daily according to the chosen DD (e.g., 2 tablets per day).  
 
-The recipe also calculates the CALCULATED_DD, i.e. the amount of active substance corresponding to the amount of pharmaceutical product chosen as DD.
+The recipe also calculates the CALCULATED_DD, i.e., the amount of active substance corresponding to the amount of pharmaceutical product chosen as DD.
 
-The recipe can be used only if the DD chosen by the investigator is homogeneous with respect to the unit of presentation that describes the medicinal product of interest. In case this rule does not hold one of the two other DD-based recipes might be used.  
+The recipe can be used only if the DD chosen by the investigator is homogeneous with respect to the unit of presentation that describes the medicinal product of interest (e.g., both are described in terms of tablets). In case this rule does not hold, one of the two other DD-based recipes should be used.  
 
 The DoT is calculated as:
 
@@ -58,9 +58,7 @@ The DoT is calculated as:
 ```
 DoT = (Number of unit of medicinal product) X (total substance amount per unit of medicinal product) / (daily dose)
 ```
-Note: to calculate the “total substance amount per medicinal product”, two different sets of parameters can be used depending on the descriptors of the medicinal product of interest that are available in the PRODUCTS table:
-* if the “active substance amount per unit of presentation” is available, the total amount of active substance contained in the medicinal product of interest is obtained multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentations contained in one unit of the medicinal product of interest;
-* if the “concentration of the active substance” contained in the medicinal product is available, the total amount of active substance in the medicinal product of interest is obtained multiplying the concentration of the active substance contained in the medicinal product by the total amount of pharmaceutical product contained in the medicinal product.
+
 
 _Examples of recipe Active substance amount per day_
 
@@ -101,3 +99,12 @@ _Examples of recipe Amount of pharmaceutical product per day_
 ###  Fixed record duration
 
 ### Fixed medicinal product unit duration 
+
+
+## Appendix: computing the total substance amount per medicinal product
+
+To calculate the “total substance amount per medicinal product”, two different sets of parameters can be used depending on the descriptors of the medicinal product of interest that are available in the PRODUCTS table:
+
+* if the “active substance amount per unit of presentation” is available, the total amount of active substance contained in the medicinal product of interest is obtained multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentations contained in one unit of the medicinal product of interest;
+
+* if the “concentration of the active substance” contained in the medicinal product is available, the total amount of active substance in the medicinal product of interest is obtained multiplying the concentration of the active substance contained in the medicinal product by the total amount of pharmaceutical product contained in the medicinal product.
