@@ -1,12 +1,12 @@
 ## Contents of the description
 
-* DD-based recipes
-     1. Units of presentations per day
-     2. Active substance amount per day
-     3. Amount of pharmaceutical product per day
-* Fixed duration-based recipes
-     1. Fixed record duration
-     2. Fixed medicinal product unit duration
+* [DD-based recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#dd-based-recipes)
+     1. [Units of presentations per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#units-of-presentations-per-day)
+     2. [Active substance amount per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#active-substance-amount-per-day)
+     3. [Amount of pharmaceutical product per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#amount-of-pharmaceutical-product-per-day)
+* [Fixed duration-based recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-duration-based-recipes)
+     1. [Fixed record duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-record-duration)
+     2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-medicinal-product-unit-duration)
 * [Appendix: computing the total substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product). 
 
 [Back to the Wiki Contents](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents)
