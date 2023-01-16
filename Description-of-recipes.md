@@ -114,10 +114,10 @@ The recipe FIXED RECORD DURATION allows calculating the days of treatment a drug
 
 DoT will be equal to the a priori chosen duration of the drug utilization records of interest.
 
-The CALCULATED_DD is obtained as follow:
-```
-(total substance amount per medicinal product*) X (number of units of the medicinal product) / (DoT)
-```
+The CALCULATED_DD is obtained as follows:
+
+`$$`\textrm{CALCULATED DD} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+
 The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Fixed record duration_
@@ -136,9 +136,9 @@ The recipe FIXED MEDICINAL PRODUCT UNIT DURATION allows calculating the days of 
 DoT will be equal to the chosen value for the variable “fixed_duration_days” multiplied by the number of unit of the medicinal product of interest.
 
 The CALCULATED_DD is obtained as follow:
-```
-(total substance amount per medicinal product*) X (number of units of the medicinal product) / (DOT)
-```
+
+`$$`\textrm{CALCULATED DD} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+
 The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe medicinal product unit duration_
