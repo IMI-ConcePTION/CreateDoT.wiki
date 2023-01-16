@@ -56,7 +56,7 @@ Note: Homogeneous unit of measure with different order of magnitude should be co
 
 The DoT is calculated as:
 ```
-DoT = (Number of unit of medicinal products) X (total substance amount per unit of medicinal product) / (daily dose)
+DoT = (Number of unit of medicinal product) X (total substance amount per unit of medicinal product) / (daily dose)
 ```
 Note: to calculate the “total substance amount per medicinal product”, two different sets of parameters can be used depending on the descriptors of the medicinal product of interest that are available in the PRODUCTS table:
 * if the “active substance amount per unit of presentation” is available, the total amount of active substance contained in the medicinal product of interest is obtained multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentations contained in one unit of the medicinal product of interest;
