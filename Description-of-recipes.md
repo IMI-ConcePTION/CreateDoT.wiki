@@ -6,7 +6,8 @@
      3. Amount of pharmaceutical product per day
 * Fixed duration-based recipes
      1. Fixed record duration
-     2. Fixed medicinal product unit duration 
+     2. Fixed medicinal product unit duration
+* [Appendix: computing the total substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product). 
 
 [Back to the Wiki Contents](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents)
 
