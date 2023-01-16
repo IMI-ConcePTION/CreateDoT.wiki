@@ -1,10 +1,12 @@
+## Contents of the description
+
 * DD-based recipes
      1. Units of presentations per day
      2. Active substance amount per day
      3. Amount of pharmaceutical product per day
 * Fixed duration-based recipes
-     4. Fixed record duration
-     5. Fixed medicinal product unit duration 
+     1. Fixed record duration
+     2. Fixed medicinal product unit duration 
 [Back to the Wiki Contents](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents)
 
 ## DD-based recipes
@@ -84,6 +86,14 @@ The CALCULATED_DD is obtained as follow:
 CALCULATED_DD = (total substance amount per medicinal product*) X (number of units of the medicinal product) / (DOT)
 ```
 *see recipe ACTIVE SUBSTANCE AMOUNT PER DAY for the description of the calculation formulas of “total substance amount per medicinal product”
+
+_Examples of recipe Amount of pharmaceutical product per day_
+
+
+* Clobetasol is a corticosteroid. It is a multi-dose tube containing 30 g of cream of to be applied on the skin. The chosen DD correspond to 2 grams of cream/day. Therefore, DoT for one unit of Clobesol will be equal to: 1 unit of medicinal product X 30g / 2g/day= 15 days. The CALCULATED DD will be 1 mg, i.e. 1 unit of medicinal product X 15mg / 15 days
+
+* Droptimolis an antiglaucoma drug, timolol. It is a multi-dose container of eye drops. According to the recommendation of the WHO for establishing a DDD, two eye drops (one in each eye) correspond to 0.1 ml. Therefore, assuming that Droptimol is administered twice daily, a DD of 0.2 ml eye drop solution may be chosen.  Therefore, DoT for a 2 units of Droptimol will be equal to: 2 X 5 / 0,2 ml=50 days. The CALCULATED DD will be 0.5 mg, i.e. 2 unit of medicinal product X 12.5mg / 50 days
+
 
 
 ## Fixed duration-based recipes
