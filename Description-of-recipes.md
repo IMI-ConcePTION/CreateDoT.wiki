@@ -55,7 +55,6 @@ It allows calculating the days of treatment of a drug utilization record based o
 
 It can be used only if the unit of measure of the chosen DD (e.g., 10 mg) is equal to the unit of measure that describes the total active substance amount in the medicinal product of interest (e.g., 100 mg). If the units are different but homogeneous (e.g., mg and g) conversion should be done before starting the calculation. In case the units are not homogeneous, one of the two other DD-based recipes might be used.
 
-
 The DoT is calculated as:
 
 `$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total substance amount per unit of medicinal product)}}{\textrm{DD}}`$$`
@@ -76,25 +75,21 @@ In both examples, the relevant DDDs assigned by the WHO, which correspond to a s
 
 The recipe allows calculating DoT of a drug utilization record based on the total amount pharmaceutical product contained in the relevant medicinal product (100mg of cream) divided by the amount of pharmaceutical product to be taken daily according to the chosen DD (e.g. 5 mg of cream/day).  
 The recipe also calculates the CALCULATED_DD, i.e. the amount of active substance corresponding to the amount of pharmaceutical product chosen as DD.
-It can be applied only if the unit of measure of the chosen DD (e.g. mg) is equal to the unit of measure that describes the total amount of pharmaceutical formulation contained in the medicinal product of interest (e.g. mg). 
-In case this rule does not hold one of the two other DD-based recipes might be used.
-Note: Homogeneous unit of measures with different order of magnitude should be converted upfront locally (e.g., g vs mg).
+It can be applied only if the unit of measure of the chosen DD (e.g., mg) is equal to the unit of measure that describes the total amount of pharmaceutical formulation contained in the medicinal product of interest (e.g. mg). If the units are different but homogeneous (e.g., mg and g) conversion should be done before starting the calculation. In case the units are not homogeneous, one of the two other DD-based recipes might be used.
 The DoT is calculated as:
-```
-DoT = (Number of units of medicinal products prescribed/dispensed) X (total amount of pharmaceutical formulation contained in the medicinal product / (daily dose)
-```
-`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total amount of pharmaceutical formulation contained in the medicinal product)}}{\textrm{DD}}`$$`
+
+`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total amount of pharmaceutical product contained in the medicinal product)}}{\textrm{DD}}`$$`
 
 The CALCULATED_DD is obtained as follow:
-```
-CALCULATED_DD = (total substance amount per medicinal product*) X (number of units of the medicinal product) / (DOT)
-```
+
+`$$`\textrm{CALCULATED DD} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+
+
 The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Amount of pharmaceutical product per day_
 
-
-* Clobetasol is a corticosteroid. It is a multi-dose tube containing 30 g of cream of to be applied on the skin. The chosen DD correspond to 2 grams of cream/day. Therefore, DoT for one unit of Clobesol will be equal to: 1 unit of medicinal product X 30g / 2g/day= 15 days. The CALCULATED DD will be 1 mg, i.e. 1 unit of medicinal product X 15mg / 15 days
+* The medicinal product labelled 'CLOBESOL*CREMA 30G 0,05%' in Italy is a multi-dose tube, containing 30 g of cream of to be applied on the skin, and 0,05% of this total amount (i.e., 30g x 0.05% = 15mg) is a corticosteroid. The investigator assumes that every day the patient uses 2 grams of cream, so DD = 2g/day. Therefore, DoT for one unit of Clobesol will be equal to: (1 unit of medicinal product) X 30g / (2g/day) = 15 days. The CALCULATED DD will be 1 mg/day, i.e. (1 unit of medicinal product) X 15mg / 15 days
 
 * Droptimolis an antiglaucoma drug, timolol. It is a multi-dose container of eye drops. According to the recommendation of the WHO for establishing a DDD, two eye drops (one in each eye) correspond to 0.1 ml. Therefore, assuming that Droptimol is administered twice daily, a DD of 0.2 ml eye drop solution may be chosen.  Therefore, DoT for a 2 units of Droptimol will be equal to: 2 X 5 / 0,2 ml=50 days. The CALCULATED DD will be 0.5 mg, i.e. 2 unit of medicinal product X 12.5mg / 50 days
 
