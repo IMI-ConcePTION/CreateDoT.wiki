@@ -51,23 +51,22 @@ _Examples of recipe Units of presentations per day_
 
 This recipe can be used when the chosen DD is a portion of the total active substance amount contained in the medicinal product of interest.
 
-It allows calculating the days of treatment of a drug utilization record based on the total amount of active substance contained in the corresponding medicinal product(s) divided by the active substance amount to be taken daily according to the chosen DD (e.g. 10 mg per day).  
+It allows calculating the days of treatment of a drug utilization record based on the total amount of active substance contained in the corresponding medicinal product unit(s) divided by the active substance amount to be taken daily according to the chosen DD (e.g., 10 mg per day).  
 
-It can be used only if the unit of measure of the chosen DD (e.g. 10 mg) is equal to the unit of measure that describes the total active substance amount in the medicinal product of interest (e.g. 100 mg). In case this rule does not hold, one of the two other DD-based recipes might be used.
+It can be used only if the unit of measure of the chosen DD (e.g., 10 mg) is equal to the unit of measure that describes the total active substance amount in the medicinal product of interest (e.g., 100 mg). If the units are different but homogeneous (e.g., mg and g) conversion should be done before starting the calculation. In case the units are not homogeneous, one of the two other DD-based recipes might be used.
 
-Note: Homogeneous unit of measure with different order of magnitude should be converted upfront locally (e.g. litres vs millilitres).
 
 The DoT is calculated as:
-```
-DoT = (Number of unit of medicinal product) X (total substance amount per unit of medicinal product) / (daily dose)
-```
+
+`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total substance amount per unit of medicinal product)}}{\textrm{DD}}`$$`
+
 The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Active substance amount per day_
 
 In both examples, the relevant DDDs assigned by the WHO, which correspond to a specific amount of active substance, are used as the assumed DD.  
 
-* ATENOLOLO AHCL is a cardiovascular drug used for treating hypertension and other cardiovascular conditions, atenolol.  It is a tablet-containing medicinal product, and information on the amount of active substance contained in each tablet is available. Therefore, the total active substance amount contained in the medicinal product is calculated multiplying the active substance amount contained in one tablet by the total number of tablets contained in one unit of medicinal product, i.e. 50 X 50 = 2500. Then, DoT for one unit of ATENOLOLO AHCL*50CPR 50MG will be equal to: 1 unit of medicinal product X 2500 mg / 75 mg/day = 33.33 days.
+* The medicinal product labelled 'ATENOLOLO AHCL*50CPR 50MG' in Italy contains 50 tablets, each containing 50 mg of atenol, a cardiovascular drug used for treating hypertension and other cardiovascular conditions. According to the WHO, the DDD of atenol is 75mg/day. The total active substance amount contained in the medicinal product is calculated multiplying the active substance amount contained in one tablet by the total number of tablets contained in one unit of medicinal product, i.e. 50 X 50mg = 2500mg. Then, if the investigaor choosed as DD the DDD of the WHO, the DoT for one unit of this medicinal product will be equal to: (1 unit of medicinal product) X (2500 mg) / 75 mg/day = 33.33 days.
 
 * DEPAKIN is an antiepileptic drug, valproate. It is a medicinal product presented as multi-dose container of an oral solution (i.e. a liquid), and information on the concentration of the active substance contained in the oral solution is available. Thereore, the total active substance amount contained in the medicinal product is calculated multiplying the concentration of the active substance amount in the oral solution by the total amount of oral solution contained in one unit of medicinal product, i.e. 200 X 40= 8000. Then, DoT for 2 units of DEPAKIN*OS FL 40ML 200MG/ML will be equal to: 2 units of medicinal product X 8000 mg / 1500 mg/day = 10.66 days.
 
