@@ -1,5 +1,24 @@
 # CreateDoT
 
+## Contents
+
+* [Context](https://github.com/IMI-ConcePTION/CreateDoT/wiki#context)
+* [Purpose](https://github.com/IMI-ConcePTION/CreateDoT/wiki#purpose)
+* [General consideration and caveat](https://github.com/IMI-ConcePTION/CreateDoT/wiki#general-consideration-and-caveat)
+* [Description of recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
+    * DD-based recipes
+         1. Units of presentations per day
+         2. Active substance amount per day
+         3. Amount of pharmaceutical product per day
+    * Fixed duration-based recipes
+         4. Fixed record duration
+         5. Fixed medicinal product unit duration 
+* [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
+* [Arguments of the function](https://github.com/IMI-ConcePTION/CreateDoT/wiki#parameters-of-the-function)
+* [Glossary](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
+
+
+
 ## Context
 
 When a study is conducted based on electronic healthcare records of dispensings, prescriptions or administration of medicinal products, date of dispensing, prescription or administration is normally known, and it is a well-established assumption that the date of the first record is the start of drug use. However, other information is often incomplete, and assumptions on daily dose and/or duration of the observed drug utilization record need to be made upfront by the investigators. The assumption chosen by the investigators needs to take into account the characteristics of the specific pharmacoepidemiologic study, as well as the specific information available in the data sources included in the study. Since different calculation approaches can be adopted even when data from a unique healthcare data source is considered, in multi-database studies standardization of calculation approaches becomes fundamental to facilitate both the documentation of study methods and the comparison of results from the different contributing data sources. 
