@@ -21,6 +21,8 @@
 
 ## Context
 
+[Back to the Wiki Contents](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents)
+
 When a study is conducted based on electronic healthcare records of dispensings, prescriptions or administration of medicinal products, date of dispensing, prescription or administration is normally known, and it is a well-established assumption that the date of the first record is the start of drug use. However, other information is often incomplete, and assumptions on daily dose and/or duration of the observed drug utilization record need to be made upfront by the investigators. The assumption chosen by the investigators needs to take into account the characteristics of the specific pharmacoepidemiologic study, as well as the specific information available in the data sources included in the study. Since different calculation approaches can be adopted even when data from a unique healthcare data source is considered, in multi-database studies standardization of calculation approaches becomes fundamental to facilitate both the documentation of study methods and the comparison of results from the different contributing data sources. 
 
 ## Purpose
