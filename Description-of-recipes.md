@@ -62,6 +62,7 @@ The DoT is calculated as:
 DoT = (Number of unit of medicinal product) X (total substance amount per unit of medicinal product) / (daily dose)
 ```
 The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
+
 _Examples of recipe Active substance amount per day_
 
 In both examples, the relevant DDDs assigned by the WHO, which correspond to a specific amount of active substance, are used as the assumed DD.  
@@ -78,7 +79,7 @@ The recipe allows calculating DoT of a drug utilization record based on the tota
 The recipe also calculates the CALCULATED_DD, i.e. the amount of active substance corresponding to the amount of pharmaceutical product chosen as DD.
 It can be applied only if the unit of measure of the chosen DD (e.g. mg) is equal to the unit of measure that describes the total amount of pharmaceutical formulation contained in the medicinal product of interest (e.g. mg). 
 In case this rule does not hold one of the two other DD-based recipes might be used.
-Note: Homogeneous unit of measures with different order of magnitude should be converted upfront locally (e.g. g vs mg).
+Note: Homogeneous unit of measures with different order of magnitude should be converted upfront locally (e.g., g vs mg).
 The DoT is calculated as:
 ```
 DoT = (Number of units of medicinal products prescribed/dispensed) X (total amount of pharmaceutical formulation contained in the medicinal product / (daily dose)
