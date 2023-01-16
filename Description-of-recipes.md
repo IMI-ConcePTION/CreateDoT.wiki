@@ -18,6 +18,7 @@ Depending on the type of DD chosen, only one of the three available DD-based rec
 
 Notably, the investigator can choose as the DD the actual prescribed daily dose, whenever available in the MEDICINE table, or to make an assumption and use either the Defined Daily Dose assigned by the WHO or any other assumed DD that, for instance, can be established by the investigator based on the target population of users, the expected indication of use and the information from the Summary of Product Characteristics (SmPCs).
 
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
 ### Units of presentations per day
 
@@ -44,6 +45,8 @@ _Examples of recipe Units of presentations per day_
 
 * LUMIGAN is an anti-glaucoma eye drops, bimatoprost. It available as eye drops in multiple single-dose containers. One single-dose container per day is recommended. Therefore, a DD of 1 single-dose container may be chosen by the investigator. The medicinal product labelled 'LUMIGAN*COLL30FL0,4ML 0,3MG/ML' includes 30 'containers' (units of presentation) of 1.4 ml, each including a concentration of active substance of 0.3mg/ml. If the investigaor chooses DD = 1 single-dose container/day, the DoT for 2 units of medicinal product will be equal to 60 days, i.e. (2 units of medicinal product) X (30 containers) / 1 container/day. The CALCULATED DD will be 1.2 mg, i.e. (1 unit of medicinal product) x (36 mg) / 30 days
 
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
+
 ### Active substance amount per day
 
 This recipe can be used when the chosen DD is a portion of the total active substance amount contained in the medicinal product of interest.
@@ -66,6 +69,8 @@ In both examples, the relevant DDDs assigned by the WHO, which correspond to a s
 * ATENOLOLO AHCL is a cardiovascular drug used for treating hypertension and other cardiovascular conditions, atenolol.  It is a tablet-containing medicinal product, and information on the amount of active substance contained in each tablet is available. Therefore, the total active substance amount contained in the medicinal product is calculated multiplying the active substance amount contained in one tablet by the total number of tablets contained in one unit of medicinal product, i.e. 50 X 50 = 2500. Then, DoT for one unit of ATENOLOLO AHCL*50CPR 50MG will be equal to: 1 unit of medicinal product X 2500 mg / 75 mg/day = 33.33 days.
 
 * DEPAKIN is an antiepileptic drug, valproate. It is a medicinal product presented as multi-dose container of an oral solution (i.e. a liquid), and information on the concentration of the active substance contained in the oral solution is available. Thereore, the total active substance amount contained in the medicinal product is calculated multiplying the concentration of the active substance amount in the oral solution by the total amount of oral solution contained in one unit of medicinal product, i.e. 200 X 40= 8000. Then, DoT for 2 units of DEPAKIN*OS FL 40ML 200MG/ML will be equal to: 2 units of medicinal product X 8000 mg / 1500 mg/day = 10.66 days.
+
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
 ### Amount of pharmaceutical product per day
 
@@ -91,6 +96,7 @@ _Examples of recipe Amount of pharmaceutical product per day_
 
 * Droptimolis an antiglaucoma drug, timolol. It is a multi-dose container of eye drops. According to the recommendation of the WHO for establishing a DDD, two eye drops (one in each eye) correspond to 0.1 ml. Therefore, assuming that Droptimol is administered twice daily, a DD of 0.2 ml eye drop solution may be chosen.  Therefore, DoT for a 2 units of Droptimol will be equal to: 2 X 5 / 0,2 ml=50 days. The CALCULATED DD will be 0.5 mg, i.e. 2 unit of medicinal product X 12.5mg / 50 days
 
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
 
 ## Fixed duration-based recipes
@@ -98,6 +104,8 @@ _Examples of recipe Amount of pharmaceutical product per day_
 The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each unit of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical formulation contained in the medicinal product unit(s) of interest.
 
 The fixed duration-based recipes recipes also generate the CALCULATED_DD, i.e. the amount of active substance that was taken taken daily by the patients according to the a priori assumed duration of the relevant drug utilization record of interest.
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
+
 
 ###  Fixed record duration
 
@@ -118,6 +126,7 @@ _Examples of recipe Fixed record duration_
 
 In the examples 7 and 8, reported below, two different formulation strengths of the same product containing an antipsoriatic drug, acitretin (trade name Neotigason) are reported. The medicinal products have different strengths and number of tablets per package, and a different number of unit of the medicinal product are respectively dispensed. In a study were DOT has to be estimated in women of childbearing age it would be reasonable to assume a fixed_prescr_duration_days irrespective of the formulation strength since, in such a population, prescription of acitretin-based therapy should not exceed 30 days of treatment. The CALCULATED DD for example 7 will be 10 mg, i.e. 300mg X 1 unit of medicinal product / 30 days, while the CALCULATED DD for example 8 will be 75 mg, i.e. 500mg X 3 units of medicinal product / 30 days.
 
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
 ### Fixed medicinal product unit duration 
 This recipe can be applied when the investigator choses to assign a fixed duration to each unit of medicinal product contained in the relevant drug utilization record of interest (e.g. prescription or dispensing record).
@@ -138,6 +147,8 @@ _Examples of recipe medicinal product unit duration_
 
 In the examples 9 an antihypertensive medication containing losartan + idrochlorotiazide (LOSARTAN ID ALM*28CPR 100+25MG) to be administered once daily as oral tablets is reported. Each dispensed unit of medicinal product contains 28 tablets. The investigator may choose to approximate the duration of one unit of medicinal product 30 day to account, for instance, for imperfect treatment adherence. Therefore, DoT for a drug utilization record containing 3 units of LOSARTAN ID ALM*28CPR 100+25MG will be equal to 90 days, i.e. 3 units of medicinal product X 30 days. The CALCULATED DD for substance 1 (i.e. losartan) will be 93.33 mg, i.e. 2800 mg X 3 units of medicinal product / 90 days. The CALCULATED DD for substance 2 (i.e. hydrochlorothiazide) will be 23.33mg, i.e. 700 mg X 3 units of medicinal product / 90 days.
 
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
+
 ## Appendix: computing the total substance amount per medicinal product
 
 To calculate the “total substance amount per medicinal product”, two different sets of parameters can be used depending on the descriptors of the medicinal product of interest that are available in the PRODUCTS table:
@@ -145,3 +156,5 @@ To calculate the “total substance amount per medicinal product”, two differe
 * if the “active substance amount per unit of presentation” is available, the total amount of active substance contained in the medicinal product of interest is obtained multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentations contained in one unit of the medicinal product of interest;
 
 * if the “concentration of the active substance” contained in the medicinal product is available, the total amount of active substance in the medicinal product of interest is obtained multiplying the concentration of the active substance contained in the medicinal product by the total amount of pharmaceutical product contained in the medicinal product.
+
+[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
