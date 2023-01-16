@@ -95,10 +95,48 @@ _Examples of recipe Amount of pharmaceutical product per day_
 
 ## Fixed duration-based recipes
 
+The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each unit of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical formulation contained in the medicinal product unit(s) of interest.
+
+The fixed duration-based recipes recipes also generate the CALCULATED_DD, i.e. the amount of active substance that was taken taken daily by the patients according to the a priori assumed duration of the relevant drug utilization record of interest.
+
 ###  Fixed record duration
 
-### Fixed medicinal product unit duration 
+This recipe can be applied when the investigator choses to assign a fixed duration to each drug utilization record.
+The DOT of each drug utilization record of interest will be equal to the duration a priori assumed.
 
+The recipe FIXED RECORD DURATION allows calculating the days of treatment a drug utilization record based on the assumption that each record corresponds to a fixed treatment duration (e.g. 30 days), irrespective from the amount of active substance, number of dosage units and pharmaceutical product taken per day, and even the number of units of medicinal product prescribed/dispensed. This recipe may be chosen whenever the daily dose varies significantly across patients and indications of use, while a fixed duration of each drug utilization record can be assumed based on the expected prescribing behaviours and/or recommendations.
+
+DoT will be equal to the a priori chosen duration of the drug utilization records of interest.
+
+The CALCULATED_DD is obtained as follow:
+```
+(total substance amount per medicinal product*) X (number of units of the medicinal product) / (DoT)
+```
+The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
+
+_Examples of recipe Fixed record duration_
+
+In the examples 7 and 8, reported below, two different formulation strengths of the same product containing an antipsoriatic drug, acitretin (trade name Neotigason) are reported. The medicinal products have different strengths and number of tablets per package, and a different number of unit of the medicinal product are respectively dispensed. In a study were DOT has to be estimated in women of childbearing age it would be reasonable to assume a fixed_prescr_duration_days irrespective of the formulation strength since, in such a population, prescription of acitretin-based therapy should not exceed 30 days of treatment. The CALCULATED DD for example 7 will be 10 mg, i.e. 300mg X 1 unit of medicinal product / 30 days, while the CALCULATED DD for example 8 will be 75 mg, i.e. 500mg X 3 units of medicinal product / 30 days.
+
+
+### Fixed medicinal product unit duration 
+This recipe can be applied when the investigator choses to assign a fixed duration to each unit of medicinal product contained in the relevant drug utilization record of interest (e.g. prescription or dispensing record).
+
+The DOT of each drug utilization record will be equal to the assumed duration of each unit of medicinal product of interest multiplied by the number of units of the medicinal product contained in the relevant drug utilization record of interest.
+
+The recipe FIXED MEDICINAL PRODUCT UNIT DURATION allows calculating the days of treatment of a drug utilization record based on assumption that each unit of the medicinal product of interest corresponds to a fixed treatment duration (e.g. 30 days), irrespective from amount of active substance, number of dosage units and pharmaceutical product taken per day. This recipe may be chosen when the number of dosage units, the amount of active substance and the amount of pharmaceutical product per day vary significantly across patients and indications of drug use while a fixed duration of each unit of the medicinal product of interest can be assumed based on recommended dosing schedule.
+
+DoT will be equal to the chosen value for the variable “fixed_duration_days” multiplied by the number of unit of the medicinal product of interest.
+
+The CALCULATED_DD is obtained as follow:
+```
+(total substance amount per medicinal product*) X (number of units of the medicinal product) / (DOT)
+```
+The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
+
+_Examples of recipe medicinal product unit duration_
+
+In the examples 9 an antihypertensive medication containing losartan + idrochlorotiazide (LOSARTAN ID ALM*28CPR 100+25MG) to be administered once daily as oral tablets is reported. Each dispensed unit of medicinal product contains 28 tablets. The investigator may choose to approximate the duration of one unit of medicinal product 30 day to account, for instance, for imperfect treatment adherence. Therefore, DoT for a drug utilization record containing 3 units of LOSARTAN ID ALM*28CPR 100+25MG will be equal to 90 days, i.e. 3 units of medicinal product X 30 days. The CALCULATED DD for substance 1 (i.e. losartan) will be 93.33 mg, i.e. 2800 mg X 3 units of medicinal product / 90 days. The CALCULATED DD for substance 2 (i.e. hydrochlorothiazide) will be 23.33mg, i.e. 700 mg X 3 units of medicinal product / 90 days.
 
 ## Appendix: computing the total substance amount per medicinal product
 
