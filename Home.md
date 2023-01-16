@@ -6,13 +6,13 @@
 * [Purpose](https://github.com/IMI-ConcePTION/CreateDoT/wiki#purpose)
 * [General consideration and caveat](https://github.com/IMI-ConcePTION/CreateDoT/wiki#general-consideration-and-caveat)
 * [Description of recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
-    * DD-based recipes
-         1. Units of presentations per day
-         2. Active substance amount per day
-         3. Amount of pharmaceutical product per day
-    * Fixed duration-based recipes
-         4. Fixed record duration
-         5. Fixed medicinal product unit duration 
+    * [DD-based recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#dd-based-recipes)
+         1. [Units of presentations per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#units-of-presentations-per-day)
+         2. [Active substance amount per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#active-substance-amount-per-day)
+         3. [Amount of pharmaceutical product per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#amount-of-pharmaceutical-product-per-day)
+    * [Fixed duration-based recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-duration-based-recipes)
+         1. [Fixed record duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-record-duration)
+         2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-medicinal-product-unit-duration) 
 * [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
 * [Arguments of the function](https://github.com/IMI-ConcePTION/CreateDoT/wiki#parameters-of-the-function)
 * [Glossary](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
