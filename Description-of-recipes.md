@@ -29,7 +29,7 @@ The recipe can be used only if the DD chosen by the investigator is homogeneous 
 
 The DoT is calculated as:
 
-`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(number of units of presentation contained in each unit of medicinal product)}}{\textrm{daily dose}}`$$`
+`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(number of units of presentation contained in each unit of medicinal product)}}{\textrm{DD}}`$$`
 
 The CALCULATED_DD is obtained as follow:
 
