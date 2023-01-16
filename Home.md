@@ -56,49 +56,21 @@ The function assumes that every record represents one prescription or dispensing
 
 ## Parameters of the function
 
-- **General**
+```
+output <- CreateDOT(dataframe = input, 
+                    recipe = ["Prescribed quantity"/"Substance amount"/"Total substance amount"/"Prescribed quantity-DD calculation"], 
+                    output_var = "DOT_recipe_1", 
+                    disp_num_medicinal_product = "disp_num_medicinal_product",  
+                    unit_of_presentation_num = "unit_of_presentation_num", 
+                    presc_quantity_per_day = "presc_quantity_per_day",
+                    subst_amount_per_form = "subst_amount_per_form",
+                    subst_amount_per_form_unit = "unit_subst_amount_per_form",
+                    dd = "dd",
+                    dd_unit = "unit_dd"
+                    ) 
+```
 
-   - **dataframe**: the input data.table, must be an object in the environment 
-   - **recipe**: a string specifying the recipe, currently available
-        - "Prescribed quantity"
-        - "Substance amount"
-        - "Total substance amount"
-        - "Prescribed quantity-DD calculation"  
-   - **output_var**: a string specifying the name of the variable that will be created containing days of treatment. Default = “days_of_treatment”
-   - **output_dd1**: a string specifying the name of an additional variable that will be created containing the calculated dd of an active substance 1
-   - **output_dd2**: a string specifying the name of an additional variable that will be created containing the calculated dd of an active substance 2
-   - **output_dd3**: a string specifying the name of an additional variable that will be created containing the calculated dd of an active substance 3
-
-- **Recipe parameters** 
-   - for recipe "Prescribed quantity"
-        - **disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units of medicinal product dispensed (typically: the number of packages)
-        - **unit_of_presentation_num**: a string specifying the name of variable containing the number of prescribed or dispensed number of units of presentation of the product (typically: the number of tables; or: the number of bottles)
-        - **presc_quantity_per_day**: a string specifying the name of variable containing prescribed quantity of units of presentation  to be taken daily
-    - for recipe "Substance amount"
-        - **disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units of medicinal product dispensed (typically: the number of packages)
-        - **subst_amount_per_form**: a string specifying the name of variable containing the amount of active principle in a dose form
-        - **subst_amount_per_form_unit**: a string specifying the name of variable containing units of the total amount of active ingredient in a dose form   
-        - **unit_of_presentation_num**: a string specifying the name of variable containing the number of prescribed or dispensed number of units of presentation of the product (typically: the number of tables; or: the number of bottles)
-        - **dd**: a string specifying the name of variable containing the daily dose 
-        - **dd_unit**: a string specifying the name of variable containing unit of measurement of dose attributed to the DD
-
-    - for recipe "Total substance amount"
-        - **disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units of medicinal product dispensed (typically: the number of packages)
-        - **total_amount_per_medicinal_product**: a string specifying the name of variable containing the quantity of the active principle per unit of medicinal product  
-        - **total_amount_per_medicinal_product_unit** : a string specifying the name of variable containing units of the total quantity of the active principle per unit of medicinal product
-        - **dd**: a string specifying the name of variable containing the daily dose 
-        - **dd_unit**: a string specifying the name of variable containing unit of measurement of dose attributed to the DD
-
-    - for recipe "Prescribed quantity-DD calculation"  
-        - **disp_num_medicinal_product**:  a string specifying the name of variable containing the number of units of medicinal product dispensed (typically: the number of packages)
-        - **unit_of_presentation_num**: a string specifying the name of variable containing the number of prescribed or dispensed number of units of presentation of the product (typically: the number of tables; or: the number of bottles)
-        - **presc_quantity_per_day**: a string specifying the name of variable containing prescribed quantity of unit of presentations to be taken daily
-        - **subst_amount_per_form_subst1**: a string specifying the name of variable containing the quantity of the active ingredient 1 per dose form or unit of presentation
-        - **subst_amount_per_form_subst2** (optional): a string specifying the name of variable containing the quantity of the active ingredient 2 per dose form or unit of presentation
-        - **subst_amount_per_form_subst3** (optional): a string specifying the name of variable containing the quantity of the active ingredient 3 per dose form or unit of presentation
-        - **subst_amount_per_form_subst1_unit**: a string specifying the name of variable containing the unit of measure of active ingredient 1
-        - **subst_amount_per_form_subst2_unit** (optional): a string specifying the name of variable containing the unit of measure of active ingredient 2
-        - **subst_amount_per_form_subst3_unit** (optional): a string specifying the name of variable containing the unit of measure of active ingredient 3
+...
 
 ## Test examples
 
