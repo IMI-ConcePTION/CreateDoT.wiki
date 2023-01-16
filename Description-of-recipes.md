@@ -141,7 +141,7 @@ The calculation of “total substance amount per medicinal product” is describ
 
 _Examples of recipe medicinal product unit duration_
 
-* The medicinal product lablled 'LOSARTAN ID ALM*28CPR 100+25MG' in Italy contains 28 oral tablets of an antihypertensive medication. Each tablet contains 100g of  losartan and 25 mg of idrochlorotiazide, to be administered once daily. The total amount of substance 1 (i.e., losartan) is 28 x 100mg = 2800 mg, and the total amount of substance 2 (i.e., hydrochlorothiazide) is 28 x 25mg = 700mg. 
+* The medicinal product labelled 'LOSARTAN ID ALM*28CPR 100+25MG' in Italy contains 28 oral tablets of an antihypertensive medication. Each tablet contains 100g of losartan (substance 1) and 25 mg of idrochlorotiazide (substance 2), to be administered once daily. The total amount of substance 1 (i.e., losartan) is 28 x 100mg = 2800 mg, and the total amount of substance 2 (i.e., hydrochlorothiazide) is 28 x 25mg = 700mg. 
 The investigator may choose to approximate the duration of one unit of medicinal product 30 day to account, for instance, for imperfect treatment adherence. Therefore, DoT for a drug utilization record containing 3 units of this medicinal product will be equal to 90 days, i.e. (3 units of medicinal product) X 30 days. The CALCULATED DD for substance 1 (i.e., losartan) will be 93.33 mg, i.e. (3 units of medicinal product) x 2800 mg/90 days. The CALCULATED DD for substance 2 (i.e., hydrochlorothiazide) will be 23.33mg, i.e. (3 units of medicinal product) x 700mg/90 days.
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
