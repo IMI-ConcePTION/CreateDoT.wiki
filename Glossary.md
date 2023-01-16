@@ -10,7 +10,7 @@ It is uniquely identified by a national or international marketing authorization
 
 A medicinal product may contain, for instance, one or more blisters and a defined number of tablets or capsules, or it may correspond to a solution containing a defined concentration of one or more active substances, for instance a bottle of syrup. A medicinal product may contain one or more vials of an injectable solution, one multi-dose container of eye drops or even a defined number of single-dose eye drop containers... 
 
-<i>In the ConcePTION CDM, the code of the medicinal product is stored in the variable medicinal_product_id which is the linkage key between the MEDICINES and the PRODUCTS tables. In PRODUCTS, the description of the medicinal product in the local langiage can also be stored, in the variable medicinal_product_name.</i>
+<i>In the ConcePTION CDM, the code of the medicinal product is stored in the variable medicinal_product_id which is the linkage key between the MEDICINES and the PRODUCTS tables. In PRODUCTS, the description of the medicinal product in the local language can also be stored, in the variable medicinal_product_name.</i>
 
 ## Drug utilization record
 
