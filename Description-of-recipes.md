@@ -29,11 +29,11 @@ The recipe can be used only if the DD chosen by the investigator is homogeneous 
 
 The DoT is calculated as:
 
-`$$`\textrm{DoT} = \frac{\textrm{Number of units of medicinal products}\times \textrm{(number of units of presentation contained in each unit of medicinal product)}}{\textrm{daily dose}}`$$`
+`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(number of units of presentation contained in each unit of medicinal product)}}{\textrm{daily dose}}`$$`
 
 The CALCULATED_DD is obtained as follow:
 
-`$$`\textrm{CALCULATED DD} = \frac{\textrm{(total substance amount per medicinal product)}\times \textrm{(number of units of medicinal product)}}{\textrm{DoT}}`$$`
+`$$`\textrm{CALCULATED DD} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
 
 
 *see recipe ACTIVE SUBSTANCE AMOUNT PER DAY for the description of the calculation formulas of “total substance amount per medicinal product”
