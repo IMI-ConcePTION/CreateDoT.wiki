@@ -58,7 +58,7 @@ The function assumes that every record represents one prescription or dispensing
 
 ```
 output <- CreateDOT(dataframe = input, 
-                    recipe = ["Prescribed quantity"/"Substance amount"/"Total substance amount"/"Prescribed quantity-DD calculation"], 
+                    recipe = ["Units of presentations per day"/"Active substance amount per day"/"Amount of pharmaceutical product per day"/"Fixed record duration"/"Fixed medicinal product unit duration"], 
                     output_var = "DOT_recipe_1", 
                     disp_num_medicinal_product = "disp_num_medicinal_product",  
                     unit_of_presentation_num = "unit_of_presentation_num", 
