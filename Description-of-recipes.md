@@ -14,7 +14,10 @@
 
 ## DD-based recipes
 
-When using the recipes of this family, the investigator must choose a specific daily dose (DD). There are three possible recipes, according to the mesure the investigator chooses for the DD: a defined number of units of presentation (e.g., 1 tablet/day of low-dose aspirin), a defined amount of active substance (e.g., 10 milligrams/day of aspirin) or a defined amount of pharmaceutical product in a multi-dose container (e.g., 10 millilitres/day of cough syrup). 
+When using the recipes of this family, the investigator must choose a specific daily dose (DD). There are three possible recipes, according to the mesure the investigator chooses for the DD: 
+* a defined number of units of presentation (e.g., 1 tablet/day of low-dose aspirin), or 
+* a defined amount of active substance (e.g., 10 milligrams/day of aspirin), or 
+* a defined amount of pharmaceutical product in a multi-dose container (e.g., 10 millilitres/day of cough syrup). 
 
 Notably, the investigator may choose as the DD the actual <b>prescribed daily dose</b>, whenever available in the MEDICINES table. Another common option is to use the <b>Defined Daily Dose assigned by the WHO</b>. Other assumptions on the DD are possible, based on many elements: the target population of users, the expected indication of use, and/or the information from the Summary of Product Characteristics (SmPCs).
 
