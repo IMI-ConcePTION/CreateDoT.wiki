@@ -40,7 +40,7 @@ The DoT is calculated as:
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-`$$`\textrm{CALCULATED_DD_active_subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+`$$`\textrm{CALCULATED DD} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
 
 The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#appendix-computing-the-total-substance-amount-per-medicinal-product).
 
