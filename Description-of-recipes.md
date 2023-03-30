@@ -111,7 +111,7 @@ The fixed duration-based recipes recipes also generate the CALCULATED_DD_active_
 
 ###  Fixed record duration
 
-This recipe can be applied when the investigator choses to assign a fixed duration to each drug utilization record.
+This recipe can be applied when the investigator chooses to assign a fixed duration to each drug utilization record.
 The DoT of each drug utilization record of interest will be equal to the duration assumed <i>a priori</i> (e.g. 30 days), irrespective from everything else (the number of units of presentations, the strength, the amount of pharmaceutical product contained in each medicinal product, and even the number of units of medicinal product in the drug utilization record). This recipe may be chosen whenever the daily dose varies significantly across patients and indications of use, while a fixed duration of each drug utilization record can be assumed based on the expected prescribing behaviours and/or recommendations.
 
 `$$`\textrm{DoT} = \textrm{(fixed duration of the drug utilization record)}`$$`
@@ -129,7 +129,7 @@ Consider two medicinal products, labelled respectively 'NEOTIGASON 30CPS 10MG' a
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
 ### Fixed medicinal product unit duration 
-This recipe can be applied when the investigator choses to assign a fixed duration (e.g., 30 days) to each unit of medicinal product contained in the relevant drug utilization record of interest, irrespective from the number of unit of presentations, the strength or the amount of pharmaceutical product contained in each unit of medicinal product. 
+This recipe can be applied when the investigator chooses to assign a fixed duration (e.g., 30 days) to each unit of medicinal product contained in the relevant drug utilization record of interest, irrespective from the number of unit of presentations, the strength or the amount of pharmaceutical product contained in each unit of medicinal product. 
 
 This recipe may be chosen when the number of dosage units, the amount of active substance and the amount of pharmaceutical product per day vary significantly across patients and indications of drug use while a fixed duration of each unit of the medicinal product of interest can be assumed based on recommended dosing schedule.
 
