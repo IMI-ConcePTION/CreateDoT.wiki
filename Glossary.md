@@ -40,8 +40,8 @@ The quantity of active substance contained in one unit of presentation may be st
         * either the mass of active principle as a fraction of the mass of the pharmaceutical dose form in each unit of presentation (e.g., 30g of cream containg 0,05% of active principle, that is, 1.5mg of active principle), or 
         * the ratio between the mass of active principle and the volume of  pharmaceutical dose form in each unit of presentation (e.g., a contained of 5ml of eye drops, with concentration of 2.5mg/ml).
 
-<i>In the PRODUCTS table of the ConcePTION CDM, the amount of active substance can be described by two sets of variables, according to whether it is available as a direct measurement or a concentration
-   * direct measurements are stored in the variable subst1_amount_per_form, whose unit of measurement is stored in subst1_amount_unit. If the medicinal product contains multiple active principles, their amount is stored also in subst2_amount_per_form/subst2_amount_unit and if necessary subst3_amount_per_form/subst3_amount_unit. 
-   * concentration is stored in subst1_concentration, whose unit is is stored in subst1_concentration_unit (e.g, mg/ml). If the medicinal product contains multiple active principles, their concentration is stored also in subst2_concentration/subst2_concentration_unit and if necessary subst3_concentration/subst3_concentration_unit. </i>
+<i>In the PRODUCTS table of the ConcePTION CDM, the amount of active substance can be described by two sets of variables, according to whether it is available as a direct measurement or a concentration</i>
+   * <i> direct measurements are stored in the variable subst1_amount_per_form, whose unit of measurement is stored in subst1_amount_unit. If the medicinal product contains multiple active principles, their amount is stored also in subst2_amount_per_form/subst2_amount_unit and if necessary subst3_amount_per_form/subst3_amount_unit. </i>
+   * <i> concentration is stored in subst1_concentration, whose unit is is stored in subst1_concentration_unit (e.g, mg/ml). If the medicinal product contains multiple active principles, their concentration is stored also in subst2_concentration/subst2_concentration_unit and if necessary subst3_concentration/subst3_concentration_unit. </i>
 
 
