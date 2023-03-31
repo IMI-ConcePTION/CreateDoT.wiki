@@ -5,7 +5,7 @@ To calculate the “total substance amount per medicinal product”, two differe
 <i>In the ConcePTION CDM, ...</i>
 
 
-   * if the “concentration of the active substance” contained in the medicinal product is available, the total amount of active substance in the medicinal product of interest is obtained multiplying the concentration of the active substance contained in the medicinal product by the total amount of pharmaceutical product contained in the medicinal product. If the medicinal product contains many units of presentation (e.g., 30 dispensers of drops) the total amount of pharmaceutical product contained in the medicinal product can be obtain multiplying the amount of pharmaceutical product contained in a pharmaceutical dose form by the number of units of presentations. 
+   * if the “concentration of the active substance” contained in the pharmaceutical form of the medicinal product is available, the total amount of active substance in the medicinal product of interest is obtained multiplying the concentration of the active substance contained in the pharmaceutical form of the medicinal product by the total amount of pharmaceutical product contained in the medicinal product. If the medicinal product contains many units of presentation (e.g., 30 dispensers of drops) the total amount of pharmaceutical product contained in the medicinal product can be obtain multiplying the amount of pharmaceutical product contained in a pharmaceutical dose form by the number of units of presentations. 
 
 <i>In the ConcePTION CDM, ...</i>
 
