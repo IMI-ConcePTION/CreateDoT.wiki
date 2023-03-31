@@ -1,5 +1,7 @@
 The definitions listed here are inspired by the document Standard Terms of the European Directorate for the Quality of Medicines (EDQM) available [at this link](https://www.edqm.eu/documents/52006/389906/standard_terms_introduction_and_guidance_for_use.pdf/c31aaa23-59cc-8d3d-e394-ffe425bf9b7e?t=1649082718997). We also indicate the variables capturing the definitions in the [ConcePTION Common Data Model (CDM)](https://docs.google.com/spreadsheets/d/1hc-TBOfEzRBthGP78ZWIa13C0RdhU7bK/edit#gid=413205035).
 
+This page is part of the wiki of the CreateDoT function: find [here](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents) the Table of Contents of the wiki.
+
 ## Medicinal product 
 It is uniquely identified by a national or international marketing authorization code. Some examples of medicinal products marketed in Italy are 
 * 'ATENOLOLO AHCL 50CPR 50MG', which includes 50 tablets, each containing 50 mg of atenol, a cardiovascular drug used for treating hypertension and other cardiovascular conditions
