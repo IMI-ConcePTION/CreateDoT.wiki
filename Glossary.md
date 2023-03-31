@@ -24,18 +24,11 @@ Units of presentation are used to describe strength or quantity in terms of a co
 
 <i>In the PRODUCTS table of the ConcePTION CDM, this is described by the variable unit_of_presentation_type: its vocabulary listed [here](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=311052390) corresponds to the “unit of presentation” controlled vocabulary of the EDQM.</i>
 
-## Pharmaceutical product
+## (Pharmaceutical) dose form or pharmaceutical product
 
-The pharmaceutical product is the substance that contains the active product. Qualitative and quantitative composition of a medicinal product in the dose form authorised for administration by a medicines regulatory agency and as represented with any corresponding regulated product information, e.g. 'cream'. The amount of pharmaceutical product is different from the substance amount per product (see below): dicloreum (medicinal product) is a tube containing 100 mg of cream (amount of pharmaceutical product) including 1 mg of diclofenac (substance amount per product). 
+The pharmaceutical product is the substance that contains the active product, as authorised for administration by a medicines regulatory agency and as represented with any corresponding regulated product information, e.g. 'cream'. It is intended here as a generalised version of the pharmaceutical dose form administrable to patients (e.g., capsule, tablet, powder, solution) that is contained in the medicinal product.  Depending on the specific type of dose form, a dose form can be taken by the patient as it is (e.g., 1 tablet) or as a defined part of the total content of medicinal product (e.g., 1 spoon of syrup, 5 ml of cream). In some cases, the dose form has the same name of the unit of presentation (e.g., tablet, capsule). The amount of pharmaceutical product is different from the substance amount per product (see below): dicloreum (medicinal product) is a tube containing 100 mg of cream (amount of pharmaceutical product) including 1 mg of diclofenac (substance amount per product). 
 
-<i>In the PRODUCTS table of the ConcePTION CDM, the amount of pharmaceutical product is stored in the variable concentration_total_content, whose unit of measurement is stored in the variable concentration_total_content_unit. For example: a tube containing 60 mg of cream (concentration_total_content = 60, concentration_total_content_unit = mg), or a bottle containing 100ml of oral solution (concentration_total_content = 100, concentration_total_content_unit = ml). 
-</i>
-
-## Dose form
-
-It is intended here as a generalised version of the pharmaceutical dose form administrable to patients (e.g., capsule, tablet, powder, solution) that is contained in the medicinal product.  Depending on the specific type of dose form, a dose form can be taken by the patient as it is (e.g., 1 tablet) or as a defined part of the total content of medicinal product (e.g., 1 spoon of syrup, 5 ml of cream). In some cases, the dose form has the same name of the unit of presentation (e.g., tablet, capsule). 
-
-<i>In the PRODUCTS table of the ConcePTION CDM, this is described by the variable administration_dose_form, whose vocabulary listed [here](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=1593059599) corresponds to the “basic dose form” controlled vocabulary of the EDQM.</i>
+<i>In the PRODUCTS table of the ConcePTION CDM, the categorical variable representing the pharmaceutical dose form is the variable administration_dose_form, whose vocabulary listed [here](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=1593059599) corresponds to the “basic dose form” controlled vocabulary of the EDQM. The amount of pharmaceutical product is stored in the variable concentration_total_content, whose unit of measurement is stored in the variable concentration_total_content_unit. For example: a tube containing 60 mg of cream (concentration_total_content = 60, concentration_total_content_unit = mg), or a bottle containing 100ml of oral solution (concentration_total_content = 100, concentration_total_content_unit = ml). If the mdicinal product contains multiple units of presentation, this variable refers to each unit of presentation.</i>
 
 ## Substance amount per form
 
