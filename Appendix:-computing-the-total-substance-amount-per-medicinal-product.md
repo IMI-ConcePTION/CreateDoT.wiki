@@ -1,11 +1,11 @@
 To calculate the “total substance amount per medicinal product”, two different sets of parameters can be used depending on the descriptors of the medicinal product of interest that are available:
 
-if the “active substance amount per unit of presentation” is available, the total amount of active substance contained in the medicinal product of interest is obtained multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentations contained in one unit of the medicinal product of interest;
+   * if the “active substance amount per unit of presentation” is available, the total amount of active substance contained in the medicinal product of interest is obtained multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentations contained in one unit of the medicinal product of interest;
 
 <i>In the ConcePTION CDM, ...</i>
 
 
-if the “concentration of the active substance” contained in the medicinal product is available, the total amount of active substance in the medicinal product of interest is obtained multiplying the concentration of the active substance contained in the medicinal product by the total amount of pharmaceutical product contained in the medicinal product. If the medicinal product contains many units of presentation (e.g., 30 dispensers of drops) the total amount of pharmaceutical product contained in the medicinal product can be obtain multiplying the amount of pharmaceutical product contained in a pharmaceutical dose form by the number of units of presentations. 
+   * if the “concentration of the active substance” contained in the medicinal product is available, the total amount of active substance in the medicinal product of interest is obtained multiplying the concentration of the active substance contained in the medicinal product by the total amount of pharmaceutical product contained in the medicinal product. If the medicinal product contains many units of presentation (e.g., 30 dispensers of drops) the total amount of pharmaceutical product contained in the medicinal product can be obtain multiplying the amount of pharmaceutical product contained in a pharmaceutical dose form by the number of units of presentations. 
 
 <i>In the ConcePTION CDM, ...</i>
 
