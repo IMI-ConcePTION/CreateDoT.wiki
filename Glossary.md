@@ -32,12 +32,16 @@ The pharmaceutical product is the substance that contains the active product, as
 
 <i>In the PRODUCTS table of the ConcePTION CDM, the categorical variable representing the pharmaceutical dose form is the variable administration_dose_form, whose vocabulary listed [here](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=1593059599) corresponds to the “basic dose form” controlled vocabulary of the EDQM. The amount of pharmaceutical product is stored in the variable concentration_total_content, whose unit of measurement is stored in the variable concentration_total_content_unit. For example: a tube containing 60 mg of cream (concentration_total_content = 60, concentration_total_content_unit = mg), or a bottle containing 100ml of oral solution (concentration_total_content = 100, concentration_total_content_unit = ml). If the mdicinal product contains multiple units of presentation, this variable refers to each unit of presentation.</i>
 
-## Substance amount per form
+## Substance amount or concentration of active substance per unit of presentation
 
-It is the amount of active substance contained in one administrable dose form contained in a medicinal product (e.g. tablet containing 10mg ramipril, suppository containing 500mg of acetaminophen). 
+The quantity of active substance contained in one unit of presentation may be stored in the data in two different manners
+   * as a direct measurement (e.g. tablet containing 10mg ramipril, suppository containing 500mg of acetaminophen); 
+   * as a concentration; this may itself mean two different things 
+        * either the mass of active principle as a fraction of the mass of the pharmaceutical dose form in each unit of presentation (e.g., 30g of cream containg 0,05% of active principle, that is, 1.5mg of active principle), or 
+        * the ratio between the mass of active principle and the volume of  pharmaceutical dose form in each unit of presentation (e.g., a contained of 5ml of eye drops, with concentration of 2.5mg/ml).
 
-<i>In the PRODUCTS table of the ConcePTION CDM, the amount of active substance is described in the variable subst1_amount_per_form, whose unit of measurement is stored in subst1_amount_unit. If the medicinal product contains multiple active principles, their amount is stored also in subst2_amount_per_form/subst2_amount_unit and if necessary subst3_amount_per_form/subst3_amount_unit. The amount of active substance is represented by a mass (e.g., mg) or by a concentration (e.g, mg/ml), according to the nature of the pharmaceutical form of the medicinal product (i.e., if it is a solid or a liquid).</i>
+<i>In the PRODUCTS table of the ConcePTION CDM, the amount of active substance can be described by two sets of variables, according to whether it is available as a direct measurement or a concentration
+   * direct measurements are stored in the variable subst1_amount_per_form, whose unit of measurement is stored in subst1_amount_unit. If the medicinal product contains multiple active principles, their amount is stored also in subst2_amount_per_form/subst2_amount_unit and if necessary subst3_amount_per_form/subst3_amount_unit. 
+   * concentration is stored in subst1_concentration, whose unit is is stored in subst1_concentration_unit (e.g, mg/ml). If the medicinal product contains multiple active principles, their concentration is stored also in subst2_concentration/subst2_concentration_unit and if necessary subst3_concentration/subst3_concentration_unit. </i>
 
-## Substance concentration
 
-It expresses the fraction of total active substance amount on the total mass or volume of the pharmaceutical product contained in the medicinal products (e.g., a cough syrup containing carbocisteine at a concentration of 750 mg/15 ml) 
