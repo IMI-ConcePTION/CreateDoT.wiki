@@ -1,4 +1,4 @@
-To calculate the “total substance amount per medicinal product”, two different sets of parameters can be used depending on the available descriptors of the medicinal product of interest:
+To calculate the “total active substance amount per medicinal product”, two different sets of parameters can be used depending on the available descriptors of the medicinal product of interest:
 
    * if the “active substance amount per unit of presentation” is available, the total amount of active substance contained in the medicinal product of interest is obtained multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentations contained in one unit of the medicinal product of interest; <i>In the ConcePTION CDM, the total substance amount is obtained as follows: </i> (subst_amount1_per_form) X (unit_of_presentation_num) 
 
