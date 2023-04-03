@@ -62,9 +62,9 @@ It can be used only if the unit of measure of the chosen DD (e.g., 10 mg) is equ
 
 The DoT is calculated as:
 
-`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total substance amount per unit of medicinal product)}}{\textrm{DD}}`$$`
+`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total active substance amount per unit of medicinal product)}}{\textrm{DD}}`$$`
 
-The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
+The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Active substance amount per day_
 
@@ -89,9 +89,9 @@ The DoT is calculated as:
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}`$$`
 
-The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
+The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Amount of pharmaceutical product per day_
 
@@ -118,13 +118,13 @@ The DoT of each drug utilization record of interest will be equal to the duratio
 
 The CALCULATED_DD_active_subst is obtained as follows:
 
-`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}`$$`
 
-The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
+The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe Fixed record duration_
 
-Consider two medicinal products, labelled respectively 'NEOTIGASON 30CPS 10MG' and 'NEOTIGASON 20CPS 25MG'. The former contains 30 tablets of 10mg, the latter 20 tablets of 25mg of the same antipsoriatic drug, acitretin. The total substance amount contained in one unit of medicinal product is 30 x 10mg = 300mg in the first example, and 20 x 25mg = 500mg in the second example. In a study were DoT has to be estimated in women of childbearing age it would be reasonable to assume a fixed duration, since this product has a teratogenic potential and its use in this population must be strictly controlled: the recommendation is that prescription of acitretin-based therapy should not exceed 30 days of treatment. Therefore, DoT = 30 days, in both examples. The CALCULATED_DD_active_subst for one drug utilization record containing 1 unit of the first medicinal product will be 10 mg, i.e. (1 unit of medicinal product) x 300mg / (30 days). The CALCULATED_DD_active_subst for one drug utilization record containing 3 units of the second medicinal product will be 25mg/day, i.e. (3 units of medicinal product) x 500mg/ 30 days.
+Consider two medicinal products, labelled respectively 'NEOTIGASON 30CPS 10MG' and 'NEOTIGASON 20CPS 25MG'. The former contains 30 tablets of 10mg, the latter 20 tablets of 25mg of the same antipsoriatic drug, acitretin. The total active substance amount contained in one unit of medicinal product is 30 x 10mg = 300mg in the first example, and 20 x 25mg = 500mg in the second example. In a study were DoT has to be estimated in women of childbearing age it would be reasonable to assume a fixed duration, since this product has a teratogenic potential and its use in this population must be strictly controlled: the recommendation is that prescription of acitretin-based therapy should not exceed 30 days of treatment. Therefore, DoT = 30 days, in both examples. The CALCULATED_DD_active_subst for one drug utilization record containing 1 unit of the first medicinal product will be 10 mg, i.e. (1 unit of medicinal product) x 300mg / (30 days). The CALCULATED_DD_active_subst for one drug utilization record containing 3 units of the second medicinal product will be 25mg/day, i.e. (3 units of medicinal product) x 500mg/ 30 days.
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
@@ -139,9 +139,9 @@ DoT will be equal to the chosen value for the fixed duration of the medicinal pr
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}`$$`
 
-The calculation of “total substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
+The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
 _Examples of recipe medicinal product unit duration_
 
