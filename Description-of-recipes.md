@@ -7,7 +7,7 @@
 * [Fixed duration-based recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-duration-based-recipes)
      1. [Fixed record duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-record-duration)
      2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-medicinal-product-unit-duration)
-* [Appendix: computing the total substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product)
+* [Appendix: computing the total active substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 * [Glossary](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
 
 [Back to the Wiki Contents](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents)
