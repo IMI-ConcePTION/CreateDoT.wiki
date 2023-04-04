@@ -3,7 +3,7 @@ The definitions listed here are inspired by the document Standard Terms of the E
 This page is part of the wiki of the CreateDoT function: find [here](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents) the Table of Contents of the wiki.
 
 ## Medicinal product 
-It is uniquely identified by a national or international marketing authorization code. Some examples of medicinal products marketed in Italy are 
+It is a product of medicinal nature, authorised for marketing in a country, see a more sophisticated definition [here](https://www.ema.europa.eu/en/glossary/medicinal-product). It is uniquely identified by a national or international marketing authorization code. Some examples of medicinal products marketed in Italy are 
 * 'ATENOLOLO AHCL 50CPR 50MG', which includes 50 tablets, each containing 50 mg of atenol, a cardiovascular drug used for treating hypertension and other cardiovascular conditions
 * 'DROPTIMOL COLL FL 5ML 2,5MG/ML', which includes one multi-dose container of 5ml of eye drops, where an anti-glaucoma drug, timolol, has a concentration of 2.5 mg/ml
 * 'LUMIGAN COLL30FL0,4ML 0,3MG/ML', which includes 30 single-dose containers (units of presentation) of 0.4 ml of anti-glaucoma eye drops each. The concentration of the active substance, bimatoprost, is 0.3 mg/ml
