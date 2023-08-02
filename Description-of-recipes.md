@@ -36,11 +36,11 @@ The recipe can be used only if the DD chosen by the investigator is homogeneous 
 
 The DoT is calculated as:
 
-`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(number of units of presentation contained in each unit of medicinal product)}}{\textrm{DD}}`$$`
+$$\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(number of units of presentation contained in each unit of medicinal product)}}{\textrm{DD}}$$
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
@@ -62,7 +62,7 @@ It can be used only if the unit of measure of the chosen DD (e.g., 10 mg) is equ
 
 The DoT is calculated as:
 
-`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total active substance amount per unit of medicinal product)}}{\textrm{DD}}`$$`
+$$\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total active substance amount per unit of medicinal product)}}{\textrm{DD}}$$
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
@@ -85,11 +85,11 @@ The difference with the previous recipe is that here the DD is not a portion of 
 
 The DoT is calculated as:
 
-`$$`\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total amount of pharmaceutical dose form contained in the medicinal product)}}{\textrm{DD}}`$$`
+$$\textrm{DoT} = \frac{(\textrm{number of units of medicinal products)}\times \textrm{(total amount of pharmaceutical dose form contained in the medicinal product)}}{\textrm{DD}}$$
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
@@ -114,11 +114,11 @@ The fixed duration-based recipes recipes also generate the CALCULATED_DD_active_
 This recipe can be applied when the investigator chooses to assign a fixed duration to each drug utilization record.
 The DoT of each drug utilization record of interest will be equal to the duration assumed <i>a priori</i> (e.g. 30 days), irrespective from everything else (the number of units of presentations, the strength, the amount of pharmaceutical dose form contained in each medicinal product, and even the number of units of medicinal product in the drug utilization record). This recipe may be chosen whenever the daily dose varies significantly across patients and indications of use, while a fixed duration of each drug utilization record can be assumed based on the expected prescribing behaviours and/or recommendations.
 
-`$$`\textrm{DoT} = \textrm{(fixed duration of the drug utilization record)}`$$`
+$$\textrm{DoT} = \textrm{(fixed duration of the drug utilization record)}$$
 
 The CALCULATED_DD_active_subst is obtained as follows:
 
-`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
@@ -135,11 +135,11 @@ This recipe may be chosen when the number of dosage units, the amount of active 
 
 DoT will be equal to the chosen value for the fixed duration of the medicinal product, multiplied by the number of units of the medicinal product of interest contained in the drug utilization record.
 
-`$$`\textrm{DoT} = \textrm{number of units of medicinal products)}\times \textrm{(fixed duration of the medicinal product)}`$$`
+$$\textrm{DoT} = \textrm{number of units of medicinal products)}\times \textrm{(fixed duration of the medicinal product)}$$
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-`$$`\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}`$$`
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
