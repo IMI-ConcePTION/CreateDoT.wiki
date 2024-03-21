@@ -92,8 +92,7 @@ The CALCULATED_DD_active_subst is obtained as follow:
 
 $$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
-The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
-
+The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 _Examples of recipe Amount of pharmaceutical dose form per day_
 
 * The medicinal product labelled 'CLOBESOL*CREMA 30G 0,05%' in Italy is a multi-dose tube, containing 30 g of cream to be applied on the skin. The active substance, a corticosteroid, correspond to 0,05% of the total pharmaceutical dose form amount (i.e., 30g x 0.05% = 15mg). If the investigator assumes that every day the patient uses 2 grams of cream (i.e., DD= 2g/day), DoT for one unit of Clobesol will be equal to: (1 unit of medicinal product) x 30g / (2g/day) = 15 days. The CALCULATED_DD_active_subst will be 1 mg/day, i.e. (1 unit of medicinal product) x 15mg / 15 days
