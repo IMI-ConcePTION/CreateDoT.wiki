@@ -42,7 +42,7 @@ The CALCULATED_DD_active_subst is obtained as follow:
 
 $$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of units of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
-The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product)
+The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 
 _Examples of the application of the recipe Units of presentations per day_
 
