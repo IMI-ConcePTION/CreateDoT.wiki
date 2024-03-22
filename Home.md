@@ -77,6 +77,25 @@ output <- CreateDOT(dataframe = input,
 
 ### Example 1
 
+```
+output <- CreateDOT(dataframe = input, 
+                    recipe = "Units of presentations per day", 
+                    output_var = "CALCULATED_DoT",
+                    disp_num_medicinal_product = "disp_num_medicinal_product",  
+                    unit_of_presentation_num = "unit_of_presentation_num", 
+                    subst1_amount_per_form = "subst1_amount_per_form",
+                    subst1_amount_per_form_unit = "subst1_amount_unit",
+                    subst1_concentration = "subst1_concentration",
+                    subst1_concentration_unit = "subst1_concentration_unit",
+                    concentration_total_content= "concentration_total_content",
+                    dd="dd",
+                    dd_unit = "unit_dd", #name of the column containing the chosen dd
+                    unit_of_presentation="unit_of_presentation_type",
+                    output_dd1="CALCULATE_DD_subst1",
+                    output_dd1_unit="CALCULATE_DD_subst1_unit"
+                    )  
+```
+
 [This example](https://github.com/IMI-ConcePTION/CreateDoT/tree/main/examples/example_01) shows ...
 
 <img src="https://render.githubusercontent.com/render/math?math=\large\frac{1*30}{2} = 15\:days "> 
