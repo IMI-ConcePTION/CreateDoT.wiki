@@ -75,6 +75,10 @@ output <- CreateDOT(dataframe = input,
 
 ## Test examples
 
+### Example 1
+
+[This example](https://github.com/IMI-ConcePTION/CreateDoT/tree/main/examples/example_01) shows ...
+
 <img src="https://render.githubusercontent.com/render/math?math=\large\frac{1*30}{2} = 15\:days "> 
 
 
