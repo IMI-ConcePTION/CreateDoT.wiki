@@ -38,7 +38,7 @@ We use the term "calculation approach" to identify the algorithm used to calcula
 
 After CreateDoT has created the number of days of treatment for each drug utilization record of interest, it is the responsibility of the user to make further assumptions on whether such days of treatment happen immediately and regularly, or not. The function in itself does not compute a variable indicating the end of continuous treatment episodes that consist in more than one consecutive drug utilization record. For the latter, further assumption are needed to define how to manage overlaps and gaps between the estimated duration of two or more consecutive records of utilization of the medicinal product(s) of interest([[Gardarsdottir 2010](https://pubmed.ncbi.nlm.nih.gov/19880282/)). Therefore, the output of this function needs to be further processed to assess either the duration of continuous treatment episodes, the average daily dose consumed during a continuous treatment episode, adherence or persistence to treatment, trajectories of use, etc. The choices underlying such additional steps are not explored in this document. However, the output of CreateDoT can be used both as an analysis variable itself, or, for instance, as an input to build episodes of continuous treatment using AdhereR.
 
-General examples of the application of CreateDoT using three distinc calculation approaches are reported below (For more detailed examples, see the the section [Description of calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)).
+General examples of the application of CreateDoT using three distinc calculation approaches are reported below (For more detailed examples, see the the section [Description of calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches)).
 
 1) Application of the calculation approach "Active substance amount per day"
 
@@ -65,7 +65,7 @@ The Glossary is available at [this link](https://github.com/IMI-ConcePTION/Creat
 
 ## Description of recipes
 
-The description of the recipes are available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes).
+The description of the recipes are available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches).
 
 ## Structure of input data
 
