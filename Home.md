@@ -63,9 +63,9 @@ The calculation approaches may be applied either sequentially (e.g. first apply 
 
 The Glossary is available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary).
 
-## Description of recipes
+## Description of claculation approaches
 
-The description of the recipes are available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches).
+The description of the calculation approaches are available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches).
 
 ## Structure of input data
 
