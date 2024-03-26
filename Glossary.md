@@ -2,17 +2,15 @@ The definitions listed here are inspired by the document Standard Terms of the E
 This page is part of the wiki of the CreateDoT function: find [here](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents) the Table of Contents of the wiki.
 
 ## Medicinal product 
-It is a product of medicinal nature, authorised for marketing in a country, see a more sophisticated definition [here](https://www.ema.europa.eu/en/glossary/medicinal-product). It is uniquely identified by a national or international marketing authorization code. Some examples of medicinal products marketed in Italy are 
-* 'ATENOLOLO AHCL 50CPR 50MG', which includes 50 tablets, each containing 50 mg of atenol, a cardiovascular drug used for treating hypertension and other cardiovascular conditions
-* 'DROPTIMOL COLL FL 5ML 2,5MG/ML', which includes one multi-dose container of 5ml of eye drops, where an anti-glaucoma drug, timolol, has a concentration of 2.5 mg/ml
-* 'LUMIGAN COLL30FL0,4ML 0,3MG/ML', which includes 30 single-dose containers (units of presentation) of 0.4 ml of anti-glaucoma eye drops each. The concentration of the active substance, bimatoprost, is 0.3 mg/ml
-*  'CLOBESOL*CREMA 30G 0,05%', which includes a multi-dose tube, containing 30 g of cream to be applied on the skin. The 0.05% of the total amount of cream contained in the multi-dose tube is a corticosteroid, clobetasol.
-* 'LOSARTAN ID ALM*28CPR 100+25MG', which includes 28 oral tablets of an antihypertensive medication. Each tablet contains 100 g of losartan (substance 1) and 25 mg of idrochlorotiazide (substance 2)
-
-A medicinal product may contain, for instance, a defined number of tablets or capsules, or it may correspond to a solution containing a defined concentration of one or more active substances, for instance a bottle of syrup. A medicinal product may contain one or more vials of an injectable solution, one multi-dose container of eye drops or even a defined number of single-dose eye drop containers... 
-
-<i>In the ConcePTION CDM, the code of the medicinal product is stored in the variable medicinal_product_id which is the linkage key between the MEDICINES and the PRODUCTS tables. In PRODUCTS, the description of the medicinal product in the local language can also be stored, in the variable medicinal_product_name.</i>
-
+It is a product of medicinal nature authorised for marketing (see a more sophisticated definition [here](https://www.ema.europa.eu/en/glossary/medicinal-product)). It is uniquely identified at package level by a national/international medicine identifier code. Some examples of medicinal product packages marketed in Italy are :
+•	'ATENOLOLO AHCL 50CPR 50MG', which includes 50 tablets, each containing 50 mg of atenol, a cardiovascular drug used for treating hypertension and other cardiovascular conditions
+•	'DROPTIMOL COLL FL 5ML 2,5MG/ML', which includes one multi-dose container of 5ml of eye drops, where an anti-glaucoma drug, timolol, has a concentration of 2.5 mg/ml
+•	'LUMIGAN COLL30FL0,4ML 0,3MG/ML', which includes 30 single-dose containers (units of presentation) of 0.4 ml of anti-glaucoma eye drops each. The concentration of the active substance, bimatoprost, is 0.3 mg/ml
+•	'CLOBESOL*CREMA 30G 0,05%', which includes a multi-dose tube, containing 30 g of cream to be applied on the skin. The 0.05% of the total amount of cream contained in the multi-dose tube is a corticosteroid, clobetasol.
+•	'LOSARTAN ID ALM*28CPR 100+25MG', which includes 28 oral tablets of an antihypertensive medication. Each tablet contains 100 g of losartan (substance 1) and 25 mg of idrochlorotiazide (substance 2)
+A medicinal product package may contain, for instance, a defined number of tablets or capsules, or it may correspond to a solution containing a defined concentration of one or more active substances, for instance a bottle of syrup. A medicinal product package may contain one or more vials of an injectable solution, one multi-dose container of eye drops or even a defined number of single-dose eye drop containers...
+In the ConcePTION CDM, the code of the medicinal product is stored in the variable medicinal_product_id which is the linkage key between the MEDICINES and the PRODUCTS tables. In PRODUCTS, the description of the medicinal product in the local language can also be stored, in the variable medicinal_product_name. 
+The ISO standard corresponding to the ‘’medicinal_product_id’’ of the ConcePTION CDM is the [«Medicinal Product Package Identifier»]( https://www.iso.org/obp/ui/en/#iso:std:iso:11615:ed-2:v1:en).
 ## Drug utilization record
 
 We use this term to indicate a record of a prescription, dispensing or administration of one or more medicinal products in an electronic healthcare databases. 
