@@ -52,6 +52,7 @@ o	either the mass/volume of active substance as a fraction of the mass/volume of
 
 o	as a concentration, i.e. the ratio between the mass of active substance and the volume of the pharmaceutical dose form in one unit of presentation (e.g., a contained of 5ml of eye drops, with concentration of 2.5mg/ml).
 
+
 In the PRODUCTS table of the ConcePTION CDM, the amount of active substance can be described by two sets of variables, according to whether it is available as a direct measurement or as a concentration
 
 •	a direct measurement is stored in the variable subst1_amount_per_form, whose unit of measurement is stored in subst1_amount_unit. If the medicinal product contains multiple active principles, their amount is stored also in subst2_amount_per_form/subst2_amount_unit and if necessary subst3_amount_per_form/subst3_amount_unit.
