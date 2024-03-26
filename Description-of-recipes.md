@@ -65,12 +65,10 @@ Examples of calculation approach Amount of pharmaceutical dose form per day
 •	The medicinal product labelled 'DROPTIMOL*COLL FL 5ML 2,5MG/ML' in Italy contains one multi-dose container of 5ml of eye drops where an antiglaucoma drug, timolol, has a concentration of 2.5mg/ml. The total active substance amount in one package of medicinal product is 5ml x 2.5mg/ml = 12.5mg. According to the recommendation of the WHO for establishing a DDD, two eye drops (one in each eye) correspond to 0.1 ml. If the investigator assumes that the medicinal product is administered twice daily then the assumed DD will be 0.2 ml/day. Therefore, DoT for 2 units of Droptimol will be equal to: (2 packages of medicinal product) x 5ml / (0.2 ml/day) = 50 days. The CALCULATED_DD_active_subst will be 0.5mg/day, i.e., (2 packages of medicinal product) x 12.5mg / 50 days.
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
-## Fixed duration-based recipes
+## Fixed duration-based calculation approaches
 
-The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each unit of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical dose form contained in the medicinal product unit(s) of interest.
-
-The fixed duration-based recipes recipes also generate the CALCULATED_DD_active_subst, i.e. the amount of active substance that was taken daily by the patients according to the a priori assumed duration of the relevant drug utilization record of interest.
-[Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
+The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each package of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical dose form contained in the medicinal product unit(s) of interest.
+The fixed duration-based calculation approaches calculation approaches also generate the CALCULATED_DD_active_subst, i.e. the amount of active substance that was taken daily by the patients according to the a priori assumed duration of the relevant drug utilization record of interest. [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
 
 ###  Fixed record duration
