@@ -78,17 +78,15 @@ The function assumes that every drug utilization record represents one prescript
 
 ### Example 1
 
-[This example](https://github.com/IMI-ConcePTION/CreateDoT/tree/main/examples/example_01) shows the application of the calculation approach "Units of presentations per day"
+[This example](https://github.com/IMI-ConcePTION/CreateDoT/tree/main/examples/example_01) shows the application of the calculation approach "Units of presentations per day" for two medical products labelled as "ELIQUIS*20CPR RIV 2,5MG"  and "LUMIGAN*COLL30FL0,4ML 0,3MG/ML".
 
-The medicinal product labelled "ELIQUIS*20CPR RIV 2,5MG" in Italy contains 20 tablets (unit of presentation), each containing 2.5 mg of apixaban, a direct anticoagulant. Other medicinal products containing apixaban may have different strengths (2.5mg or 5mg). The recommended posology is 2 tablets per day for apixaban, independently from the specific strength. Therefore, a DD of 2 tablets/day may be chosen by the investigator. 
+The first contains 20 tablets (unit of presentation), each containing 2.5 mg of apixaban, a direct anticoagulant. Other medicinal products containing apixaban may have different strengths (2.5mg or 5mg). The recommended posology is 2 tablets per day for apixaban, independently from the specific strength. Therefore, a DD of 2 tablets/day may be chosen by the investigator. *Please note that this information must be provided by the user, inside the input dataset!*
+In this case the DoT for one package of this medicinal product is equal to 10 days, i.e., (1 package of medicinal product) x (20 tablets) / 2 tablets/day. The CALCULATED_DD_active_subst will be 5 mg/day, i.e., (1 package of medicinal product) x 50mg / 10 days
 
-
-If so, the DoT for one package of this medicinal product is equal to 10 days, i.e., (1 package of medicinal product) x (20 tablets) / 2 tablets/day. The CALCULATED_DD_active_subst will be 5 mg/day, i.e., (1 package of medicinal product) x 50mg / 10 days
-
-The medicinal product labelled 'LUMIGAN*COLL30FL0,4ML 0,3MG/ML' in Italy contains anti-glaucoma eye drops, in multiple single-dose containers. It includes 30 containers (units of presentation) of 1.4 ml, each including a concentration of active substance of 0.3mg/ml of bimatoprost. One single-dose container per day is recommended, therefore, a DD of 1 single-dose container may be chosen by the investigator: DD = 1 container/day. If so, the DoT for 2 packages of medicinal product will be equal to 60 days, i.e., (2 packages of medicinal product) x (30 containers) / 1 container/day. The CALCULATED DD will be 1.2 mg/day, i.e., 1 package of medicinal product x 36 mg / 30 days
+The second one contains anti-glaucoma eye drops, in multiple single-dose containers. It includes 30 containers (units of presentation) of 1.4 ml, each including a concentration of active substance of 0.3mg/ml of bimatoprost. One single-dose container per day is recommended, therefore, a DD of 1 single-dose container may be chosen by the investigator: DD = 1 container/day. If so, the DoT for 2 packages of medicinal product will be equal to 60 days, i.e., (2 packages of medicinal product) x (30 containers) / 1 container/day. The CALCULATED DD will be 1.2 mg/day, i.e., 1 package of medicinal product x 36 mg / 30 days
 
 
-*Input dataset*
+**Input dataset**
 
 Ex# | medicinal_product_name | disp_number_medicinal_product | dd | unit_dd | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | subst1_amount_per_form | subst1_amount_unit | subst1_concentration | subst1_concentration_unit | Concentration_ total content | Concentration_ total content
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
