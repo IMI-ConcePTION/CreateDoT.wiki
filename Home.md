@@ -72,27 +72,31 @@ The description of the calculation approaches are available at [this link](https
 Input data consists of a data.table (R format) data set containing entries of prescriptions, dispensings or administration at the individual record level for a selection of the variables (parameters) listed in the table below. For example, the data.table table may be derived from the combination of information from multiple tables (for example, formatted according to the ConcepTION Common Data Model, or according to a different common data model). 
 The function assumes that every drug utilization record represents one prescription, dispensing or administration event. If not already the case, prior to applying the function, the input data must be pre-processed so that there is one row per drug utilization record. 
 
-## Parameters of the function
 
-```
-output <- CreateDOT(dataframe = input, 
-                    recipe = ["Units of presentations per day"/"Active substance amount per day"/"Amount of pharmaceutical product per day"/"Fixed record duration"/"Fixed medicinal product unit duration"], 
-                    output_var = "DOT_recipe_1", 
-                    disp_num_medicinal_product = "disp_num_medicinal_product",  
-                    unit_of_presentation_num = "unit_of_presentation_num", 
-                    presc_quantity_per_day = "presc_quantity_per_day",
-                    subst_amount_per_form = "subst_amount_per_form",
-                    subst_amount_per_form_unit = "unit_subst_amount_per_form",
-                    dd = "dd",
-                    dd_unit = "unit_dd"
-                    ) 
-```
-
-...
 
 ## Test examples
 
 ### Example 1
+
+[This example](https://github.com/IMI-ConcePTION/CreateDoT/tree/main/examples/example_01) shows the application of the calculation approach "Units of presentations per day"
+
+The medicinal product labelled "ELIQUIS*20CPR RIV 2,5MG" in Italy contains 20 tablets (unit of presentation), each containing 2.5 mg of apixaban, a direct anticoagulant. Other medicinal products containing apixaban may have different strengths (2.5mg or 5mg). The recommended posology is 2 tablets per day for apixaban, independently from the specific strength. Therefore, a DD of 2 tablets/day may be chosen by the investigator. 
+
+
+If so, the DoT for one package of this medicinal product is equal to 10 days, i.e., (1 package of medicinal product) x (20 tablets) / 2 tablets/day. The CALCULATED_DD_active_subst will be 5 mg/day, i.e., (1 package of medicinal product) x 50mg / 10 days
+
+The medicinal product labelled 'LUMIGAN*COLL30FL0,4ML 0,3MG/ML' in Italy contains anti-glaucoma eye drops, in multiple single-dose containers. It includes 30 containers (units of presentation) of 1.4 ml, each including a concentration of active substance of 0.3mg/ml of bimatoprost. One single-dose container per day is recommended, therefore, a DD of 1 single-dose container may be chosen by the investigator: DD = 1 container/day. If so, the DoT for 2 packages of medicinal product will be equal to 60 days, i.e., (2 packages of medicinal product) x (30 containers) / 1 container/day. The CALCULATED DD will be 1.2 mg/day, i.e., 1 package of medicinal product x 36 mg / 30 days
+
+
+*Input dataset*
+
+Ex# | medicinal_product_name | disp_number_medicinal_product | dd | unit_dd | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | subst1_amount_per_form | subst1_amount_unit | subst1_concentration | subst1_concentration_unit | Concentration_ total content | Concentration_ total content
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+1 | ELIQUIS*20CPR RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2.5 | mg | - | - | - | -
+2 | LUMIGAN*COLL30FL0,4ML 0,3MG/ML | 2 | 1 | container | container | 30 | drops | 1.2 | mg | 0.3 | mg/ml | 0.4 | ml
+
+
+
 
 ```
 output <- CreateDOT(dataframe = input, 
@@ -106,15 +110,31 @@ output <- CreateDOT(dataframe = input,
                     subst1_concentration_unit = "subst1_concentration_unit",
                     concentration_total_content= "concentration_total_content",
                     dd="dd",
-                    dd_unit = "unit_dd", #name of the column containing the chosen dd
+                    dd_unit = "unit_dd", 
                     unit_of_presentation="unit_of_presentation_type",
                     output_dd1="CALCULATE_DD_subst1",
                     output_dd1_unit="CALCULATE_DD_subst1_unit"
                     )  
 ```
 
-[This example](https://github.com/IMI-ConcePTION/CreateDoT/tree/main/examples/example_01) shows ...
 
-<img src="https://render.githubusercontent.com/render/math?math=\large\frac{1*30}{2} = 15\:days "> 
+
+
+
+**Output dataset**
+
+In the final dataset some new columns are added:
+1) column "CALCULATED_DoT" (you can decide the column name specifying it in parameter "output_var")
+2) columns containg specific daily dose per each active substance (we can have up to 3 different active sustances). For example, for active substanc 1 we find columns:"CALCULATE_DD_subst1" and "Unit_CALCULATED_DD_subst1"
+
+
+
+Ex# | medicinal_product_name | disp_number_medicinal_product | dd | unit_dd | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | subst1_amount_per_form | subst1_amount_unit | subst1_concentration | subst1_concentration_unit | Concentration_ total content | Concentration_ total content | CALCULATED_DoT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+1 | ELIQUIS*20CPR RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2.5 | mg | - | - | - | - | 10 | 5 | mg
+2 | LUMIGAN*COLL30FL0,4ML 0,3MG/ML | 2 | 1 | container | container | 30 | drops | 1.2 | mg | 0.3 | mg/ml | 0.4 | ml | 30 | 1.2 | mg
+
+
+
 
 
