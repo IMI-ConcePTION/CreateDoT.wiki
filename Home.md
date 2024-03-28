@@ -16,7 +16,7 @@
          2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#fixed-medicinal-product-unit-duration) 
     * [Appendix: computing the total active substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 * [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
-* [Test example](https://github.com/IMI-ConcePTION/CreateDoT/wiki#test-examples)
+* [Test examples](https://github.com/IMI-ConcePTION/CreateDoT/wiki#test-examples)
 
 
 
