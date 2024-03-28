@@ -248,7 +248,10 @@ LOSARTAN ID ALM*28CPR   100+25MG |   |   | 3 |   |   | 30 | tablet | 28 | ta
 
 
 ### Example 4
- 
+
+ Examples of the calculation approach based on ‘’Fixed record duration’’
+
+Consider two medicinal product packages, labelled respectively 'NEOTIGASON 30CPS 10MG' and 'NEOTIGASON 20CPS 25MG'. The former contains 30 tablets of 10mg, the latter 20 tablets of 25mg of the same antipsoriatic drug, acitretin. The total active substance amount contained in one package of medicinal product is 30 x 10mg = 300mg in the first example, and 20 x 25mg = 500mg in the second example. In a study were DoT has to be estimated in women of childbearing age it would be reasonable to assume a fixed duration, since this product has a teratogenic potential and its use in this population must be strictly controlled: the recommendation is that prescription of acitretin-based therapy should not exceed 30 days of treatment. Therefore, DoT = 30 days, in both examples. The CALCULATED_DD_active_subst for one drug utilization record containing 1 unit of the first medicinal product will be 10 mg, i.e. (1 package of medicinal product) x 300mg / (30 days). The CALCULATED_DD_active_subst for one drug utilization record containing 3 units of the second medicinal product will be 25mg/day, i.e. (3 packages of medicinal product) x 500mg/ 30 days.
 
 
 
