@@ -88,11 +88,27 @@ The second one contains anti-glaucoma eye drops, in multiple single-dose contain
 
 **Input dataset**
 
-Ex# | medicinal_product_name | disp_number_medicinal_product | dd | unit_dd | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | subst1_amount_per_form | subst1_amount_unit | subst1_concentration | subst1_concentration_unit | Concentration_ total content | Concentration_ total content
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-1 | ELIQUIS*20CPR RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2.5 | mg | - | - | - | -
-2 | LUMIGAN*COLL30FL0,4ML 0,3MG/ML | 2 | 1 | container | container | 30 | drops | 1.2 | mg | 0.3 | mg/ml | 0.4 | ml
+medicinal_product_name* | disp_num_medicinal_product* | dd$ | unit_dd$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | subst1_amount_per_form# | subst1_amount_unit# | subst1_concentration# | subst1_concentration_unit# | Concentration_total_content# | Concentration_total_content_unit#
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+ELIQUIS*20CPR   RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2,5 | mg |   |   |   |  
+LUMIGAN*COLL30FL0,4ML   0,3MG/ML | 2 | 2 | container | container | 30 | drops | 1,2 | mg | 0,30 | mg/ml | 0,4 | ml
 
+
+_*Variable from MEDICINE table_
+
+_$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice_
+
+_Columns "dd" and "dd_unit" may be filled with:_
+_1) the variables of the MEDICINE table "presc_quantity_per_day" and_
+_"presc_quantity_unit", respectively_
+ _or _
+_2) the corresponding DDD from ATC/DDD system_
+ _or_
+_3) the investigator can make an assumption for instance using information from the SmPC._
+
+_In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"_
+
+_# Variables from PRODUCT table_
 
 
 
@@ -127,10 +143,17 @@ In the final dataset some new columns are added:
 
 
 
-Ex# | medicinal_product_name | disp_number_medicinal_product | dd | unit_dd | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | subst1_amount_per_form | subst1_amount_unit | subst1_concentration | subst1_concentration_unit | Concentration_ total content | Concentration_ total content | CALCULATED_DoT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-1 | ELIQUIS*20CPR RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2.5 | mg | - | - | - | - | 10 | 5 | mg
-2 | LUMIGAN*COLL30FL0,4ML 0,3MG/ML | 2 | 1 | container | container | 30 | drops | 1.2 | mg | 0.3 | mg/ml | 0.4 | ml | 30 | 1.2 | mg
+medicinal_product_name* | disp_num_medicinal_product* | dd | unit_dd$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | subst1_amount_per_form# | subst1_amount_unit# | subst1_concentration# | subst1_concentration_unit# | Concentration_total_content# | Concentration_total_content_unit# | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | total_active_substance3_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+ELIQUIS*20CPR   RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2,5 | mg |   |   |   |   | 50 |   |   | mg |   |   | 10 | 5 | mg
+LUMIGAN*COLL30FL0,4ML   0,3MG/ML | 2 | 2 | container | container | 30 | drops | 1,2 | mg | 0,30 | mg/ml | 0,4 | ml | 36 |   |   | mg |   |   | 30 | 1.2 | mg
+
+
+
+</body>
+
+</html>
+
 
 
 
