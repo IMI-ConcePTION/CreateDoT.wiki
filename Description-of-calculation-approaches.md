@@ -1,7 +1,7 @@
 * [DD-based calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#dd-based-recipes)
      1. [Units of presentations per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#units-of-presentations-per-day)
      2. [Active substance amount per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#active-substance-amount-per-day)
-     3. [Amount of pharmaceutical dose form per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#amount-of-pharmaceutical-product-per-day)
+     3. [Amount of pharmaceutical product per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#amount-of-pharmaceutical-product-per-day)
 * [Fixed duration-based calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-duration-based-recipes)
      1. [Fixed record duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-record-duration)
      2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-medicinal-product-unit-duration)
@@ -18,7 +18,7 @@ When using this family of calculation approaches, the investigator must choose a
 
 •	a defined amount of active substance (e.g., 150 mg/day of metoprolol), or
 
-•	a defined amount of pharmaceutical dose form from a multi-dose container (e.g., 10 ml/day of cough syrup).
+•	a defined amount of pharmaceutical product from a multi-dose container (e.g., 10 ml/day of cough syrup).
 
 Notably, the investigator may choose as the DD the actual prescribed daily dose, whenever available in the MEDICINES table. Another common option is to use the Defined Daily Dose assigned by the WHO. Other assumptions on the DD are possible and can be based on many different elements: the target population of users, the expected indication of use, and/or the information from the Summary of Product Characteristics (SmPCs).
 
@@ -30,7 +30,7 @@ The three calculation approaches are described below in detail, includsing examp
 
 This calculation approach can be used when the chosen DD correspond to one or more units of presentation of the medicinal product of interest (e.g., one or more tablets). It allows calculating the days of treatment of one single drug utilization record based on the total number of units of presentation contained in the medicinal product package(s) that the record contains, divided by the number of units of presentation to be taken daily according to the assumed DD (e.g., 2 tablets per day).
 
-The calculation approach also calculates the CALCULATED_DD_active_subst, i.e., the amount of active substance corresponding to the amount of pharmaceutical dose form chosen as DD.
+The calculation approach also calculates the CALCULATED_DD_active_subst, i.e., the amount of active substance corresponding to the amount of pharmaceutical product chosen as DD.
 
 The calculation approach can be used only if the DD chosen by the investigator is homogeneous with respect to the unit of presentation that describes the medicinal product of interest (e.g., both DD and unit of presentation are described as «tablets»). In case this rule does not hold, one of the two other DD-based calculation approaches might be used.
 
@@ -80,22 +80,22 @@ In both examples, the relevant DDDs assigned by the WHO, which correspond to a s
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
-### Amount of pharmaceutical dose form per day
+### Amount of pharmaceutical product per day
 
-This calculation approach allows calculating DoT of a drug utilization record dividing the total amount of pharmaceutical dose form contained in the relevant medicinal product package(s) (e.g., 100 mg of cream) by the amount of pharmaceutical dose form to be taken daily according to the chosen DD (e.g. 5 mg of cream/day).
+This calculation approach allows calculating DoT of a drug utilization record dividing the total amount of pharmaceutical product contained in the relevant medicinal product package(s) (e.g., 100 mg of cream) by the amount of pharmaceutical product to be taken daily according to the chosen DD (e.g. 5 mg of cream/day).
 
-The calculation approach also allows calculating the CALCULATED_DD_active_subst, i.e. the amount of active substance corresponding to the amount of pharmaceutical dose form chosen as DD. 
+The calculation approach also allows calculating the CALCULATED_DD_active_subst, i.e. the amount of active substance corresponding to the amount of pharmaceutical product chosen as DD. 
 
-It can be applied only if the unit of measure of the chosen DD (e.g., 2 mg of cream) is equal to the unit of measure that describes the total amount of pharmaceutical dose form contained in the medicinal product package of interest (e.g., 100mg). If the unit of measure of the chosen DD is a multiple or submultiple of the unit of measure of the total amount of pharmaceutical dose form (e.g., mg and g) conversion should be done before starting the calculation. 
+It can be applied only if the unit of measure of the chosen DD (e.g., 2 mg of cream) is equal to the unit of measure that describes the total amount of pharmaceutical product contained in the medicinal product package of interest (e.g., 100mg). If the unit of measure of the chosen DD is a multiple or submultiple of the unit of measure of the total amount of pharmaceutical product (e.g., mg and g) conversion should be done before starting the calculation. 
 
 In case the units o measure are not homogeneous, one of the two other DD-based calculation approaches might be used. 
 
-The difference with the previous calculation approach is that here the DD is not a portion of the total amount of active substance contained in the medicinal product (e.g., the active substance included in the cream), but rather it corresponds to a portion of the total amount of pharmaceutical dose form (the cream itself).
+The difference with the previous calculation approach is that here the DD is not a portion of the total amount of active substance contained in the medicinal product (e.g., the active substance included in the cream), but rather it corresponds to a portion of the total amount of pharmaceutical product (the cream itself).
 
 
 The DoT is calculated as:
 
-$$DoT=(number of packages of medicinal products)×(total amount of pharmaceutical dose form contained in the medicinal product package)/DD$$
+$$DoT=(number of packages of medicinal products)×(total amount of pharmaceutical product contained in the medicinal product package)/DD$$
 
 
 The CALCULATED_DD_active_subst is obtained as follow:
@@ -106,7 +106,7 @@ $$CALCULATED_DD_active_subst=(number of packages of medicinal product)×(total a
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
 
-Examples of calculation approach Amount of pharmaceutical dose form per day
+Examples of calculation approach Amount of pharmaceutical product per day
 
 •	The medicinal product labelled 'CLOBESOL*CREMA 30G 0,05%' in Italy is a multi-dose tube, containing 30 g of cream to be applied on the skin. The active substance, a corticosteroid, correspond to 0,05% of the total pharmaceutical dose form amount (i.e., 30g x 0.05% = 15mg). If the investigator assumes that every day the patient uses 2 grams of cream (i.e., DD= 2g/day), DoT for one unit of Clobesol will be equal to: (1 package of medicinal product) x 30g / (2g/day) = 15 days. The CALCULATED_DD_active_subst will be 1 mg/day, i.e. (1 package of medicinal product) x 15mg / 15 days
 
@@ -116,7 +116,7 @@ Examples of calculation approach Amount of pharmaceutical dose form per day
 
 ## Fixed duration-based calculation approaches
 
-The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each package of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical dose form contained in the medicinal product unit(s) of interest.
+The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each package of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical product contained in the medicinal product unit(s) of interest.
 
 The fixed duration-based calculation approaches calculation approaches also generate the CALCULATED_DD_active_subst, i.e. the amount of active substance that was taken daily by the patients according to the a priori assumed duration of the relevant drug utilization record of interest. 
 
@@ -125,7 +125,7 @@ The fixed duration-based calculation approaches calculation approaches also gene
 
 ###  Fixed record duration
 
-This calculation approach can be applied when the investigator chooses to assign a fixed duration to each drug utilization record. The DoT of each drug utilization record of interest will be equal to the duration assumed a priori (e.g. 30 days), irrespective from everything else (the number of units of presentations, the strength, the amount of pharmaceutical dose form contained in each medicinal product package, and even the number of packages of medicinal product in the drug utilization record). 
+This calculation approach can be applied when the investigator chooses to assign a fixed duration to each drug utilization record. The DoT of each drug utilization record of interest will be equal to the duration assumed a priori (e.g. 30 days), irrespective from everything else (the number of units of presentations, the strength, the amount of pharmaceutical product contained in each medicinal product package, and even the number of packages of medicinal product in the drug utilization record). 
 
 This calculation approach may be chosen whenever the daily dose varies significantly across patients and indications of use, while a fixed duration of each drug utilization record can be assumed based on the expected prescribing behaviours and/or recommendations.
 
@@ -148,9 +148,9 @@ Consider two medicinal product packages, labelled respectively 'NEOTIGASON 30CPS
 
 ### Fixed medicinal product unit duration 
 
-This calculation approach can be applied when the investigator chooses to assign a fixed duration (e.g., 30 days) to each package of medicinal product contained in the relevant drug utilization record of interest, irrespective from the number of unit of presentations, the strength or the amount of pharmaceutical dose form contained in each package of medicinal product.
+This calculation approach can be applied when the investigator chooses to assign a fixed duration (e.g., 30 days) to each package of medicinal product contained in the relevant drug utilization record of interest, irrespective from the number of unit of presentations, the strength or the amount of pharmaceutical product contained in each package of medicinal product.
 
-This calculation approach may be chosen when the number of dosage units, the amount of active substance and the amount of pharmaceutical dose form per day vary significantly across patients and indications of drug use while a fixed duration of each unit of the medicinal product of interest can be assumed based on recommended dosing schedule.
+This calculation approach may be chosen when the number of dosage units, the amount of active substance and the amount of pharmaceutical product per day vary significantly across patients and indications of drug use while a fixed duration of each unit of the medicinal product of interest can be assumed based on recommended dosing schedule.
 
 DoT will be equal to the chosen value for the fixed duration of the medicinal product, multiplied by the number of units of the medicinal product of interest contained in the drug utilization record.
 
