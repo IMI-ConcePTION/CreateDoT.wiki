@@ -235,6 +235,9 @@ output <- CreateDOT(dataframe = input,
 
 **Output dataset**
 
+In the final dataset some new columns are added:
+1) column "CALCULATED_DoT" (you can decide the column name specifying it in parameter "output_var")
+2) columns containg specific daily dose per each active substance (we can have up to 3 different active sustances). For example, for active substanc 1 we find columns:"CALCULATE_DD_subst1" and "Unit_CALCULATED_DD_subst1"
 
 
 medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance3_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | total_active_substance3_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1 | CALCULATE_DD_subst2 | Unit_CALCULATED_DD_subst2
@@ -290,6 +293,9 @@ output <- CreateDOT(dataframe = input,
 
 **Output dataset**
 
+In the final dataset some new columns are added:
+1) column "CALCULATED_DoT" (you can decide the column name specifying it in parameter "output_var")
+2) columns containg specific daily dose per each active substance (we can have up to 3 different active sustances). For example, for active substanc 1 we find columns:"CALCULATE_DD_subst1" and "Unit_CALCULATED_DD_subst1"
 
 
 medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | total_active_substance3_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
