@@ -37,12 +37,13 @@ The calculation approach can be used only if the DD chosen by the investigator i
 
 Using the calculation approach « Unit of presentation per day » the DoT is calculated as:
 
-$$DoT=(number of packages of medicinal product)×(number of units of presentation contained per medicinal product package)/DD$$
 
+$$\textrm{DoT} = \frac{(\textrm{number of packages of medicinal product)}\times \textrm{(number of units of presentation contained per medicinal product package)}}{\textrm{DD}}$$
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-$$CALCULATED DD active subst=(number of packages of medicinal product)×(total active substance amount per medicinal product)/DoT$$
+
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of packages of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
