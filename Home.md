@@ -154,7 +154,7 @@ LUMIGAN*COLL30FL0,4ML   0,3MG/ML | 2 | 2 | container | container | 30 | drops | 
 
 
 ### Example 2
-Examples of calculation approach Active substance amount per day
+Examples of calculation approach "Active substance amount per day"
 
 In both examples, the relevant DDDs assigned by the WHO, which correspond to a specific amount of active substance, are used as the assumed DD.
 
@@ -201,4 +201,29 @@ In the final dataset some new columns are added:
 ### Example 3
  
 
+Examples of calculation approach "Amount of pharmaceutical dose form per day"
 
+•	The medicinal product labelled 'CLOBESOL*CREMA 30G 0,05%' in Italy is a multi-dose tube, containing 30 g of cream to be applied on the skin. The active substance, a corticosteroid, correspond to 0,05% of the total pharmaceutical dose form amount (i.e., 30g x 0.05% = 15mg). If the investigator assumes that every day the patient uses 2 grams of cream (i.e., DD= 2g/day), DoT for one unit of Clobesol will be equal to: (1 package of medicinal product) x 30g / (2g/day) = 15 days. The CALCULATED_DD_active_subst will be 1 mg/day, i.e. (1 package of medicinal product) x 15mg / 15 days
+
+•	The medicinal product labelled 'DROPTIMOL*COLL FL 5ML 2,5MG/ML' in Italy contains one multi-dose container of 5ml of eye drops where an antiglaucoma drug, timolol, has a concentration of 2.5mg/ml. The total active substance amount in one package of medicinal product is 5ml x 2.5mg/ml = 12.5mg. According to the recommendation of the WHO for establishing a DDD, two eye drops (one in each eye) correspond to 0.1 ml. If the investigator assumes that the medicinal product is administered twice daily then the assumed DD will be 0.2 ml/day. Therefore, DoT for 2 units of Droptimol will be equal to: (2 packages of medicinal product) x 5ml / (0.2 ml/day) = 50 days. The CALCULATED_DD_active_subst will be 0.5mg/day, i.e., (2 packages of medicinal product) x 12.5mg / 50 days.
+
+**Input dataset**
+
+
+output <- CreateDOT(dataframe = input, 
+                    calculation_approach = "Amount of pharmaceutical dose form per day", 
+                    output_var = "DOT_recipe_3", 
+                    output_dd1="CALCULATE_DD_subst1",
+                    output_dd1_unit="CALCULATE_DD_subst1_unit",
+                    disp_num_medicinal_product = "disp_number_medicinal_product",  
+                    concentration_total_content= "concentration_total_content",
+                    concentration_total_content_unit= "concentration_total_content_unit",
+                    subst1_concentration= "subst1_concentration",
+                    subst1_concentration_unit= "subst1_concentration_unit",
+                    dd = "dd",
+                    dd_unit = "unit_dd"
+                    ) 
+
+
+
+**Output dataset**
