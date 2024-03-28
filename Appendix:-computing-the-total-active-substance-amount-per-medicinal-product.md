@@ -8,4 +8,4 @@ To calculate the “total active substance amount per medicinal product”, two 
 
 [Back to the Contents of the Wiki of CreateDoT](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents)
 
-[Back to the Contents of the description of recipes](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
+[Back to the Contents of the description of calculation appoaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches)
