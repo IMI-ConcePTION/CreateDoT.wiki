@@ -260,8 +260,10 @@ Consider two medicinal product packages, labelled respectively 'NEOTIGASON 30CPS
 
 medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-NEOTIGASON   30CPS 10MG |   | 1 |   |   | 30 | tablet | 30 | tablet | oral | D05BB02 | D05BB02 |   |   | 10 |   |   | mg
-NEOTIGASON   20CPS 25MG |   | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg
+NEOTIGASON 30CPS 10MG |   |   | 1 |   |   | 30 | tablet | 30 | tablet | oral | D05BB02 | D05BB02 |   |   | 10 |   |   | mg
+NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg
+
+
 
 
 
