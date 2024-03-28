@@ -174,7 +174,7 @@ DEPAKIN*OS   FL 40ML 200MG/ML | 2 | 1500 | mg |   | bottle | 1 | oral solution |
 
 
 
-
+```
 output <- CreateDOT(dataframe = input, 
                     calculation_approach = "Active substance amount per day", 
                     output_var = "CALCULATED_DoT", 
@@ -189,7 +189,7 @@ output <- CreateDOT(dataframe = input,
                     dd = "dd",
                     dd_unit = "unit_dd"
                     )  
-
+```
 
 **Output dataset**
 
@@ -209,7 +209,7 @@ Examples of calculation approach "Amount of pharmaceutical dose form per day"
 
 **Input dataset**
 
-
+```
 output <- CreateDOT(dataframe = input, 
                     calculation_approach = "Amount of pharmaceutical dose form per day", 
                     output_var = "DOT_recipe_3", 
@@ -223,7 +223,7 @@ output <- CreateDOT(dataframe = input,
                     dd = "dd",
                     dd_unit = "unit_dd"
                     ) 
-
+```
 
 
 **Output dataset**
