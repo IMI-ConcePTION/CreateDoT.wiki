@@ -158,6 +158,48 @@ LUMIGAN*COLL30FL0,4ML   0,3MG/ML | 2 | 2 | container | container | 30 | drops | 
 
 
 ### Example 2
+Examples of calculation approach Active substance amount per day
+
+In both examples, the relevant DDDs assigned by the WHO, which correspond to a specific amount of active substance, are used as the assumed DD.
+
+•	The medicinal product labelled 'ATENOLOLO AHCL*50CPR 50MG' in Italy contains 50 tablets, each containing 50 mg of atenolol, a cardiovascular drug used for treating hypertension and other cardiovascular conditions. According to the WHO, the [DDD of atenol](https://www.whocc.no/atc_ddd_index/?code=C07AB03) is 75mg/day. The total active substance amount contained in one medicinal product package is calculated by multiplying the active substance amount contained in one tablet by the total number of tablets contained in one package of medicinal product, i.e. 50 x 50mg = 2500mg. Then, if the investigator chooses as DD the DDD assigned by the WHO, the DoT for one unit of this medicinal product will be equal to: (1 package of medicinal product) x (2500 mg) / 75 mg/day = 33.33 days.
+
+•	The medicinal product labelled 'DEPAKIN*OS FL 40ML 200MG/ML' in Italy contains one multi-dose container of 40ml of oral solution (i.e., a liquid), where an antiepileptic drug, valproate, has a concentration of 200mg/ml. According to the WHO, the [DDD of valproate](https://www.whocc.no/atc_ddd_index/?code=N03AG01) is 1.5g/day = 1500mg/day. The total active substance amount contained in the medicinal product package is calculated multiplying the concentration of the active substance amount in the oral solution by the total amount of oral solution contained in one package of medicinal product, i.e. 200 mg/ml x 40 ml = 8000 mg. Then, if the investigator chooses as DD the DDD assigned by the WHO, the DoT for 2 units of this medicinal product will be equal to: (2 packages of medicinal product) x (8000 mg) / (1500 mg/day) = 10.66 days.
+
+**Input dataset**
+
+
+
+medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+ATENOLOLO   AHCL*50CPR 50MG | 1 | 75 | mg |   | tablet | 50 | tablet | oral | C07AB03 | C07AB03 |   |   | 50 |   |   | mg |   |   |   |   |   |   |   |   |   |   |  
+DEPAKIN*OS   FL 40ML 200MG/ML | 2 | 1500 | mg |   | bottle | 1 | oral solution | oral | N03AG01 | N03AG01 |   |   |   |   |   |   |   |   | 200 |   |   | mg/ml |   |   | 40 | ml |  
+
+
+
+
+
+output <- CreateDOT(dataframe = input, 
+                    calculation_approach = "Active substance amount per day", 
+                    output_var = "CALCULATED_DoT", 
+                    disp_num_medicinal_product = "disp_number_medicinal_product",
+                    unit_of_presentation_num = "unit_of_presentation_num", 
+                    subst1_amount_per_form = "subst1_amount_per_form",
+                    subst1_amount_per_form_unit = "subst1_amount_unit",
+                    subst1_concentration= "subst1_concentration",
+                    concentration_total_content= "concentration_total_content",
+                    subst1_concentration_unit= "subst1_concentration_unit",
+                    concentration_total_content_unit= "concentration_total_content_unit",
+                    dd = "dd",
+                    dd_unit = "unit_dd"
+                    )  
+
+
+**Output dataset**
+
+In the final dataset some new columns are added:
+1) column "CALCULATED_DoT" (you can decide the column name specifying it in parameter "output_var")
+2) columns containg specific daily dose per each active substance (we can have up to 3 different active sustances). For example, for active substanc 1 we find columns:"CALCULATE_DD_subst1" and "Unit_CALCULATED_DD_subst1"
 
 
 ### Example 3
