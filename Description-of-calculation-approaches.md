@@ -96,12 +96,11 @@ The difference with the previous calculation approach is that here the DD is not
 
 The DoT is calculated as:
 
-$$DoT=(number of packages of medicinal products)×(total amount of pharmaceutical product contained in the medicinal product package)/DD$$
-
+$$\textrm{DoT} = \frac{(\textrm{number of packages of medicinal product)}\times \textrm{(total amount of pharmaceutical product contained in the medicinal product package)}}{\textrm{DD}}$$
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-$$CALCULATED_DD_active_subst=(number of packages of medicinal product)×(total active substance amount per medicinal product)/DoT$$
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of packages of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
 
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
@@ -131,12 +130,15 @@ This calculation approach can be applied when the investigator chooses to assign
 This calculation approach may be chosen whenever the daily dose varies significantly across patients and indications of use, while a fixed duration of each drug utilization record can be assumed based on the expected prescribing behaviours and/or recommendations.
 
 
-$$DoT=(fixed duration of the drug utilization record)$$
+
+$$\textrm{DoT} = \textrm{fixed duration of the drug utilization record}$$
 
 
 The CALCULATED_DD_active_subst is obtained as follows:
 
-$$CALCULATED DD active subst=(number of packages of medicinal product)×(total active substance amount per medicinal product)/DoT$$
+
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of packages of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
+
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
@@ -161,7 +163,8 @@ $$DoT=number of packages of medicinal products)×(fixed duration of the medicina
 
 The CALCULATED_DD_active_subst is obtained as follow:
 
-$$CALCULATED DD active subst=(number of packages of medicinal product)×(total active substance amount per medicinal product)/DoT$$
+$$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of packages of medicinal product)}\times \textrm{(total active substance amount per medicinal product)}}{\textrm{DoT}}$$
+
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
