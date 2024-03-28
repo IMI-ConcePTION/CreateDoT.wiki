@@ -66,7 +66,7 @@ It can be used only if the unit of measure of the chosen DD (e.g., 10 mg) is equ
 
 The DoT is calculated as:
 
-$$DoT=(number of packages of medicinal products)×(total active substance amount per package of medicinal product)/DD$$
+$$\textrm{DoT} = \frac{(\textrm{number of packages of medicinal product)}\times \textrm{(total active substance amount per package of medicinal product)}}{\textrm{DD}}$$
 
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
