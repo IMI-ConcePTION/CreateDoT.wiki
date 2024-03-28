@@ -247,4 +247,31 @@ LOSARTAN ID ALM*28CPR   100+25MG |   |   | 3 |   |   | 30 | tablet | 28 | ta
 
 
 
+### Example 4
+ 
+
+
+
+**Input dataset**
+
+
+
+
+
+```
+
+```
+
+
+**Output dataset**
+
+
+
+
+
+
+
+
+
+
 
