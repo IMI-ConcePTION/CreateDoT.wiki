@@ -312,14 +312,46 @@ NEOTIGASON 30CPS 10MG |   |   | 1 |   |   | 30 | tablet | 30 | tablet | oral
 NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg |   |   |   |   |   |   |   |   |   |   |   | 500 |   |   | mg |   |   | 30 | 75 | mg
 
 
+### Example 5
+
+ Examples of the calculation approach based on ‘’Fixed medical product unit duration’’
+
+In this example an antihypertensive medication containing losartan + idrochlorotiazide (LOSARTAN ID ALM*28CPR 100+25MG) to be administered once daily as oral tablets is reported. Each dispensed unit of medicinal product contains 28 tablets. The investigator may choose to approximate the duration of one unit of medicinal product 30 day to account, for instance, for imperfect treatment adherence. Therefore, DoT for a drug utilization record containing 3 units of LOSARTAN ID ALM*28CPR 100+25MG will be equal to 90 days, i.e. 3 units of medicinal product X 30 days. The CALCULATED DD for substance 1 (i.e. losartan) will be 93.33 mg, i.e. 2800 mg X 3 units of medicinal product / 90 days. The CALCULATED DD for substance 2 (i.e. hydrochlorothiazide) will be 23.33mg, i.e. 700 mg X 3 units of medicinal product / 90 days.
 
 
 
+**Input dataset**
+
+medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer |   |   |   |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+LOSARTAN ID ALM*28CPR 100+25MG |   |   | 3 |   |   | 30 | tablet | 28 | tablet | oral | C09DA01 | C09CA01 | C03AA03 |   | 100 | 25 |   | mg | mg |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
 
 
 
+```
+output <- CreateDOT(dataframe = input, 
+                    calculation_approach = "Fixed medical product unit duration", 
+                    output_var = "CALCULATED_DOT", 
+                    output_dd1 = "CALCULATE_DD_subst1", 
+                    output_dd1_unit="CALCULATE_DD_subst1_unit",
+                    output_dd2 = "CALCULATE_DD_subst2", 
+                    output_dd2_unit="CALCULATE_DD_subst2_unit",
+                    fixed_duration_days="fixed_duration_days",
+                    disp_num_medicinal_product = "disp_number_medicinal_product",
+                    unit_of_presentation_num = "unit_of_presentation_num", 
+                    subst1_amount_per_form = "subst1_amount_per_form",
+                    subst1_amount_per_form_unit = "subst1_amount_unit",
+                    subst2_amount_per_form = "subst2_amount_per_form",
+                    subst2_amount_per_form_unit = "subst2_amount_unit"
+
+) 
+
+```
 
 
+**Output dataset**
 
-
+medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1 | CALCULATE_DD_subst2 | Unit_CALCULATED_DD_subst2
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+LOSARTAN ID ALM*28CPR 100+25MG |   |   | 3 |   |   | 30 | tablet | 28 | tablet | oral | C09DA01 | C09CA01 | C03AA03 |   | 100 | 25 |   | mg | mg |   |   |   |   |   |   |   |   |   |   | 2800 | 700 | mg | mg | 90 | 93.33 | mg | 23.33 | mg
 
