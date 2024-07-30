@@ -171,6 +171,15 @@ medicinal_product_name | date_dispensing | date_prescription | disp_number_medic
 ATENOLOLO AHCL*50CPR 50MG |   |   | 1 | 75 | mg |   | tablet | 50 | tablet | oral | C07AB03 | C07AB03 |   |   | 50 |   |   | mg |   |   |   |   |   |   |   |   |   |   |  
 DEPAKIN*OS FL 40ML   200MG/ML |   |   | 2 | 1500 | mg |   | bottle | 1 | oral solution | oral | N03AG01 | N03AG01 |   |   |   |   |   |   |   |   | 200 |   |   | mg/ml |   |   | 40 | ml |  
 
+*Variable from MEDICINE table
+
+$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice
+
+Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
+
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+
+# Variables from PRODUCT table
 
 
 
@@ -223,6 +232,15 @@ medicinal_product_name | date_dispensing | date_prescription | disp_number_medic
 CLOBESOL*CREMA 30G 0,05 |   |   | 1 | 2 | g |   | tube | 1 | tube | dermal/topical | D07AD01 | D07AD01 |   |   |   |   |   |   |   |   | 0,50 |   |   |   |   |   | 30 | g |  
 DROPTIMOL*COLL FL 5ML 2,5MG/ML |   |   | 2 | 0,2 | ml |   | bottle | 1 | bottle | instill | S01ED01 | S01ED01 |   |   |   |   |   |   |   |   | 2,50 |   |   |   |   |   | 5 | ml |  
 
+*Variable from MEDICINE table
+
+$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice
+
+Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
+
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+
+# Variables from PRODUCT table
 
 
 ```
@@ -275,7 +293,15 @@ medicinal_product_name | date_dispensing | date_prescription | disp_number_medic
 NEOTIGASON 30CPS 10MG |   |   | 1 |   |   | 30 | tablet | 30 | tablet | oral | D05BB02 | D05BB02 |   |   | 10 |   |   | mg
 NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg
 
+*Variable from MEDICINE table
 
+$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice
+
+Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
+
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+
+# Variables from PRODUCT table
 
 
 
@@ -327,6 +353,15 @@ medicinal_product_name | date_dispensing | date_prescription | disp_number_medic
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 LOSARTAN ID ALM*28CPR 100+25MG |   |   | 3 |   |   | 30 | tablet | 28 | tablet | oral | C09DA01 | C09CA01 | C03AA03 |   | 100 | 25 |   | mg | mg |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
 
+*Variable from MEDICINE table
+
+$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice
+
+Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
+
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+
+# Variables from PRODUCT table
 
 
 ```
