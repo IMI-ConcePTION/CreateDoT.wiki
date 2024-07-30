@@ -13,7 +13,7 @@
          3. [Amount of pharmaceutical product per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#amount-of-pharmaceutical-product-per-day)
     * [Fixed duration-based calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#fixed-duration-based-calculation-approaches)
          1. [Fixed record duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#fixed-record-duration)
-         2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#fixed-medicinal-product-unit-duration) 
+         2. [Fixed medicinal product package duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#fixed-medicinal-product-unit-duration) 
     * [Appendix: computing the total active substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 * [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
 * [Test examples](https://github.com/IMI-ConcePTION/CreateDoT/wiki#test-examples)
@@ -106,7 +106,7 @@ _2) the corresponding DDD from ATC/DDD system_
  _or_
 _3) the investigator can make an assumption for instance using information from the SmPC._
 
-_In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"_
+_In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"_
 
 _# Variables from PRODUCT table_
 
@@ -177,7 +177,7 @@ $ These variables are not part of neither MEDICINE nor PRODUCTS table. They are 
 
 Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
 
-In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"
 
 # Variables from PRODUCT table
 
@@ -238,7 +238,7 @@ $ These variables are not part of neither MEDICINE nor PRODUCTS table. They are 
 
 Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
 
-In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"
 
 # Variables from PRODUCT table
 
@@ -299,7 +299,7 @@ $ These variables are not part of neither MEDICINE nor PRODUCTS table. They are 
 
 Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
 
-In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"
 
 # Variables from PRODUCT table
 
@@ -341,7 +341,7 @@ NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral
 
 ### Example 5
 
- Examples of the calculation approach based on ‘’Fixed medical product unit duration’’
+ Examples of the calculation approach based on ‘’Fixed medical product package duration’’
 
 In this example an antihypertensive medication containing losartan + idrochlorotiazide (LOSARTAN ID ALM*28CPR 100+25MG) to be administered once daily as oral tablets is reported. Each dispensed unit of medicinal product contains 28 tablets. The investigator may choose to approximate the duration of one unit of medicinal product 30 day to account, for instance, for imperfect treatment adherence. Therefore, DoT for a drug utilization record containing 3 units of LOSARTAN ID ALM*28CPR 100+25MG will be equal to 90 days, i.e. 3 units of medicinal product X 30 days. The CALCULATED DD for substance 1 (i.e. losartan) will be 93.33 mg, i.e. 2800 mg X 3 units of medicinal product / 90 days. The CALCULATED DD for substance 2 (i.e. hydrochlorothiazide) will be 23.33mg, i.e. 700 mg X 3 units of medicinal product / 90 days.
 
@@ -359,14 +359,14 @@ $ These variables are not part of neither MEDICINE nor PRODUCTS table. They are 
 
 Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE table "presc_quantity_per_day" and "presc_quantity_unit", respectively _or _ 2) the corresponding DDD from ATC/DDD system or 3) the investigator can make an assumption for instance using information from the SmPC.
 
-In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product unit should be filled in column "unit_dd"
+In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"
 
 # Variables from PRODUCT table
 
 
 ```
 output <- CreateDOT(dataframe = input, 
-                    calculation_approach = "Fixed medical product unit duration", 
+                    calculation_approach = "Fixed medical product package duration", 
                     output_var = "CALCULATED_DOT", 
                     output_dd1 = "CALCULATE_DD_subst1", 
                     output_dd1_unit="CALCULATE_DD_subst1_unit",
