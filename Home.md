@@ -341,7 +341,7 @@ NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral
 
 ### Example 5
 
- Examples of the calculation approach based on ‘’Fixed medical product package duration’’
+ Examples of the calculation approach based on ‘’Fixed medicinal product package duration’’
 
 In this example an antihypertensive medication containing losartan + idrochlorotiazide (LOSARTAN ID ALM*28CPR 100+25MG) to be administered once daily as oral tablets is reported. Each dispensed unit of medicinal product contains 28 tablets. The investigator may choose to approximate the duration of one unit of medicinal product 30 day to account, for instance, for imperfect treatment adherence. Therefore, DoT for a drug utilization record containing 3 units of LOSARTAN ID ALM*28CPR 100+25MG will be equal to 90 days, i.e. 3 units of medicinal product X 30 days. The CALCULATED DD for substance 1 (i.e. losartan) will be 93.33 mg, i.e. 2800 mg X 3 units of medicinal product / 90 days. The CALCULATED DD for substance 2 (i.e. hydrochlorothiazide) will be 23.33mg, i.e. 700 mg X 3 units of medicinal product / 90 days.
 
