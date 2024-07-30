@@ -4,7 +4,7 @@
      3. [Amount of pharmaceutical product per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#amount-of-pharmaceutical-product-per-day)
 * [Fixed duration-based calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-duration-based-recipes)
      1. [Fixed record duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-record-duration)
-     2. [Fixed medicinal product unit duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-medicinal-product-unit-duration)
+     2. [Fixed medicinal product package duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes#fixed-medicinal-product-unit-duration)
 * [Appendix: computing the total active substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 * [Glossary](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
 
@@ -116,7 +116,7 @@ Examples of calculation approach Amount of pharmaceutical product per day
 
 ## Fixed duration-based calculation approaches
 
-The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each package of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical product contained in the medicinal product unit(s) of interest.
+The calculation of DoT relies on a fixed duration that the investigator may choose to assign either to each drug utilization record or to each package of medicinal product contained in the drug utilization record of interest, irrespective from the number of dosage units, amount of active substance or amount of pharmaceutical product contained in the medicinal product package unit(s) of interest.
 
 The fixed duration-based calculation approaches calculation approaches also generate the CALCULATED_DD_active_subst, i.e. the amount of active substance that was taken daily by the patients according to the a priori assumed duration of the relevant drug utilization record of interest. 
 
@@ -149,7 +149,7 @@ Consider two medicinal product packages, labelled respectively 'NEOTIGASON 30CPS
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
-### Fixed medicinal product unit duration 
+### Fixed medicinal product package duration 
 
 This calculation approach can be applied when the investigator chooses to assign a fixed duration (e.g., 30 days) to each package of medicinal product contained in the relevant drug utilization record of interest, irrespective from the number of unit of presentations, the strength or the amount of pharmaceutical product contained in each package of medicinal product.
 
@@ -169,6 +169,6 @@ $$\textrm{CALCULATED DD active subst} = \frac{\textrm{(number of packages of med
 The calculation of “total active substance amount per medicinal product” is described in the [Appendix](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-substance-amount-per-medicinal-product).
 
 
-Examples of calculation approach medicinal product unit duration
+Examples of calculation approach ‘’Fixed medicinal product package duration’’
 
 •	The medicinal product package labelled 'LOSARTAN ID ALM*28CPR 100+25MG' in Italy contains 28 oral tablets of an antihypertensive medication. Each tablet contains 100g of losartan (substance 1) and 25 mg of idrochlorotiazide (substance 2), to be administered once daily. The total amount of substance 1 (i.e., losartan) is 28 x 100mg = 2800 mg, and the total amount of substance 2 (i.e., hydrochlorothiazide) is 28 x 25mg = 700mg. The investigator may choose to approximate the duration of one package of medicinal product 30 day to account, for instance, for imperfect treatment adherence. Therefore, DoT for a drug utilization record containing 3 units of this medicinal product will be equal to 90 days, i.e. (3 packages of medicinal product) X 30 days. The CALCULATED DD for substance 1 (i.e., losartan) will be 93.33 mg/day, i.e. (3 packages of medicinal product) x 2800mg/90 days. The CALCULATED_DD_active_subst for substance 2 (i.e., hydrochlorothiazide) will be 23.33mg/day, i.e. (3 packages of medicinal product) x 700mg/90 days.
