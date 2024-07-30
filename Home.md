@@ -114,7 +114,7 @@ _# Variables from PRODUCT table_
 
 ```
 output <- CreateDOT(dataframe = input, 
-                    recipe = "Units of presentations per day", 
+                    calculation_approach = "Units of presentations per day", 
                     output_var = "CALCULATED_DoT",
                     disp_num_medicinal_product = "disp_num_medicinal_product",  
                     unit_of_presentation_num = "unit_of_presentation_num", 
@@ -129,6 +129,7 @@ output <- CreateDOT(dataframe = input,
                     output_dd1="CALCULATE_DD_subst1",
                     output_dd1_unit="CALCULATE_DD_subst1_unit"
                     )  
+ 
 ```
 
 
