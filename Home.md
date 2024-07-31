@@ -398,7 +398,7 @@ _In case the investigator choses to adopt a fixed-duration calculation approach 
 
 ```
 output <- CreateDOT(dataframe = input, 
-                    calculation_approach = "Fixed medical product package duration", 
+                    calculation_approach = "Fixed medicinal product package duration", 
                     output_var = "CALCULATED_DOT", 
                     output_dd1 = "CALCULATE_DD_subst1", 
                     output_dd1_unit="CALCULATE_DD_subst1_unit",
