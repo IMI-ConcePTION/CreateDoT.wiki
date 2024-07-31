@@ -96,6 +96,8 @@ LUMIGAN*COLL30FL0,4ML   0,3MG/ML | 2 | 2 | container | container | 30 | drops | 
 
 _*Variable from MEDICINE table_
 
+_#Variables from PRODUCT table_
+
 _$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice_
 
 _Columns "dd" and "dd_unit" may be filled with:_
@@ -108,7 +110,7 @@ _3) the investigator can make an assumption for instance using information from 
 
 _In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"_
 
-_Variables from PRODUCT table_
+
 
 
 
@@ -172,6 +174,7 @@ ATENOLOLO AHCL*50CPR 50MG |   |   | 1 | 75 | mg |   | tablet | 50 | tablet | 
 DEPAKIN*OS FL 40ML   200MG/ML |   |   | 2 | 1500 | mg |   | bottle | 1 | oral solution | oral | N03AG01 | N03AG01 |   |   |   |   |   |   |   |   | 200 |   |   | mg/ml |   |   | 40 | ml |  
 
 *Variable from MEDICINE table
+*Variables from PRODUCT table
 
 $ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice
 
@@ -179,7 +182,7 @@ Columns "dd" and "dd_unit" may be filled with: 1) the variables of the MEDICINE 
 
 In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"
 
-# Variables from PRODUCT table
+
 
 
 
