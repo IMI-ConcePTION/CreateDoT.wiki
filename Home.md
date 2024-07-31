@@ -108,7 +108,7 @@ _3) the investigator can make an assumption for instance using information from 
 
 _In case the investigator choses to adopt a fixed-duration calculation approach the number of days to be assigned to each drug utilization record or to each medicinal product package unit should be filled in column "unit_dd"_
 
-_# Variables from PRODUCT table_
+_Variables from PRODUCT table_
 
 
 
