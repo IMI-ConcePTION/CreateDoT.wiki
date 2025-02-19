@@ -94,9 +94,9 @@ ELIQUIS*20CPR   RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2,5 | mg | Â
 LUMIGAN*COLL30FL0,4ML   0,3MG/ML | 2 | 2 | container | container | 30 | drops | 1,2 | mg | 0,30 | mg/ml | 0,4 | ml
 
 
-_*Variable from MEDICINE table_
+_*Variable from MEDICINE table_ of the ConcePTION Common Data Model
 
-_#Variables from PRODUCT table_
+_#Variables from PRODUCT table_ of the ConcePTION Common Data Model
 
 _$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice_
 
