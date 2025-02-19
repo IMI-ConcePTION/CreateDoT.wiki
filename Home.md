@@ -73,7 +73,7 @@ Input data consists of a data.table (R format) data set containing entries of pr
 The function assumes that every drug utilization record represents one prescription, dispensing or administration event. If not already the case, prior to applying the function, the input data must be pre-processed so that there is one row per drug utilization record. 
 
 The data model of the input is different according to the chosen calculation approach.
-For calculation approach "Units of presentations per day" the needed variables in the input dataset are:
+For calculation approaches "Units of presentations per day", "Active substance amount per day" and "Amount of pharmaceutical product per day" the needed variables in the input dataset are:
 
 •	_disp_num_medicinal_product_ =variable of the input dataset containing information on the number of packages of medicinal product
 
