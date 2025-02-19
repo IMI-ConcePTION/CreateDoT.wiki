@@ -72,6 +72,31 @@ The description of the calculation approaches are available at [this link](https
 Input data consists of a data.table (R format) data set containing entries of prescriptions, dispensings or administration at the individual record level for a selection of the variables (parameters) listed in the table below. For example, the data.table table may be derived from the combination of information from multiple tables (for example, formatted according to the ConcepTION Common Data Model, or according to a different common data model). 
 The function assumes that every drug utilization record represents one prescription, dispensing or administration event. If not already the case, prior to applying the function, the input data must be pre-processed so that there is one row per drug utilization record. 
 
+The data model of the input is different according to the chosen calculation approach.
+For calculation approach "Units of presentations per day" the needed variables in the input dataset are:
+
+•	disp_num_medicinal_product =variable of the input dataset containing information on the number of packages of medicinal product
+
+•	unit_of_presentation_num  = variable of the input dataset containing information on the number of units of presentation contained per medicinal product package
+
+•	subst#_amount_per_form =  variable of the input dataset containing information on the active substance amount contained in one unit of presentation
+
+•	subst#_amount_per_form_unit = variable of the input dataset containing information on the unit of measure of the active substance amount contained in one unit of presentation
+
+•	subst#_concentration = variable of the input dataset containing information on the concentration of the active substance contained in the pharmaceutical dose form of the medicinal product
+
+•	subst#_concentration_unit = variable of the input dataset containing information on the unit of measure of the concentration of the active substance contained in the pharmaceutical dose form of the medicinal product
+
+•	concentration_total_content =  variable of the input dataset containing information on the total amount of pharmaceutical product contained in the medicinal product
+
+•	dd = variable of the input dataset containing information on the chosen daily dose. A dd can be expressed as:
+1) defined number of units of presentation (e.g., 1 tablet/day of atorvastatin), or
+2) defined amount of active substance (e.g., 150 mg/day of metoprolol), or
+3) defined amount of pharmaceutical product from a multi-dose container (e.g., 10 ml/day of cough syrup)
+
+•	dd_unit = variable of the input dataset containing information on the unit of measure of the chosen daily dose 
+
+In the data model the symbol # can take values 1,2 or 3 because we can have up to three substances
 
 
 ## Test examples
