@@ -174,9 +174,9 @@ ATENOLOLO AHCL*50CPR 50MG |   |   | 1 | 75 | mg |   | tablet | 50 | tablet | 
 DEPAKIN*OS FL 40ML   200MG/ML |   |   | 2 | 1500 | mg |   | bottle | 1 | oral solution | oral | N03AG01 | N03AG01 |   |   |   |   |   |   |   |   | 200 |   |   | mg/ml |   |   | 40 | ml |  
 
 
-_*Variable from MEDICINE table_
+_*Variable from MEDICINE table_ of the ConcePTION Common Data Model
 
-_#Variables from PRODUCT table_
+_#Variables from PRODUCT table_ of the ConcePTION Common Data Model
 
 _$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice_
 
@@ -244,9 +244,9 @@ CLOBESOL*CREMA 30G 0,05 |   |   | 1 | 2 | g |   | tube | 1 | tube | dermal/to
 DROPTIMOL*COLL FL 5ML 2,5MG/ML |   |   | 2 | 0,2 | ml |   | bottle | 1 | bottle | instill | S01ED01 | S01ED01 |   |   |   |   |   |   |   |   | 2,50 |   |   |   |   |   | 5 | ml |  
 
 
-_*Variable from MEDICINE table_
+_*Variable from MEDICINE table_ of the ConcePTION Common Data Model
 
-_#Variables from PRODUCT table_
+_#Variables from PRODUCT table_ of the ConcePTION Common Data Model
 
 _$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice_
 
