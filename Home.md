@@ -337,9 +337,9 @@ NEOTIGASON 30CPS 10MG |   |   | 1 |   |   | 30 | tablet | 30 | tablet | oral
 NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg
 
 
-_*Variable from MEDICINE table_
+_*Variable from MEDICINE table_  of the ConcePTION Common Data Model
 
-_#Variables from PRODUCT table_
+_#Variables from PRODUCT table_  of the ConcePTION Common Data Model
 
 _$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice_
 
@@ -404,9 +404,9 @@ medicinal_product_name | date_dispensing | date_prescription | disp_number_medic
 LOSARTAN ID ALM*28CPR 100+25MG |   |   | 3 |   |   | 30 | tablet | 28 | tablet | oral | C09DA01 | C09CA01 | C03AA03 |   | 100 | 25 |   | mg | mg |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
 
 
-_*Variable from MEDICINE table_
+_*Variable from MEDICINE table_  of the ConcePTION Common Data Model
 
-_#Variables from PRODUCT table_
+_#Variables from PRODUCT table_  of the ConcePTION Common Data Model
 
 _$ These variables are not part of neither MEDICINE nor PRODUCTS table. They are inputed upon investigator choice_
 
