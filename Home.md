@@ -169,9 +169,7 @@ In the final dataset some new columns are added:
 1) column "CALCULATED_DoT" (you can decide the column name specifying it in parameter "output_var")
 2) columns containg specific daily dose per each active substance (we can have up to 3 different active sustances). For example, for active substanc 1 we find columns:"CALCULATE_DD_subst1" and "Unit_CALCULATED_DD_subst1"
 
-
-
-medicinal_product_name* | disp_num_medicinal_product* | dd | unit_dd$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | subst1_amount_per_form# | subst1_amount_unit# | subst1_concentration# | subst1_concentration_unit# | Concentration_total_content# | Concentration_total_content_unit# | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | total_active_substance3_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
+medicinal_product_name* | disp_num_medicinal_product* | dd$  | unit_dd$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | subst1_amount_per_form# | subst1_amount_unit# | subst1_concentration# | subst1_concentration_unit# | Concentration_total_content# | Concentration_total_content_unit# | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | total_active_substance3_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 ELIQUIS*20CPR   RIV 2,5MG | 1 | 2 | tablet | tablet | 20 | tablet | 2,5 | mg |   |   |   |   | 50 |   |   | mg |   |   | 10 | 5 | mg
 LUMIGAN*COLL30FL0,4ML   0,3MG/ML | 2 | 2 | container | container | 30 | drops | 1,2 | mg | 0,30 | mg/ml | 0,4 | ml | 36 |   |   | mg |   |   | 30 | 1.2 | mg
@@ -192,11 +190,10 @@ In both examples, the relevant DDDs assigned by the WHO, which correspond to a s
 
 **Input dataset**
 
-
-medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-ATENOLOLO AHCL*50CPR 50MG |   |   | 1 | 75 | mg |   | tablet | 50 | tablet | oral | C07AB03 | C07AB03 |   |   | 50 |   |   | mg |   |   |   |   |   |   |   |   |   |   |  
-DEPAKIN*OS FL 40ML   200MG/ML |   |   | 2 | 1500 | mg |   | bottle | 1 | oral solution | oral | N03AG01 | N03AG01 |   |   |   |   |   |   |   |   | 200 |   |   | mg/ml |   |   | 40 | ml |  
+medicinal_product_name* | disp_number_medicinal_product* | dd$ | unit_dd$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form# | subst2_amount_per_form# | subst3_amount_per_form# | subst1_amount_unit# | subst2_amount_unit# | subst3_amount_unit# | subst1_concentration# | subst2_concentration# | subst3_concentration# | subst1_concentration_unit# | subst2_concentration_unit# | subst3_concentration_unit# | concentration_total_content# | concentration_total_content_unit# | medicinal_product_manufacturer
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+ATENOLOLO AHCL*50CPR 50MG | 1 | 75 | mg | tablet | 50 | tablet | oral | C07AB03 | C07AB03 |   |   | 50 |   |   | mg |   |   |   |   |   |   |   |   |   |   |  
+DEPAKIN*OS FL 40ML   200MG/ML | 2 | 1500 | mg | bottle | 1 | oral solution | oral | N03AG01 | N03AG01 |   |   |   |   |   |   |   |   | 200 |   |   | mg/ml |   |   | 40 | ml |  
 
 
 _*Variable from MEDICINE table_ of the ConcePTION Common Data Model
@@ -242,8 +239,7 @@ In the final dataset some new columns are added:
 1) column "CALCULATED_DoT" (you can decide the column name specifying it in parameter "output_var")
 2) columns containg total active substance amount per medicinal product and its unit :"total_active_substance1_amount_per_medicinal_product " and "total_active_substance1_amount_per_medicinal_product_unit "
 
-
-medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer | total_active_substance1_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | CALCULATED_DOT
+medicinal_product_name* | date_dispensing* | date_prescription* | disp_number_medicinal_product* | dd$ | unit_dd$ | fixed_duration_days$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | administration_route# | medicinal_product_atc_code# | subst1_atc_code# | subst2_atc_code# | subst3_atc_code# | subst1_amount_per_form# | subst2_amount_per_form# | subst3_amount_per_form# | subst1_amount_unit# | subst2_amount_unit# | subst3_amount_unit# | subst1_concentration# | subst2_concentration# | subst3_concentration# | subst1_concentration_unit# | subst2_concentration_unit# | subst3_concentration_unit# | concentration_total_content# | concentration_total_content_unit# | medicinal_product_manufacturer# | total_active_substance1_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | CALCULATED_DOT
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 ATENOLOLO AHCL*50CPR 50MG |   |   | 1 | 75 | mg |   | tablet | 50 | tablet | oral | C07AB03 | C07AB03 |   |   | 50 |   |   | mg |   |   |   |   |   |   |   |   |   |   |   | 2500 | mg | 33.33
 DEPAKIN*OS FL 40ML   200MG/ML |   |   | 2 | 1500 | mg |   | bottle | 1 | oral solution | oral | N03AG01 | N03AG01 |   |   |   |   |   |   |   |   | 200 |   |   | mg/ml |   |   | 40 | ml |   | 8000 | mg | 10.66
@@ -263,7 +259,7 @@ Examples of calculation approach "Amount of pharmaceutical product per day"
 
 **Input dataset**
 
-medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer
+medicinal_product_name* | date_dispensing* | date_prescription* | disp_number_medicinal_product* | dd$ | unit_dd$ | fixed duration_days$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | administration_route# | medicinal_product_atc_code# | subst1_atc_code# | subst2_atc_code# | subst3_atc_code# | subst1_amount_per_form# | subst2_amount_per_form# | subst3_amount_per_form# | subst1_amount_unit# | subst2_amount_unit# | subst3_amount_unit# | subst1_concentration# | subst2_concentration# | subst3_concentration# | subst1_concentration_unit# | subst2_concentration_unit# | subst3_concentration_unit# | concentration_total_content# | concentration_total_content_unit# | medicinal_product_manufacturer#
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 CLOBESOL*CREMA 30G 0,05 |   |   | 1 | 2 | g |   | tube | 1 | tube | dermal/topical | D07AD01 | D07AD01 |   |   |   |   |   |   |   |   | 0,50 |   |   |   |   |   | 30 | g |  
 DROPTIMOL*COLL FL 5ML 2,5MG/ML |   |   | 2 | 0,2 | ml |   | bottle | 1 | bottle | instill | S01ED01 | S01ED01 |   |   |   |   |   |   |   |   | 2,50 |   |   |   |   |   | 5 | ml |  
@@ -331,10 +327,10 @@ Consider two medicinal product packages, labelled respectively 'NEOTIGASON 30CPS
 **Input dataset**
 
 
-medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit
+medicinal_product_name* | disp_number_medicinal_product* | dd$ | unit_dd$ | fixed_duration_days$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | administration_route# | medicinal_product_atc_code# | subst1_atc_code# | subst2_atc_code# | subst3_atc_code# | subst1_amount_per_form# | subst2_amount_per_form# | subst3_amount_per_form# | subst1_amount_unit#
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-NEOTIGASON 30CPS 10MG |   |   | 1 |   |   | 30 | tablet | 30 | tablet | oral | D05BB02 | D05BB02 |   |   | 10 |   |   | mg
-NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg
+NEOTIGASON 30CPS 10MG | 1 |   |   | 30 | tablet | 30 | tablet | oral | D05BB02 | D05BB02 |   |   | 10 |   |   | mg
+NEOTIGASON 20CPS 25MG | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg
 
 
 _*Variable from MEDICINE table_  of the ConcePTION Common Data Model
@@ -383,10 +379,10 @@ In the final dataset some new columns are added:
 2) columns containg specific daily dose per each active substance (we can have up to 3 different active sustances). For example, for active substanc 1 we find columns:"CALCULATE_DD_subst1" and "Unit_CALCULATED_DD_subst1"
 
 
-medicinal_product_name | date_dispensing | date_prescription | disp_number_medicinal_product | dd | unit_dd | fixed_duration_days | unit_of_presentation_type | unit_of_presentation_num | administration_dose_form | administration_route | medicinal_product_atc_code | subst1_atc_code | subst2_atc_code | subst3_atc_code | subst1_amount_per_form | subst2_amount_per_form | subst3_amount_per_form | subst1_amount_unit | subst2_amount_unit | subst3_amount_unit | subst1_concentration | subst2_concentration | subst3_concentration | subst1_concentration_unit | subst2_concentration_unit | subst3_concentration_unit | concentration_total_content | concentration_total_content_unit | medicinal_product_manufacturer | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | total_active_substance3_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
+medicinal_product_name* | disp_number_medicinal_product* | dd$ | unit_dd$ | fixed_duration_days$ | unit_of_presentation_type# | unit_of_presentation_num# | administration_dose_form# | administration_route# | medicinal_product_atc_code# | subst1_atc_code# | subst2_atc_code# | subst3_atc_code# | subst1_amount_per_form# | subst2_amount_per_form# | subst3_amount_per_form# | subst1_amount_unit# | subst2_amount_unit# | subst3_amount_unit# | subst1_concentration# | subst2_concentration# | subst3_concentration# | subst1_concentration_unit# | subst2_concentration_unit# | subst3_concentration_unit# | concentration_total_content# | concentration_total_content_unit# | medicinal_product_manufacturer# | total_active_substance1_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance2_amount_per_medicinal_product | total_active_substance1_amount_per_medicinal_product_unit | total_active_substance2_amount_per_medicinal_product_unit | total_active_substance3_amount_per_medicinal_product_unit | CALCULATED_DOT | CALCULATE_DD_subst1 | Unit_CALCULATED_DD_subst1
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-NEOTIGASON 30CPS 10MG |   |   | 1 |   |   | 30 | tablet | 30 | tablet | oral | D05BB02 | D05BB02 |   |   | 10 |   |   | mg |   |   |   |   |   |   |   |   |   |   |   | 300 |   |   | mg |   |   | 30 | 10 | mg
-NEOTIGASON 20CPS 25MG |   |   | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg |   |   |   |   |   |   |   |   |   |   |   | 500 |   |   | mg |   |   | 30 | 75 | mg
+NEOTIGASON 30CPS 10MG | 1 |   |   | 30 | tablet | 30 | tablet | oral | D05BB02 | D05BB02 |   |   | 10 |   |   | mg |   |   |   |   |   |   |   |   |   |   |   | 300 |   |   | mg |   |   | 30 | 10 | mg
+NEOTIGASON 20CPS 25MG | 3 |   |   | 30 | tablet | 20 | tablet | oral | D05BB02 | D05BB02 |   |   | 25 |   |   | mg |   |   |   |   |   |   |   |   |   |   |   | 500 |   |   | mg |   |   | 30 | 75 | mg
 
 
 ### Example 5
