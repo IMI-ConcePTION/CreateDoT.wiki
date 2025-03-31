@@ -15,7 +15,7 @@ Some examples of medicinal product packages marketed in Italy are :
 
 A medicinal product package may contain, for instance, a defined number of tablets or capsules, or it may correspond to a solution containing a defined concentration of one or more active substances, for instance a bottle of syrup. A medicinal product package may contain one or more vials of an injectable solution, one multi-dose container of eye drops or even a defined number of single-dose eye drop containers...
 
-_In the ConcePTION CDM, the code of the medicinal product is stored in the variable medicinal_product_id which is the linkage key between the MEDICINES and the PRODUCTS tables. In PRODUCTS, the description of the medicinal product in the local language can also be stored, in the variable medicinal_product_name. _
+_In the ConcePTION CDM, the code of the medicinal product is stored in the variable medicinal_product_id which is the linkage key between the MEDICINES and the PRODUCTS tables. In PRODUCTS, the description of the medicinal product in the local language can also be stored, in the variable medicinal_product_name._
 
 _The ISO standard corresponding to the ‘’medicinal_product_id’’ of the ConcePTION CDM is the [«Medicinal Product Package Identifier»]( https://www.iso.org/obp/ui/en/#iso:std:iso:11615:ed-2:v1:en)._
 
