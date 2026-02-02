@@ -47,17 +47,17 @@ General examples of the application of CreateDoT using three distinc calculation
 
 2) Application of the calculation approach "Unit of presentations per day" 
 
-If a drug prescription record contains information that a patient was dispensed one medicinal product package of 90 tablets, containing 3mg of active substance each, and the prescribed daily dose was 2 tablets per day, the function will calculate the DoT of the record as 1x90/2 = 45 days, with a corresponding Daily Dose (DD) of 6 mg of active substance per day.
+If a drug prescription record contains information that a patient was dispensed one medicinal product package of 90 tablets, containing 3mg of active substance each, and the prescribed daily dose was 2 tablets per day, the function will calculate the DoT of the record as 1x90/2 = 45 days, with a corresponding calculated average Daily Dose (DD) of 6 mg of active substance per day.
 
 
 3) Application of the calculation approach "Fixed record duration"
 
-If a drug dispensing record contains information that a woman of childbearing age received a medicinal product with teratogenic risk for which a dispensing corresponding to a treatment no longer than 30 days is recommended, the algorithm "Fixed record duration" might be chosen, and the function will associate to the drug utilization record a DoT of 30 days independently from the dispensed number of packages, dosage units or strenght of the medicinal product. For instance, if a drug dispensing record contains information that 1 package of NEOTIGASON*30 cps 10 mg and 1 package of NEOTIGASON*20 cps 25 mg (acitretin) was dispensed and the investigator assumed a fixed duration of the drug utilization record of 30 days, the function will assign a Dot of 30 days to the drug utilization record and will calculate the corresponding DD of active substance as ((30x100)+(20x25))/30 = 26,7 mg/day.
+If a drug dispensing record contains information that a woman of childbearing age received a medicinal product with teratogenic risk for which a dispensing corresponding to a treatment no longer than 30 days is recommended, the algorithm "Fixed record duration" might be chosen, and the function will associate to the drug utilization record a DoT of 30 days independently from the dispensed number of packages, dosage units or strenght of the medicinal product. For instance, if a drug dispensing record contains information that 1 package of NEOTIGASON*30 cps 10 mg and 1 package of NEOTIGASON*20 cps 25 mg (acitretin) was dispensed and the investigator assumed a fixed duration of the drug utilization record of 30 days, the function will assign a DoT of 30 days to the drug utilization record and will calculate the corresponding average DD of active substance as ((30x100)+(20x25))/30 = 26,7 mg/day.
 
 
 The user must specify at least one additional parameter (from the statistical analysis plan), corresponding to the specific calculation approach to be applied and the relevant daily dose or fixed number of days of duration that will be used to estimate the days of treatment. 
 
-The calculation approaches may be applied either sequentially (e.g. first apply one, and where input values are missing in the drug utilization record, then apply a second/third/n-th calculation approach) or iteratively to calculate days of treatments for the same set of drug utilization records based on different calculation approaches and/or assumptions.
+The calculation approaches may be also applied either sequentially (e.g. first apply one, and where input values are missing in the drug utilization record, then apply a second/third/n-th calculation approach) or iteratively to calculate days of treatments for the same set of drug utilization records based on different calculation approaches and/or assumptions.
 
 ## Glossary
 
