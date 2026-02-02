@@ -12,7 +12,7 @@
 
 ## DD-based calculation approaches
 
-When using this family of calculation approaches, the investigator must choose a specific daily dose (DD). There are three possible DD-based calculation approaches which correspond to the three units of measure the investigator can chooses to quantify the DD. A DD can be expressed as:
+When using this family of calculation approaches, the investigator must choose a specific daily dose (DD). There are three possible DD-based calculation approaches which correspond to the three units of measure the investigator can choose to quantify the DD. A DD can be expressed as:
 
 •	a defined number of units of presentation (e.g., 1 tablet/day of atorvastatin), or
 
@@ -22,7 +22,7 @@ When using this family of calculation approaches, the investigator must choose a
 
 Notably, the investigator may choose as the DD the actual prescribed daily dose, whenever available in the MEDICINES table. Another common option is to use the Defined Daily Dose assigned by the WHO. Other assumptions on the DD are possible and can be based on many different elements: the target population of users, the expected indication of use, and/or the information from the Summary of Product Characteristics (SmPCs).
 
-The three calculation approaches are described below in detail, includsing examples.
+The three calculation approaches are described below in detail, including examples.
 
 [Back to the Contents of the description](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-recipes)
 
