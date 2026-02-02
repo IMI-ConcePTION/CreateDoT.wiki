@@ -19,42 +19,71 @@ _The ISO standard corresponding to the ‘’medicinal_product_id’’ of the C
 
 ## Drug utilization record
 
-We use this term to indicate a record of a prescription, dispensing or administration event of one or more packages of one or more medicinal products in an electronic healthcare databases.
+A record that stores information on a prescription, dispensing, or administration event of a specific drug. The record might contain of one or more packages of the same medicinal products. 
 
-_In the ConcePTION CDM, a drug utilization record correspond to a record of the MEDICINES tables._
+See examples below:
+A patient receives on day X a prescription of two packages of paracetamol 1g of 32 tablets along with a bottle of acetylcysteine syrup 2% in 100ml. This event would trigger the creation of two distinct DURs: 
+
+* DUR(1):  two packages of paracetamol 1g, 32 tablets 
+
+* DUR(2): one bottle of 100ml acetylcysteine syrup, 2% 
+
+Depending on the intrinsic characteristics of each DUR, different types of information might be available/recorded about the prescribed/dispensed/administered medicinal product. 
 
 ## Unit of presentation
 
-Units of presentations are qualitative terms identifying the countable entity in which the strength(s) of the medicinal product is presented and described: for exampe tablets, syringes. “Unit of presentation” is a controlled vocabulary of the EDQM. For example, the strength of a modified-release tablet, such as “10 mg per tablet”, is expressed in terms of strength (‘10 mg’) per each unit of presentation (‘per tablet’). Similarly, w[here](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=311052390) the quantity of product in a pre-filled syringe needs to be expressed, for example “10 ml per syringe”, a unit of presentation (‘syringe’) is also used. While a unit of presentation will often share the same name as another concept, such as pharmaceutical dose form (e.g., tablets: see pharmaceutical dose form below) or container (e.g., bottles), it is important that a separate list of terms is maintained for units of presentation, pharmaceutical dose forms, and containers. There are other ways of expressing strength/quantity (e.g., as a concentration, using standard units of measurement, such as “0.5 mg/ml” or “5 mg per 100 ml”), see below.
-
-_In the PRODUCTS table of the ConcePTION CDM, this is described by the variable unit_of_presentation_type: its vocabulary listed here corresponds to the “unit of presentation” controlled vocabulary of the EDQM. The number of units of presentations included in the medicinal product is stored in the variable unit_of_presentation_num. _
-
+Units of presentations are qualitative terms identifying the countable entity in which the strength(s) of the medicinal product is presented and described.
 _The definitions of «unit of presentation» used in the ConcePTION CDM is in line with the corresponding ISO standard «Unit of presentation»([ISO 11239:2023](https://www.iso.org/obp/ui/en/#iso:std:iso:11239:ed-2:v1:en:term:3.1.4))._
 
-## Pharmaceutical dose form and Pharmaceutical product
+See examples below:
+1. 'TENORMIN® (atenolol) 50 tablets  50 MG', unit of presentation: tablet. 
 
-The pharmaceutical dose form is the physical manifestation of a product that contains the active ingredient(s) and/or inactive ingredient(s) that are intended to be delivered to the patient (e.g. cream, capsule, tablet, powder, oral solution). A slightly more sohpisticated concept is the pharmaceutical product([ISO 11615:2017](https://www.iso.org/obp/ui/en/#iso:std:iso:11615:ed-2:v1:en),[ISO 11239:2023](https://www.iso.org/obp/ui/en/#iso:std:iso:11239:ed-2:v1:en:term:3.1.4)) which represents the qualitative and quantitative composition of a medicinal product in the pharmaceutical dose form authorised for administration by a medicines regulatory agency and as represented with any corresponding regulated product information, we will not use this concept in a direct manner.
+2. 'LUMIGAN® (bimatoprost) eye drops 30 single-dose containers 0,4ML 0,3MG/ML', unit of presentation: single-dose container 
 
-Depending on the specific type of pharmaceutical dose form, the medicine can be administered as it is (e.g., 1 tablet) or as a defined part (e.g., 1 spoon of syrup, 5 ml of cream). In some cases, the pharmaceutical dose form has the same name as the unit of presentation (e.g., tablet, capsule). It must be noted that the amount of active substance usually represents only a portion of the total amount of the pharmaceutical product (see below): 'dicloreum cream 1%' (medicinal product) is a tube containing 100 mg of cream (amount of pharmaceutical dose form) including 1 mg of diclofenac (amount of active substance).
+3. DICLOREUM® (diclofenac) 30g cream tube, unit of presentation: tube 
 
-_In the PRODUCTS table of the ConcePTION CDM, the categorical variable representing the pharmaceutical dose form is the variable administration_dose_form, which correspond to the EDQM standard term and ISO standard “basic dose form”([ISO 11615:2017](https://www.iso.org/obp/ui/en/#iso:std:iso:11615:ed-2:v1:en),[ISO 11239:2023](https://www.iso.org/obp/ui/en/#iso:std:iso:11239:ed-2:v1:en:term:3.1.4),[EMA-Data on Medicines](https://www.ema.europa.eu/en/human-regulatory-overview/research-development/data-medicines-iso-idmp-standards-overview#ema-inpage-item-18327)). The corresponding controlled vocabulary from the EDQM is listed [here](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=1593059599). The amount of pharmaceutical dose form correspond to the size of the container of the medicinal product of interest and it is stored in the variable concentration_total_content of the ConcePTION CDM, whose unit of measurement is stored in the variable concentration_total_content_unit. For example: a tube containing 60 mg of cream (concentration_total_content = 60, concentration_total_content_unit = mg), or a bottle containing 100ml of oral solution (concentration_total_content = 100, concentration_total_content_unit = ml). If the medicinal product contains multiple units of presentation, this variable refers to each unit of presentation: e.g., if the medicinal product contains 30 single-dose containers of 1.4 ml, concentration_total_content = 1.4 and concentration_total_content_unit = ml._
+## Pharmaceutical product
 
-## Amount of active substance and concentration of active substance
+Qualitative and quantitative composition of a [medicinal product ](https://www.iso.org/obp/ui/en/#iso:std:iso:11239:ed-2:v1:en:term:3.1.18)in the [pharmaceutical dose form](https://www.iso.org/obp/ui/en/#iso:std:iso:11239:ed-2:v1:en:term:3.1.21) approved for administration in line with the regulated product information. See examples below:
 
-The quantity of active substance contained in one unit of presentation may be stored in the data in two different manners
+1. 'TENORMIN® (atenolol) 50 tablets  50 MG', pharmaceutical product: (atenolol) tablets  50 MG' 
 
-•	as a direct measurement (e.g. tablet containing 10mg ramipril, suppository containing 500mg of acetaminophen);
+2. 'LUMIGAN® (bimatoprost) eye drops 30 single-dose containers 0,4ML 0,3MG/ML', pharmaceutical product: (bimatoprost) eye drops 0,3MG/ML' 
 
-•	as a fraction/ratio of the the pharmaceutical product, that is:
-
-o	either the mass/volume of active substance as a fraction of the mass/volume of the pharmaceutical product in one unit of presentation (e.g., 30g of cream containg 0,05% of active principle, that is, 1.5mg of active principle), or
-
-o	as a concentration, i.e. the ratio between the mass of active substance and the volume of the pharmaceutical dose form in one unit of presentation (e.g., a contained of 5ml of eye drops, with concentration of 2.5mg/ml).
+3. DICLOREUM® (diclofenac) 30g cream tube, 1%, pharmaceutical product: (diclofenac) cream, 1%  
 
 
-_In the PRODUCTS table of the ConcePTION CDM, the amount of active substance can be described by two sets of variables, according to whether it is available as a direct measurement or as a concentration_
+## Active substance
 
-_•	a direct measurement is stored in the variable subst1_amount_per_form, whose unit of measurement is stored in subst1_amount_unit. If the medicinal product contains multiple active principles, their amount is stored also in subst2_amount_per_form/subst2_amount_unit and if necessary subst3_amount_per_form/subst3_amount_unit._
+Any substance or mixture of substances contained in a medicinal product that exerts the intended pharmacological, immunological or metabolic action with a view to restoring, correcting or modifying physiological functions or to make a medical diagnosis. 
 
-_•	a concentration is stored in subst1_concentration, whose unit is stored in subst1_concentration_unit (e.g, mg/ml). If the medicinal product contains multiple active principles, their concentration is stored also in subst2_concentration/subst2_concentration_unit and if necessary subst3_concentration/subst3_concentration_unit._
+The quantity of active substance contained in one unit of presentation of a medicnal prooduct may be stored in the data in two different manners
 
+* as a direct measurement (e.g. tablet containing 10mg ramipril, suppository containing 500mg of acetaminophen);
+
+* as a fraction/ratio of the the pharmaceutical product, that is:
+
+   * either the mass/volume of active substance as a fraction of the mass/volume of the pharmaceutical product in one unit of presentation (e.g., 30g of cream containg 0,05% of active principle, that is, 1.5mg of active principle), or
+
+   * as a concentration, i.e. the ratio between the mass of active substance and the volume of the pharmaceutical dose form in one unit of presentation (e.g., a contained of 5ml of eye drops, with concentration of 2.5mg/ml).
+
+## Daily Dose (DD) 
+
+It is the prescribed or assumed dose of a medicinal product  taken daily. It can be measured either as the number of units of presentation, amount of active substance or amount of pharmaceutical product. 
+
+See examples below:
+1. number of units of presentation: e.g., DD=1 tablet of atorvastatin. 
+
+2. amount of active substance: e.g., DD=150 mg of metoprolol. 
+
+3. amount of pharmaceutical product: e.g., DD=10 ml of syrup. 
+
+## Fixed duration
+
+It  can be assumed by the investigator based on the expected prescribing behaviours and/or dispensing or even reimbursement recommendations/restrictions, e.g.:  
+
+* Dispensing of isotretinoin cannot exceed 30 days of duration in women of childbearing age. 
+
+* Prescription/dispensing of an antibiotic treatment for a defined number of days, irrespective of the strength. 
+
+* It may also be available in the data as prescribed treatment duration or days supplied.  
