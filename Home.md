@@ -61,7 +61,7 @@ The calculation approaches may be also applied either sequentially (e.g. first a
 
 ## Glossary
 
-The Glossary is available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary).
+A total of seven concepts corresponding to the parameters necessary to calculate DoT with the proposed RDD calculation approaches were identified and defined as reported in the Glossary available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary).
 
 ## Description of claculation approaches
 
