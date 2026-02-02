@@ -2,8 +2,8 @@ The definitions listed here are inspired by the document Standard Terms of the E
 
 This page is part of the wiki of the CreateDoT function: find [here](https://github.com/IMI-ConcePTION/CreateDoT/wiki#contents) the Table of Contents of the wiki.
 
-## Medicinal product 
-It is a product of medicinal nature authorised for marketing (see a more sophisticated definition [here](https://www.ema.europa.eu/en/glossary/medicinal-product)). It is uniquely identified at package level by a national/international medicine identifier code. 
+## Medicinal product package
+A medicinal product authorised for marketing containing substances to treat, prevent, or diagnose diseases. Identified at the package level by a national/international medicine identifier code.
 
 Some examples of medicinal product packages marketed in Italy are :
 
@@ -13,9 +13,7 @@ Some examples of medicinal product packages marketed in Italy are :
 * 'CLOBESOL*CREMA 30G 0,05%', which includes a multi-dose tube, containing 30 g of cream to be applied on the skin. The 0.05% of the total amount of cream contained in the multi-dose tube is a corticosteroid, clobetasol.
 * 'LOSARTAN ID ALM*28CPR 100+25MG', which includes 28 oral tablets of an antihypertensive medication. Each tablet contains 100 g of losartan (substance 1) and 25 mg of idrochlorotiazide (substance 2).
 
-A medicinal product package may contain, for instance, a defined number of tablets or capsules, or it may correspond to a solution containing a defined concentration of one or more active substances, for instance a bottle of syrup. A medicinal product package may contain one or more vials of an injectable solution, one multi-dose container of eye drops or even a defined number of single-dose eye drop containers...
-
-_In the ConcePTION CDM, the code of the medicinal product is stored in the variable medicinal_product_id which is the linkage key between the MEDICINES and the PRODUCTS tables. In PRODUCTS, the description of the medicinal product in the local language can also be stored, in the variable medicinal_product_name._
+A medicinal product package may contain, for instance, a defined number of tablets or capsules, or it may correspond to a solution of a defined concentration of one or more active substances, for instance a bottle of syrup with a defined volume. A medicinal product package may contain one or more vials of a defined volume of an injectable solution, one multi-dose container of eye drops or even a defined number of single-dose eye drop containers...
 
 _The ISO standard corresponding to the ‘’medicinal_product_id’’ of the ConcePTION CDM is the [«Medicinal Product Package Identifier»]( https://www.iso.org/obp/ui/en/#iso:std:iso:11615:ed-2:v1:en)._
 
