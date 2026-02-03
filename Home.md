@@ -4,8 +4,8 @@
 
 * [Context](https://github.com/IMI-ConcePTION/CreateDoT/wiki#context)
 * [Purpose](https://github.com/IMI-ConcePTION/CreateDoT/wiki#purpose)
+* [Glossary of concepts used to describe calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
 * [General consideration and caveat](https://github.com/IMI-ConcePTION/CreateDoT/wiki#general-consideration-and-caveat)
-* [Glossary](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary)
 * [Description of calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches)
     * [DD-based calculation approaches](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#dd-based-calculation-approaches)
          1. [Units of presentations per day](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#units-of-presentations-per-day)
@@ -16,6 +16,7 @@
          2. [Fixed medicinal product package duration](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches#fixed-medicinal-product-unit-duration) 
     * [Appendix: computing the total active substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 * [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
+* [Example structure of input data according to the ConcePTION CDM](https://github.com/IMI-ConcePTION/CreateDoT/wiki#example-structure-of-input-data-according-to-the-conception-cdm)
 * [Test examples](https://github.com/IMI-ConcePTION/CreateDoT/wiki#test-examples)
 
 
@@ -31,10 +32,14 @@ Although it is a well-established assumption that the date of the first drug uti
 Whenever the actual days supplied are missing or not recorded in a data source specific drug utilization record, several calculation approaches can be adopted for calculating treatment duration even when the prescribed/administered daily dose is known and data from a unique healthcare datasource is considered([Gardarsdottir 2010](https://pubmed.ncbi.nlm.nih.gov/19880282/)). Consequentley, in multi-database studies the standardization of such calculation approaches for the assessment of exposure duration associated to each single drug utilization record of interest becomes fundamental to facilitate both the documentation of study methods and the comparison of results from the different datasources contributing to the study.
 
 ## Purpose
-The Create Days of Treatment function (CreateDoT) is meant to be used for standardizing the calculation of days of exposure associated to any type of electronic drug utilization record (i.e. prescription, dispensing or administration of a medicianl product) across different observational healthcare datasources. CreateDoT aims at defining a set of categorized standard calculation approaches, that take as input a dataset of longitudinal drug utilization records along with other information such as the medicinal product package characteristics and the daily dose prescribed by the physician or assumed by the investigator.
+The Create Days of Treatment function (CreateDoT) is meant to be used for standardizing the calculation of days of exposure associated to any type of electronic drug utilization record (i.e. prescription, dispensing or administration of a medicianl product) across different observational healthcare datasources. CreateDoT aims at defining a set of categorized standard calculation approaches, that take as input a dataset of longitudinal drug utilization records along with other information such as the medicinal product package characteristics and the daily dose prescribed by the physician or assumed by the investigator. This function is based on parameters corresponding to the universal concepts described using ISO and EDQM standard terminologies. Thus, it is intended to be data model agnostic and input parameters can be mapped to any real-world data format.
+
+## Glossary of concepts used to describe calculation approaches
+
+A total of seven concepts corresponding to the parameters necessary to calculate DoT with the proposed Researcher-Defined Duration (RDD) calculation approaches were identified and defined as reported in the Glossary available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary).
 
 ## General consideration and caveat
-We use the term "calculation approach" to identify the algorithm used to calculate the number of days of treatment corresponding to a single drug utilization record. The output of CreateDoT is a new variable containing the number of days of treatment per each single drug utilization record. CreateDoT may also be specified to provide, as output, a calculation of the daily dose, measured as amount of active substance, based on input parameters specified by the user to calculate the treatment duration.
+We use the term "calculation approach" to identify the algorithm used to calculate the number of days of treatment (DoT) corresponding to a single drug utilization record. The output of CreateDoT is a new variable containing the number of days of treatment per each single drug utilization record. CreateDoT may also be specified to provide, as output, a calculation of the daily dose, measured as amount of active substance, based on input parameters specified by the user to calculate the treatment duration.
 
 After CreateDoT has created the number of days of treatment for each drug utilization record of interest, it is the responsibility of the user to make further assumptions on whether such days of treatment happen immediately and regularly, or not. The function in itself does not compute a variable indicating the end of continuous treatment episodes that consist in more than one consecutive drug utilization record. For the latter, further assumption are needed to define how to manage overlaps and gaps between the estimated duration of two or more consecutive records of utilization of the medicinal product(s) of interest([[Gardarsdottir 2010](https://pubmed.ncbi.nlm.nih.gov/19880282/)). Therefore, the output of this function needs to be further processed to assess either the duration of continuous treatment episodes, the average daily dose consumed during a continuous treatment episode, adherence or persistence to treatment, trajectories of use, etc. The choices underlying such additional steps are not explored in this document. However, the output of CreateDoT can be used both as an analysis variable itself, or, for instance, as an input to build episodes of continuous treatment using AdhereR.
 
@@ -59,35 +64,39 @@ The user must specify at least one additional parameter (from the statistical an
 
 The calculation approaches may be also applied either sequentially (e.g. first apply one, and where input values are missing in the drug utilization record, then apply a second/third/n-th calculation approach) or iteratively to calculate days of treatments for the same set of drug utilization records based on different calculation approaches and/or assumptions.
 
-## Glossary
-
-A total of seven concepts corresponding to the parameters necessary to calculate DoT with the proposed RDD calculation approaches were identified and defined as reported in the Glossary available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Glossary).
-
-## Description of claculation approaches
+## Description of calculation approaches
 
 The description of the calculation approaches are available at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Description-of-calculation-approaches).
+<img width="670" height="215" alt="image" src="https://github.com/user-attachments/assets/f33b1ce8-1689-4c76-910e-9946fe8a7629" />
+
+_DD: daily dose; DoT: days of treatment; DUR: drug utilization record_
 
 ## Structure of input data
 
-Input data can be distinguished in 1) parameters to be imputed based on specific assumptions of the investigator and 2) parameters to be retrieved from recorded data.  
+The R package CreateDoT was developed to run the CreateDoT function. Input data of the function were defined based on the parameters corresponding to the concepts used to describe RDDs’ formulas. The primary output of the CreateDoT function was the number of DoT associated with DURs of interest calculated with the chosen RDD approach, while the secondary output was the average daily amount of active substance corresponding to the calculated DoT. 
 
- 
+The input data consists of a _data.table_ (R format) data set whose unit of observation is the DUR. The function assumes that every DUR represents one prescription, dispensing or administration event corresponding to a defined amount of a specific pharmaceutical product or one or more unique medicinal product packages. If not already the case, prior to applying the function, the input data must be pre-processed so that there is one row per DUR.  
 
-First, one of the five calculation approaches should be chosen and entered by the investigator. Therefore, in case a DD-based approach is chosen, the investigator should also input: 
+Information available in a DUR may vary from one datasource to another. Consequently, information potentially useful as input data for the function, like PDD, medicinal product characteristics (e.g., unit of presentation, active substance, number of dosage units, strength, among others), or even prescribed treatment duration or days supplied, might be not always available or partially missing. It is the investigator's responsibility to define which calculation approach has to be applied and consequently which available in the DURs of interest to be used accordingly.
 
-*a Daily Dose (DD), defined as either an amount of active substance, an amount of pharmaceutical product or a defined number of units of presentation. 
+Input data can be distinguished in:
+1. parameters to be imputed based on specific assumptions of the investigator and 
+2. parameters to be retrieved from recorded data.  
 
-*the corresponding DD unit of measurement, which depends on the chosen DD. For example, the inputted daily amount of active substance might be measured in “mg” or “g”, the daily amount of pharmaceutical products might be measured in “g” or “ml”, while the daily number of units of presentation might be measured in “tablets” or “syringes”. 
+First, one of the five calculation approaches should be chosen and entered by the investigator. Therefore, in case a **DD-based approach** is chosen, the investigator should also input: 
 
-In case a fixed-duration approach is chosen, the investigator should input: 
+* a Daily Dose (DD), defined as either an amount of active substance, an amount of pharmaceutical product or a defined number of units of presentation. 
 
-*fixed days of duration, i.e the number of days to be associated either with each DUR of interest or with each medicinal product package of interest contained in the DURs of interest.
+* the corresponding DD unit of measurement, which depends on the chosen DD. For example, the inputted daily amount of active substance might be measured in “mg” or “g”, the daily amount of pharmaceutical products might be measured in “g” or “ml”, while the daily number of units of presentation might be measured in “tablets” or “syringes”. 
+
+In case a **fixed-duration** approach is chosen, the investigator should input: 
+
+* fixed days of duration, i.e the number of days to be associated either with each DUR of interest or with each medicinal product package of interest contained in the DURs of interest.
 
 
 ## Example structure of input data according to the ConcePTION CDM
 
-Input data consists of a data.table (R format) data set containing entries of prescriptions, dispensings or administration at the individual record level for a selection of the variables (parameters) listed in the table below. For example, the data.table table may be derived from the combination of information from multiple tables (for example, formatted according to the ConcepTION Common Data Model, or according to a different common data model). 
-The function assumes that every drug utilization record represents one prescription, dispensing or administration event. If not already the case, prior to applying the function, the input data must be pre-processed so that there is one row per drug utilization record. 
+For example, the data.table table may be derived from the combination of information from multiple tables (for example, formatted according to the ConcepTION Common Data Model, or according to a different common data model). 
 
 The data model of the input is slightly different according to the chosen calculation approach.
 For all the calculation approaches the required variables in the input dataset are:
