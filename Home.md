@@ -134,6 +134,23 @@ For fixed duration-based calculation approaches insteas we also need the followi
 
 •	_fixed_duration_days_ = variable of the input dataset containing information on the duration of each drug utilization record. The duration can be assumed based on the expected prescribing behaviours and/or recommendations.
 
+## Structure of output data
+
+The output of the function includes three new variables: _calculated_dot_, i.e., the calculated number of days of treatment associated with each DUR of interest; _calculated_dd_, i.e., the average daily amount of active substance calculated based on the corresponding DoT; and the _unit_calculated_dd_, i.e., unit of measurement of the _calculated_dd_.  
+
+For each calculation approach, except the “amount of active substance per day” where the originally imputed DD is already expressed as the amount of active substance, the function calculates the amount of active substance per day dividing the total amount of active substance contained in the DUR of interest by the calculated DoT.  If the DUR of interest includes a medicinal product containing a combination of drugs (i.e., with more than one active substance, such as sacubitril/valsartan), the DD will be calculated for both active substances, whenever the necessary information is available. 
+
+In addition, two intermediate variables corresponding to the total active substance amount contained in DUR (_total_active_substance_amount_​​​​per_DUR_) and the corresponding unit of measurement (_total_active_substance_amount_per_medicinal_product_unit_) are also generated. They are necessary for both to be used by the function for the application of the DD-based approaches “active substance amount per day” and also to compute the calculated DD. ​​The _total_active_substance_amount_per_DUR_ is calculated by multiplying the active substance amount contained in one unit of presentation by the total number of unit of presentation contained in the DUR of interest (e.g., 50 * 50 mg = 2500 mg).  
+
+To calculate the total active substance amount per DUR, two different computational formulas can be used depending on the data available in the source data: 
+
+* if the active substance amount per unit of presentation is available:   
+
+> _total_active_substance_amount_per_DUR = [amount of active substance in one unit of presentation] x [​​​​number of units of presentation in the DUR]_ 
+
+* if the amount of the active substance contained in a medicinal product package is stored as a fraction or ratio of the pharmaceutical product: 
+
+> _total_active_substance_amount_per_DUR = [fraction or ratio of the active substance of interest contained in the pharmaceutical product] x [amount of pharmaceutical product in one unit of presentation] x [number of units of presentation in the DUR]_ 
 
 
 ## Test examples
