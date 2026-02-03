@@ -18,7 +18,9 @@
 * [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
 * [Example structure of input data according to the ConcePTION CDM](https://github.com/IMI-ConcePTION/CreateDoT/wiki#example-structure-of-input-data-according-to-the-conception-cdm)
 * [Structure of output data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-output-data)
+* [Practical preparatory steps to implement CreateDoT](https://github.com/IMI-ConcePTION/CreateDoT/wiki#preparatory-steps-for-practical-implementation-of-createdot)
 * [Test examples](https://github.com/IMI-ConcePTION/CreateDoT/wiki#test-examples)
+
 
 
 
@@ -155,7 +157,7 @@ To calculate the total active substance amount per DUR, two different computatio
 
 ## Practical preparatory steps to implement _CreateDoT_
 
-Before implementing the CreateDoT function, a few preparatory steps are necessary. Find further information at this link.
+Before implementing the CreateDoT function, a few preparatory steps are necessary. Find further information at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki#preparatory-steps-for-practical-implementation-of-createdot).
 
 ## Test examples
 
