@@ -157,7 +157,7 @@ To calculate the total active substance amount per DUR, two different computatio
 
 ## Practical preparatory steps to implement _CreateDoT_
 
-Before implementing the CreateDoT function, a few preparatory steps are necessary. Find further information at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki#preparatory-steps-for-practical-implementation-of-createdot).
+Before implementing the CreateDoT function, a few preparatory steps are necessary. Find further information at [this link](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Preparatory-steps-for-practical-implementation-of-CreateDoT).
 
 ## Test examples
 
