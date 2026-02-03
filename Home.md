@@ -69,6 +69,23 @@ The description of the calculation approaches are available at [this link](https
 
 ## Structure of input data
 
+Input data can be distinguished in 1) parameters to be imputed based on specific assumptions of the investigator and 2) parameters to be retrieved from recorded data.  
+
+ 
+
+First, one of the five calculation approaches should be chosen and entered by the investigator. Therefore, in case a DD-based approach is chosen, the investigator should also input: 
+
+*a Daily Dose (DD), defined as either an amount of active substance, an amount of pharmaceutical product or a defined number of units of presentation. 
+
+*the corresponding DD unit of measurement, which depends on the chosen DD. For example, the inputted daily amount of active substance might be measured in “mg” or “g”, the daily amount of pharmaceutical products might be measured in “g” or “ml”, while the daily number of units of presentation might be measured in “tablets” or “syringes”. 
+
+In case a fixed-duration approach is chosen, the investigator should input: 
+
+*fixed days of duration, i.e the number of days to be associated either with each DUR of interest or with each medicinal product package of interest contained in the DURs of interest.
+
+
+## Example structure of input data according to the ConcePTION CDM
+
 Input data consists of a data.table (R format) data set containing entries of prescriptions, dispensings or administration at the individual record level for a selection of the variables (parameters) listed in the table below. For example, the data.table table may be derived from the combination of information from multiple tables (for example, formatted according to the ConcepTION Common Data Model, or according to a different common data model). 
 The function assumes that every drug utilization record represents one prescription, dispensing or administration event. If not already the case, prior to applying the function, the input data must be pre-processed so that there is one row per drug utilization record. 
 
