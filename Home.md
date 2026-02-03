@@ -17,6 +17,7 @@
     * [Appendix: computing the total active substance amount per medicinal product](https://github.com/IMI-ConcePTION/CreateDoT/wiki/Appendix:-computing-the-total-active-substance-amount-per-medicinal-product)
 * [Structure of input data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-input-data)
 * [Example structure of input data according to the ConcePTION CDM](https://github.com/IMI-ConcePTION/CreateDoT/wiki#example-structure-of-input-data-according-to-the-conception-cdm)
+* [Structure of output data](https://github.com/IMI-ConcePTION/CreateDoT/wiki#structure-of-output-data)
 * [Test examples](https://github.com/IMI-ConcePTION/CreateDoT/wiki#test-examples)
 
 
@@ -152,6 +153,9 @@ To calculate the total active substance amount per DUR, two different computatio
 
 > _total_active_substance_amount_per_DUR = [fraction or ratio of the active substance of interest contained in the pharmaceutical product] x [amount of pharmaceutical product in one unit of presentation] x [number of units of presentation in the DUR]_ 
 
+## Practical preparatory steps to implement _CreateDoT_
+
+Before implementing the CreateDoT function, a few preparatory steps are necessary. Find further information at this link.
 
 ## Test examples
 
